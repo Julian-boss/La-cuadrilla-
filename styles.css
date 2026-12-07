@@ -8,6 +8,7 @@
         botones, franja, lista de precios, pasos, tarjetas, galería
      4. Secciones de la página principal (portada, cierre, pie)
      5. Botón flotante de WhatsApp
+   El tema azul de digital.html está al final de la parte 1.
    ============================================================= */
 
 /* ---------- 1. Colores, fuentes y medidas ---------- */
@@ -37,6 +38,22 @@
   --radio: 14px;
   --sombra-btn: var(--negro);
 }
+
+/* Tema azul (lo usa digital.html con <body class="tema-azul">).
+   Cambia los mismos colores, así todas las piezas se pintan de azul. */
+.tema-azul {
+  --negro: #0A1A3A;            /* azul marino (fondos oscuros y texto) */
+  --papel: #F5F8FD;
+  --amarillo: #3D95FF;         /* azul principal (botones y títulos) */
+  --linea: #DCE4F0;
+  --negro-2: #12254D;
+  --borde-oscuro: #22386A;
+  --gris-claro: #B4C2DE;
+  --amarillo-oscuro: #1B5FC4;
+  --amarillo-suave: #E3EFFF;
+  --sombra-btn: var(--negro);
+}
+.tema-azul .foto__relleno { background: repeating-linear-gradient(-45deg, #EEF3FA 0 12px, #E2E9F4 12px 24px); }
 
 /* ---------- 2. Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
