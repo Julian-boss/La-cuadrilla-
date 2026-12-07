@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Cuadrilla · Lavamos, cuidamos y arreglamos en tu colonia</title>
+  <meta name="description" content="Lavado de carros a domicilio, limpieza de patios y cocheras, paseo y baño de perros, mandados y más. Precios claros y pagas al terminar. Escríbenos por WhatsApp.">
+  <meta name="theme-color" content="#0B0B0F">
+
+  <!-- Vista previa cuando compartes el link (WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="La Cuadrilla">
+  <meta property="og:title" content="La Cuadrilla · Servicios en tu colonia">
+  <meta property="og:description" content="Lavamos, cuidamos y arreglamos. Precios claros, puntuales y pagas al terminar. Escríbenos por WhatsApp.">
+  <!-- CAMBIA ESTO cuando publiques: pon la dirección completa de la imagen,
+       por ejemplo https://tu-usuario.github.io/la-cuadrilla/og-image.png -->
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La Cuadrilla: lavamos, cuidamos y arreglamos. Vecinos de tu colonia.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0F'/%3E%3Cpath d='M10 12h8v32h11v8H10z' fill='%23FFD000'/%3E%3Cpath d='M54 12H40a7 7 0 0 0-7 7v26a7 7 0 0 0 7 7h14v-8H41V20h13z' fill='%23FFD000'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Íconos (se usan con <use href="#nombre">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.4Z"/></symbol>
+    <symbol id="i-carro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
+    <symbol id="i-mascota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></g></symbol>
+    <symbol id="i-llave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol>
+    <symbol id="i-etiqueta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></g></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="i-vecinos" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+    <symbol id="i-camara" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></g></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+  </svg>
+
+  <!-- ===================== 1. PORTADA ===================== -->
+  <header class="portada seccion--negra">
+    <div class="contenedor portada__grid">
+      <div class="portada__texto">
+        <p class="etiqueta"><span class="punto" aria-hidden="true"></span>Servicios a domicilio en tu colonia</p>
+        <h1 class="portada__titulo"><span>La</span> <span>Cuadrilla</span></h1>
+        <p class="portada__sub"><span>Lavamos, cuidamos y arreglamos.</span> <span>Vecinos de tu colonia.</span></p>
+        <a class="btn btn--wa btn--grande" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener">
+          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
+          Escríbenos por WhatsApp
+        </a>
+        <p class="portada__ayuda">Te decimos precio y horario por mensaje. <a href="#servicios">Ver precios</a></p>
+      </div>
+
+      <div class="portada__dibujo">
+        <svg viewBox="0 0 400 400" role="img" aria-label="Dibujo de una cubeta amarilla con espuma, un jalador, un rodillo de pintura, una llave y un hueso de perro">
+          <defs>
+            <pattern id="rayas" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="22" height="22" fill="#FFD000"/>
+              <rect width="11" height="22" fill="#0B0B0F"/>
+            </pattern>
+            <clipPath id="forma-cubeta">
+              <path d="M88 172 A112 24 0 0 0 312 172 L286 344 A86 16 0 0 1 114 344 Z"/>
+            </clipPath>
+          </defs>
+          <circle cx="200" cy="208" r="178" fill="#18181F"/>
+          <ellipse cx="200" cy="360" rx="132" ry="14" fill="#000" opacity=".6"/>
+          <!-- boca de la cubeta -->
+          <ellipse cx="200" cy="172" rx="112" ry="24" fill="#0B0B0F" stroke="#C9A200" stroke-width="6"/>
+          <!-- jalador de ventanas -->
+          <path d="M158 186 L120 46" stroke="#FBFAF5" stroke-width="9" stroke-linecap="round"/>
+          <path d="M78 58 L162 34" stroke="#FBFAF5" stroke-width="15" stroke-linecap="round"/>
+          <path d="M75 49 L159 25" stroke="#5B6170" stroke-width="6" stroke-linecap="round"/>
+          <!-- rodillo de pintura -->
+          <path d="M216 65 H200 V102 H246 L236 186" fill="none" stroke="#B8BBC5" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M245 112 L237 186" stroke="#5B6170" stroke-width="13" stroke-linecap="round"/>
+          <rect x="214" y="44" width="112" height="42" rx="12" fill="#FFD000"/>
+          <rect x="214" y="44" width="112" height="12" rx="6" fill="#FFE766"/>
+          <rect x="214" y="74" width="112" height="12" rx="6" fill="#C9A200"/>
+          <path d="M296 84 v16 a6 6 0 0 0 12 0 v-16z" fill="#FFD000"/>
+          <!-- llave -->
+          <path transform="translate(282 118) scale(3.4)" fill="#FBFAF5" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          <!-- espuma -->
+          <g fill="#FBFAF5">
+            <circle cx="124" cy="176" r="16"/><circle cx="152" cy="160" r="24"/><circle cx="188" cy="150" r="30"/>
+            <circle cx="224" cy="158" r="26"/><circle cx="256" cy="166" r="20"/><circle cx="282" cy="176" r="14"/>
+            <circle cx="170" cy="178" r="20"/><circle cx="210" cy="180" r="20"/><circle cx="244" cy="182" r="16"/>
+          </g>
+          <g fill="none" stroke="#FBFAF5" stroke-width="3">
+            <circle cx="96" cy="124" r="8"/><circle cx="80" cy="100" r="4"/><circle cx="332" cy="214" r="6"/><circle cx="350" cy="190" r="3.5"/>
+          </g>
+          <!-- cuerpo de la cubeta -->
+          <path d="M88 172 A112 24 0 0 0 312 172 L286 344 A86 16 0 0 1 114 344 Z" fill="#FFD000"/>
+          <g clip-path="url(#forma-cubeta)">
+            <path d="M70 236 A130 22 0 0 0 330 236 L330 280 A130 22 0 0 1 70 280 Z" fill="url(#rayas)"/>
+            <path d="M262 160 L330 160 L330 370 L246 370 Z" fill="#000" opacity=".16"/>
+            <path d="M100 180 L122 188 L136 370 L114 370 Z" fill="#FFF" opacity=".28"/>
+          </g>
+          <path d="M88 172 A112 24 0 0 0 312 172" fill="none" stroke="#C9A200" stroke-width="6"/>
+          <!-- escurrido de espuma -->
+          <path d="M176 188 v20 a9 9 0 0 0 18 0 v-10 a6 6 0 0 1 12 0 v2 a5 5 0 0 0 10 0 v-14z" fill="#FBFAF5"/>
+          <!-- asa -->
+          <path d="M92 186 Q200 318 308 186" fill="none" stroke="#0B0B0F" stroke-width="5" opacity=".75"/>
+          <circle cx="92" cy="186" r="6" fill="#0B0B0F"/><circle cx="308" cy="186" r="6" fill="#0B0B0F"/>
+          <!-- hueso de perro -->
+          <g transform="translate(92 334) rotate(-22)">
+            <g fill="#0B0B0F" stroke="#0B0B0F" stroke-width="6">
+              <rect x="-30" y="-8" width="60" height="16"/>
+              <circle cx="-30" cy="-9" r="11"/><circle cx="-30" cy="9" r="11"/><circle cx="30" cy="-9" r="11"/><circle cx="30" cy="9" r="11"/>
+            </g>
+            <g fill="#FBFAF5">
+              <rect x="-30" y="-8" width="60" height="16"/>
+              <circle cx="-30" cy="-9" r="11"/><circle cx="-30" cy="9" r="11"/><circle cx="30" cy="-9" r="11"/><circle cx="30" cy="9" r="11"/>
+            </g>
+          </g>
+          <!-- destellos -->
+          <g fill="#FFD000">
+            <path d="M52 168 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+            <path d="M348 92 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+            <path d="M336 300 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+          </g>
+        </svg>
+      </div>
+
+      <nav class="atajos" id="atajos" aria-label="Ir a una categoría">
+        <!-- Se llena solo desde script.js con las categorías del arreglo SERVICIOS -->
+      </nav>
+    </div>
+  </header>
+
+  <div class="franja" aria-hidden="true"></div>
+
+  <main>
+    <!-- ===================== 2. SERVICIOS Y PRECIOS ===================== -->
+    <section class="seccion servicios" id="servicios" aria-labelledby="t-servicios">
+      <div class="contenedor servicios__grid">
+        <div class="servicios__intro">
+          <h2 class="titulo" id="t-servicios">Servicios y precios</h2>
+          <p class="lead">Toca un servicio y se abre WhatsApp con el mensaje ya escrito. Nomás le das enviar.</p>
+        </div>
+        <div class="servicios__lista">
+          <!-- La lista se genera desde script.js (arreglo SERVICIOS). Ahí cambias nombres y precios. -->
+          <div id="lista-servicios"></div>
+          <noscript><p class="nota-pie">Para ver los precios activa JavaScript en tu navegador.</p></noscript>
+          <p class="nota-pie">Los precios con “desde” se confirman antes de empezar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. CÓMO FUNCIONA ===================== -->
+    <section class="seccion seccion--amarilla" id="como-funciona" aria-labelledby="t-como">
+      <div class="contenedor">
+        <h2 class="titulo cabeza-seccion" id="t-como">Cómo funciona</h2>
+        <ol class="pasos" role="list">
+          <li class="paso">
+            <span class="paso__num" aria-hidden="true">1</span>
+            <div>
+              <h3 class="paso__titulo">Nos escribes por WhatsApp</h3>
+              <p>Dinos qué necesitas. Si puedes, manda una foto y así te damos un precio más exacto.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="paso__num" aria-hidden="true">2</span>
+            <div>
+              <h3 class="paso__titulo">Quedamos día y hora</h3>
+              <p>Escoges cuándo te queda mejor y te lo confirmamos por mensaje.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="paso__num" aria-hidden="true">3</span>
+            <div>
+              <h3 class="paso__titulo">Pagas al terminar</h3>
+              <p>Revisas que todo quedó bien y hasta entonces nos pagas.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 4. POR QUÉ LA CUADRILLA ===================== -->
+    <section class="seccion seccion--negra" id="por-que" aria-labelledby="t-porque">
+      <div class="contenedor">
+        <h2 class="titulo cabeza-seccion" id="t-porque">¿Por qué La Cuadrilla?</h2>
+        <div class="razones">
+          <article class="razon">
+            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-etiqueta"></use></svg></span>
+            <h3 class="razon__titulo">Precios claros</h3>
+            <p>Los ves aquí antes de escribirnos. Si algo cuesta más, te lo decimos antes de empezar, no al final.</p>
+          </article>
+          <article class="razon">
+            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-reloj"></use></svg></span>
+            <h3 class="razon__titulo">Puntuales</h3>
+            <p>Llegamos el día y a la hora que quedamos. Si surge algo, te avisamos con tiempo.</p>
+          </article>
+          <article class="razon">
+            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-vecinos"></use></svg></span>
+            <h3 class="razon__titulo">Somos de tu colonia</h3>
+            <p>Somos vecinos, no una empresa de fuera. Nos ves en la calle y nos vas a volver a ver.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. ANTES Y DESPUÉS ===================== -->
+    <section class="seccion" id="antes-despues" aria-labelledby="t-galeria">
+      <div class="contenedor">
+        <div class="cabeza-seccion">
+          <h2 class="titulo" id="t-galeria">Antes y después</h2>
+          <p class="lead">Trabajos de La Cuadrilla aquí en la colonia.</p>
+        </div>
+
+        <!--
+          CÓMO CAMBIAR LAS FOTOS
+          1. Crea una carpeta "fotos" junto a index.html y mete ahí tus fotos (JPG, de preferencia cuadradas, unos 800 x 800 px).
+          2. En cada cuadro de abajo, borra el <div class="foto__relleno">...</div> completo
+             y pon en su lugar la línea <img ...> que viene en el comentario de ese cuadro.
+          3. Cambia el texto de alt="..." (describe la foto) y el de <figcaption> si quieres.
+        -->
+        <div class="galeria">
+          <figure class="foto">
+            <!-- FOTO 1: reemplaza el <div> de abajo por:
+                 <img src="fotos/foto-1.jpg" alt="Carro antes y después del lavado completo" width="800" height="800" loading="lazy"> -->
+            <div class="foto__relleno" role="img" aria-label="Espacio para foto: carro antes y después del lavado">
+              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
+              <strong>Foto 1</strong><span>Antes y después</span>
+            </div>
+            <figcaption>Lavado completo de carro</figcaption>
+          </figure>
+
+          <figure class="foto">
+            <!-- FOTO 2: reemplaza el <div> de abajo por:
+                 <img src="fotos/foto-2.jpg" alt="Patio antes y después del corte de pasto" width="800" height="800" loading="lazy"> -->
+            <div class="foto__relleno" role="img" aria-label="Espacio para foto: patio antes y después">
+              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
+              <strong>Foto 2</strong><span>Antes y después</span>
+            </div>
+            <figcaption>Corte de pasto y patio</figcaption>
+          </figure>
+
+          <figure class="foto">
+            <!-- FOTO 3: reemplaza el <div> de abajo por:
+                 <img src="fotos/foto-3.jpg" alt="Reja antes y después de pintarla" width="800" height="800" loading="lazy"> -->
+            <div class="foto__relleno" role="img" aria-label="Espacio para foto: reja antes y después de pintar">
+              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
+              <strong>Foto 3</strong><span>Antes y después</span>
+            </div>
+            <figcaption>Reja recién pintada</figcaption>
+          </figure>
+
+          <figure class="foto">
+            <!-- FOTO 4: reemplaza el <div> de abajo por:
+                 <img src="fotos/foto-4.jpg" alt="Tenis antes y después del lavado" width="800" height="800" loading="lazy"> -->
+            <div class="foto__relleno" role="img" aria-label="Espacio para foto: tenis antes y después del lavado">
+              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
+              <strong>Foto 4</strong><span>Antes y después</span>
+            </div>
+            <figcaption>Tenis lavados</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="franja" aria-hidden="true"></div>
+
+    <!-- ===================== 6. CIERRE ===================== -->
+    <section class="seccion seccion--negra cierre" id="contacto" aria-labelledby="t-cierre">
+      <div class="contenedor">
+        <h2 class="titulo cierre__titulo" id="t-cierre">¿Te echamos la mano?</h2>
+        <p class="lead cierre__lead">Mándanos un WhatsApp, dinos qué necesitas y quedamos.</p>
+        <a class="btn btn--wa btn--grande" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener">
+          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
+          Escríbenos por WhatsApp
+        </a>
+        <p class="cierre__ayuda">Preguntar no cuesta.</p>
+
+        <a class="digital" href="digital.html">
+          <span class="digital__texto">
+            <span class="digital__etiqueta">Para negocios</span>
+            ¿Tienes un negocio? Te hacemos flyers, logo y redes.
+          </span>
+          <span class="digital__flecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__grid">
+      <p class="pie__marca">La Cuadrilla</p>
+      <p>Lavamos, cuidamos y arreglamos. Vecinos de tu colonia.<br>Atendemos solo por WhatsApp.</p>
+      <p>© <span id="anio">2026</span> La Cuadrilla</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-flotante" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
+    <span class="wa-flotante__texto">Escríbenos</span>
+  </a>
+
+</body>
+</html>
