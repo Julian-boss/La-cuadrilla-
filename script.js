@@ -6,7 +6,7 @@
 /* ---------- 1. TU NÚMERO DE WHATSAPP ----------
    Escribe 52 + tus 10 dígitos, todo junto.
    Ejemplo: si tu número es 33 1234 5678, queda "523312345678". */
-const WHATSAPP = "52XXXXXXXXXX";
+const WHATSAPP = "526143638161";
 
 /* ---------- 2. SERVICIOS Y PRECIOS ----------
    Cada renglón es un servicio. La página se arma sola con esta lista.
