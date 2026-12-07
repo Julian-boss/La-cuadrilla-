@@ -8,11 +8,11 @@
    Ejemplo: si tu número es 33 1234 5678, queda "523312345678". */
 const WHATSAPP = "526143638161";
 
-/* ---------- 2. SERVICIOS Y PRECIOS ----------
+/* ---------- 2. SERVICIOS Y PRECIOS (página principal) ----------
    Cada renglón es un servicio. La página se arma sola con esta lista.
    - categoria: Carros, Casa, Mascotas o Extras (si pones una nueva, aparece sola)
    - servicio:  el nombre (también va en el mensaje de WhatsApp)
-   - precio:    solo el número, sin $ ni comas
+   - precio:    solo el número, sin $ ni comas (si lo quitas, sale "Cotiza")
    - desde:     true si el precio puede subir (se muestra "desde")
    - unidad:    opcional, por ejemplo "por hora", "por día", "el par"
    - nota:      opcional, un detalle que sale debajo del nombre
@@ -37,11 +37,21 @@ const SERVICIOS = [
   { categoria: "Extras",   servicio: "Arreglar ponchadura de bici",          precio: 50 },
 ];
 
+/* ---------- 3. SERVICIOS PARA NEGOCIOS (página digital.html) ----------
+   Funciona igual que la lista de arriba.
+   Para poner precio, agrega por ejemplo   precio: 300,   o   precio: 300, desde: true,
+   Sin precio, la fila dice "Cotiza". */
+const SERVICIOS_DIGITAL = [
+  { categoria: "Diseño", servicio: "Flyer",                       nota: "Promociones, eventos o menú" },
+  { categoria: "Diseño", servicio: "Logo",                        nota: "Letrero, tarjetas y redes" },
+  { categoria: "Diseño", servicio: "Imágenes para redes sociales", nota: "Publicaciones, foto de perfil y portada" },
+];
+
 /* Mensaje de los botones generales de WhatsApp */
 const MENSAJE_GENERAL = "Hola, vi su página. Quiero cotizar un servicio.";
 
 /* Ícono de cada categoría (si agregas una categoría nueva, usa la llave) */
-const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extras: "i-llave" };
+const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extras: "i-llave", "Diseño": "i-paleta" };
 
 
 /* =============================================================
@@ -59,19 +69,24 @@ const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extra
     String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const slug = (t) =>
-    String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
       .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
   const icono = (id) => `<svg class="icono" aria-hidden="true"><use href="#${id}"></use></svg>`;
 
   const minuscula = (t) => t.charAt(0).toLowerCase() + t.slice(1);
 
+  const tienePrecio = (s) => s.precio !== undefined && s.precio !== null && s.precio !== "" && Number.isFinite(Number(s.precio));
+
   /* Agrupa los servicios por categoría, en el orden en que aparecen */
-  const grupos = new Map();
-  for (const s of SERVICIOS) {
-    if (!grupos.has(s.categoria)) grupos.set(s.categoria, []);
-    grupos.get(s.categoria).push(s);
-  }
+  const agrupar = (lista) => {
+    const grupos = new Map();
+    for (const s of lista) {
+      if (!grupos.has(s.categoria)) grupos.set(s.categoria, []);
+      grupos.get(s.categoria).push(s);
+    }
+    return [...grupos.entries()];
+  };
 
   const fila = (s) => {
     const mensaje = `Hola, quiero cotizar: ${s.servicio}${s.nota ? ` (${minuscula(s.nota)})` : ""}`;
@@ -83,9 +98,11 @@ const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extra
             ${s.nota ? `<span class="precio-fila__nota">${esc(s.nota)}</span>` : ""}
           </span>
           <span class="precio-fila__precio">
-            ${s.desde ? `<span class="precio-fila__desde">desde</span>` : ""}
-            <span class="precio-fila__monto">${pesos(s.precio)}</span>
-            ${s.unidad ? `<span class="precio-fila__unidad">${esc(s.unidad)}</span>` : ""}
+            ${tienePrecio(s) ? `
+              ${s.desde ? `<span class="precio-fila__desde">desde</span>` : ""}
+              <span class="precio-fila__monto">${pesos(s.precio)}</span>
+              ${s.unidad ? `<span class="precio-fila__unidad">${esc(s.unidad)}</span>` : ""}`
+            : `<span class="precio-fila__cotiza">Cotiza</span>`}
           </span>
           <span class="precio-fila__ir">${icono("i-wa")}</span>
           <span class="sr-only">Cotizar por WhatsApp</span>
@@ -108,25 +125,26 @@ const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extra
   };
 
   const atajo = (nombre, lista) => {
-    const minimo = Math.min(...lista.map((s) => Number(s.precio)));
+    const precios = lista.filter(tienePrecio).map((s) => Number(s.precio));
+    const desde = precios.length ? `Desde ${pesos(Math.min(...precios))}` : "Cotiza";
     return `
       <a class="atajo" href="#${slug(nombre)}">
         ${icono(ICONOS[nombre] || "i-llave")}
         <span class="atajo__nombre">${esc(nombre)}</span>
-        <span class="atajo__desde">Desde ${pesos(minimo)}</span>
+        <span class="atajo__desde">${desde}</span>
       </a>`;
   };
 
-  const entradas = [...grupos.entries()];
-
-  const listaServicios = document.getElementById("lista-servicios");
-  if (listaServicios) {
-    listaServicios.innerHTML = entradas.map(([nombre, lista]) => categoria(nombre, lista)).join("");
+  /* Cada lista se dibuja solo si la página tiene su lugar */
+  const LISTAS = { "lista-servicios": SERVICIOS, "lista-digital": SERVICIOS_DIGITAL };
+  for (const [id, datos] of Object.entries(LISTAS)) {
+    const lugar = document.getElementById(id);
+    if (lugar) lugar.innerHTML = agrupar(datos).map(([nombre, lista]) => categoria(nombre, lista)).join("");
   }
 
   const atajos = document.getElementById("atajos");
   if (atajos) {
-    atajos.innerHTML = entradas.map(([nombre, lista]) => atajo(nombre, lista)).join("");
+    atajos.innerHTML = agrupar(SERVICIOS).map(([nombre, lista]) => atajo(nombre, lista)).join("");
   }
 
   /* Botones generales: cualquier enlace con data-wa="mensaje" abre WhatsApp */

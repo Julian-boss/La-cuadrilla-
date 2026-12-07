@@ -176,7 +176,7 @@ a { color: inherit; }
   text-transform: uppercase;
   letter-spacing: .02em;
 }
-.categoria__cuenta { margin-left: auto; font-size: .875rem; color: var(--gris-claro); }
+.categoria__cuenta { margin-left: auto; white-space: nowrap; font-size: .875rem; color: var(--gris-claro); }
 
 .precios { list-style: none; margin: 0; padding: 0; }
 .precios li + li { border-top: 1px solid var(--linea); }
@@ -204,6 +204,7 @@ a { color: inherit; }
 .precio-fila__desde { margin-bottom: .3rem; }
 .precio-fila__unidad { margin-top: .3rem; }
 .precio-fila__monto { font-family: var(--f-precio); font-size: 1.5rem; letter-spacing: -.01em; }
+.precio-fila__cotiza { font-family: var(--f-precio); font-size: 1.125rem; }
 .precio-fila__ir {
   display: grid;
   place-items: center;
@@ -339,6 +340,7 @@ a { color: inherit; }
   gap: 2.25rem;
   grid-template-areas: "texto" "dibujo" "atajos";
 }
+.portada--sin-atajos .portada__grid { grid-template-areas: "texto" "dibujo"; }
 .portada__texto { grid-area: texto; }
 .portada__dibujo { grid-area: dibujo; }
 .atajos { grid-area: atajos; }
@@ -351,6 +353,18 @@ a { color: inherit; }
   font-weight: 600;
   color: var(--gris-claro);
 }
+.volver {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: .5rem;
+  font-size: .9375rem;
+  font-weight: 700;
+  color: var(--gris-claro);
+  text-decoration: none;
+}
+.volver:hover { color: var(--papel); }
 .punto { width: .6rem; height: .6rem; border-radius: 50%; background: var(--amarillo); flex: none; }
 .portada__titulo {
   margin-top: .9rem;
@@ -364,6 +378,7 @@ a { color: inherit; }
 }
 .portada__titulo span,
 .portada__sub span { display: block; }
+.portada__titulo--largo { font-size: clamp(4rem, 19vw, 7.5rem); }
 .portada__sub {
   margin-top: 1.1rem;
   font-size: clamp(1.3125rem, 3.4vw, 1.625rem);
@@ -404,6 +419,7 @@ a { color: inherit; }
     column-gap: 3rem;
     row-gap: 3rem;
   }
+  .portada--sin-atajos .portada__grid { grid-template-areas: "texto dibujo"; }
   .portada__dibujo svg { max-width: 460px; }
   .atajos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
   .atajo { min-height: 5.25rem; padding: 1rem 1.2rem; }
@@ -430,6 +446,7 @@ a { color: inherit; }
 .cierre .btn--grande { margin-top: 2rem; }
 .cierre__ayuda { margin-top: 1.1rem; color: var(--gris-claro); }
 
+/* Tarjeta-enlace hacia otra página (en index lleva a digital.html y al revés) */
 .digital {
   display: flex;
   align-items: center;
