@@ -24,9 +24,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
-  <!-- El ?v=5 hace que los celulares bajen la versión nueva. Si cambias styles.css o script.js, súbele el número (v=6, v=7...) aquí y en la otra página. -->
-  <link rel="stylesheet" href="styles.css?v=5">
-  <script src="script.js?v=5" defer></script>
+  <!-- El ?v=6 hace que los celulares bajen la versión nueva. Si cambias styles.css o script.js, súbele el número (v=6, v=7...) aquí y en la otra página. -->
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="script.js?v=6" defer></script>
 </head>
 <body class="tema-azul">
 
@@ -221,11 +221,9 @@
     <section class="seccion seccion--negra cierre" id="contacto" aria-labelledby="t-cierre">
       <div class="contenedor">
         <h2 class="titulo cierre__titulo" id="t-cierre">¿Le damos una manita de gato a tu negocio?</h2>
-        <p class="lead cierre__lead">Mándanos un WhatsApp, cuéntanos de tu negocio y te decimos cómo le hacemos.</p>
-        <a class="btn btn--wa btn--grande" href="#contacto" data-wa="Hola, vi su página. Quiero información de flyers, logo y redes para mi negocio." target="_blank" rel="noopener">
-          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
-          Escríbenos por WhatsApp
-        </a>
+        <p class="lead cierre__lead">Escríbele por WhatsApp al que te quede más a la mano y cuéntanos de tu negocio.</p>
+        <!-- Los 3 números salen solos de la lista WHATSAPP en script.js -->
+        <div class="numeros" data-numeros="Hola, vi su página. Quiero información de flyers, logo y redes para mi negocio."></div>
         <p class="cierre__ayuda">Preguntar no cuesta.</p>
 
         <a class="digital" href="index.html">

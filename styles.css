@@ -315,8 +315,11 @@ a { color: inherit; }
   color: var(--amarillo);
 }
 .razon p { margin-top: .55rem; color: var(--gris-claro); }
-@media (min-width: 760px) {
-  .razones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+@media (min-width: 640px) {
+  .razones { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+}
+@media (min-width: 1100px) {
+  .razones { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* Galería de fotos */
@@ -402,6 +405,20 @@ a { color: inherit; }
   font-weight: 600;
   line-height: 1.3;
 }
+.portada__detalle { margin-top: .85rem; max-width: 40ch; font-size: 1.0625rem; color: var(--gris-claro); }
+.sellos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.sellos li {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .4rem .8rem .4rem .6rem;
+  border: 1px solid var(--borde-oscuro);
+  border-radius: 999px;
+  background: var(--negro-2);
+  font-size: .9375rem;
+  font-weight: 700;
+}
+.sellos .icono { width: 1.1rem; height: 1.1rem; color: var(--amarillo); }
 .portada .btn--grande { margin-top: 1.75rem; }
 .portada__ayuda { margin-top: .5rem; font-size: 1rem; color: var(--gris-claro); }
 .portada__ayuda a { display: inline-block; padding-block: .7rem; color: var(--papel); font-weight: 700; text-underline-offset: 3px; white-space: nowrap; }
@@ -424,6 +441,7 @@ a { color: inherit; }
   transition: border-color .15s ease;
 }
 .atajo:hover { border-color: var(--amarillo); }
+.atajo:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .atajo .icono { grid-row: span 2; width: 1.75rem; height: 1.75rem; color: var(--amarillo); }
 .atajo__nombre { font-family: var(--f-titulo); font-size: 1.375rem; line-height: 1.05; text-transform: uppercase; letter-spacing: .02em; }
 .atajo__desde { font-size: .875rem; color: var(--gris-claro); }
@@ -438,7 +456,8 @@ a { color: inherit; }
   }
   .portada--sin-atajos .portada__grid { grid-template-areas: "texto dibujo"; }
   .portada__dibujo svg { max-width: 460px; }
-  .atajos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .atajos { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1rem; }
+  .atajo:last-child:nth-child(odd) { grid-column: auto; }
   .atajo { min-height: 5.25rem; padding: 1rem 1.2rem; }
   .atajo .icono { width: 2.25rem; height: 2.25rem; }
   .atajo__nombre { font-size: 1.625rem; }
@@ -461,6 +480,13 @@ a { color: inherit; }
 .cierre__titulo { color: var(--amarillo); font-size: clamp(2.75rem, 11vw, 5rem); }
 .cierre__lead { margin-inline: auto; }
 .cierre .btn--grande { margin-top: 2rem; }
+
+/* Botones con los números de WhatsApp (los arma script.js) */
+.numeros { display: grid; gap: 1.1rem; max-width: 420px; margin: 2rem auto 0; }
+.numero span { font-family: var(--f-precio); font-size: 1.3125rem; font-weight: 400; letter-spacing: .01em; }
+@media (min-width: 900px) {
+  .numeros { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 960px; }
+}
 .cierre__ayuda { margin-top: 1.1rem; color: var(--gris-claro); }
 
 /* Tarjeta-enlace hacia otra página (en index lleva a digital.html y al revés) */

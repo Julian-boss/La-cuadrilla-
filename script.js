@@ -1,40 +1,42 @@
 /* =============================================================
    LA CUADRILLA · script.js
-   Aquí cambias tu número de WhatsApp y tus servicios y precios.
+   Aquí cambias los números de WhatsApp y los servicios y precios.
    ============================================================= */
 
-/* ---------- 1. TU NÚMERO DE WHATSAPP ----------
-   Escribe 52 + tus 10 dígitos, todo junto.
-   Ejemplo: si tu número es 33 1234 5678, queda "523312345678". */
-const WHATSAPP = "526143638161";
+/* ---------- 1. NÚMEROS DE WHATSAPP ----------
+   52 + los 10 dígitos de cada número. El PRIMERO es el principal:
+   a ese llegan los mensajes de los servicios y del botón flotante.
+   Los tres salen en la parte de abajo de la página para que el cliente escoja. */
+const WHATSAPP = [
+  "526143638161",
+  "52 614 609 5747",
+  "52 614 406 5367",
+];
 
 /* ---------- 2. SERVICIOS Y PRECIOS (página principal) ----------
    Cada renglón es un servicio. La página se arma sola con esta lista.
-   - categoria: Carros, Casa, Mascotas o Extras (si pones una nueva, aparece sola)
+   - categoria: Autos, Casa o Mascotas (si pones una nueva, aparece sola)
    - servicio:  el nombre (también va en el mensaje de WhatsApp)
    - precio:    solo el número, sin $ ni comas (si lo quitas, sale "Cotiza")
    - desde:     true si el precio puede subir (se muestra "desde")
-   - unidad:    opcional, por ejemplo "por hora", "por día", "el par"
+   - unidad:    opcional, por ejemplo "por hora", "por día", "por m²"
    - nota:      opcional, un detalle que sale debajo del nombre
    Para quitar un servicio, borra su renglón completo. */
 const SERVICIOS = [
-  { categoria: "Carros",   servicio: "Lavado por fuera, a domicilio",        precio: 150 },
-  { categoria: "Carros",   servicio: "Lavado completo",                      precio: 250, nota: "Fuera + interiores" },
+  { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 250 },
+  { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 200 },
+  { categoria: "Autos",    servicio: "Lavado de auto grande",            precio: 350 },
 
-  { categoria: "Casa",     servicio: "Corte de pasto y limpieza de patio",   precio: 200, desde: true },
-  { categoria: "Casa",     servicio: "Limpieza de cochera o bodega",         precio: 250, desde: true },
-  { categoria: "Casa",     servicio: "Lavado de ventanas",                   precio: 200, desde: true },
-  { categoria: "Casa",     servicio: "Pintar rejas o bardas",                precio: 300, desde: true, nota: "Sin la pintura" },
-  { categoria: "Casa",     servicio: "Armar un mueble",                      precio: 150 },
-  { categoria: "Casa",     servicio: "Mandados",                             precio: 30 },
-  { categoria: "Casa",     servicio: "Ayuda en mudanzas",                    precio: 70,  unidad: "por hora", nota: "Por persona" },
+  { categoria: "Casa",     servicio: "Limpieza de patio",                precio: 10,  unidad: "por m²" },
+  { categoria: "Casa",     servicio: "Limpieza de cochera",              precio: 200, desde: true },
+  { categoria: "Casa",     servicio: "Limpieza de ventanas",             precio: 20,  unidad: "por m² o ventana" },
+  { categoria: "Casa",     servicio: "Pintar rejas o bardas",            precio: 45,  unidad: "por m²", nota: "Sin la pintura" },
+  { categoria: "Casa",     servicio: "Armar muebles",                    precio: 150, desde: true },
+  { categoria: "Casa",     servicio: "Ayuda en mudanzas",                precio: 100, unidad: "por hora", nota: "Por persona" },
+  { categoria: "Casa",     servicio: "Limpiar botes de basura",          precio: 150, unidad: "por bote" },
 
-  { categoria: "Mascotas", servicio: "Paseo de perro",                       precio: 50,  nota: "De 30 a 40 min" },
-  { categoria: "Mascotas", servicio: "Baño de perro",                        precio: 150, desde: true },
-  { categoria: "Mascotas", servicio: "Cuidar casa y mascotas en vacaciones", precio: 150, unidad: "por día" },
-
-  { categoria: "Extras",   servicio: "Lavado de tenis",                      precio: 100, unidad: "el par" },
-  { categoria: "Extras",   servicio: "Arreglar ponchadura de bici",          precio: 50 },
+  { categoria: "Mascotas", servicio: "Paseo de perros",                  precio: 90,  unidad: "por hora" },
+  { categoria: "Mascotas", servicio: "Alimentar mascotas en vacaciones", precio: 100, unidad: "por día" },
 ];
 
 /* ---------- 3. SERVICIOS PARA NEGOCIOS (página digital.html) ----------
@@ -51,17 +53,24 @@ const SERVICIOS_DIGITAL = [
 const MENSAJE_GENERAL = "Hola, vi su página. Quiero cotizar un servicio.";
 
 /* Ícono de cada categoría (si agregas una categoría nueva, usa la llave) */
-const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extras: "i-llave", "Diseño": "i-paleta" };
+const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Diseño": "i-paleta" };
 
 
 /* =============================================================
    De aquí para abajo no necesitas cambiar nada.
    ============================================================= */
 {
-  const numero = WHATSAPP.replace(/\D/g, "");
+  const numeros = [].concat(WHATSAPP).map((n) => String(n).replace(/\D/g, "")).filter(Boolean);
+  const numero = numeros[0] || "";
 
-  const linkWhatsApp = (texto) =>
-    `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+  /* "526146095747" → "614 609 5747" */
+  const bonito = (n) => {
+    const d = n.replace(/^52/, "");
+    return d.length === 10 ? `${d.slice(0, 3)} ${d.slice(3, 6)} ${d.slice(6)}` : d;
+  };
+
+  const linkWhatsApp = (texto, a = numero) =>
+    `https://wa.me/${a}?text=${encodeURIComponent(texto)}`;
 
   const pesos = (n) => "$" + Number(n).toLocaleString("es-MX");
 
@@ -125,8 +134,10 @@ const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extra
   };
 
   const atajo = (nombre, lista) => {
-    const precios = lista.filter(tienePrecio).map((s) => Number(s.precio));
-    const desde = precios.length ? `Desde ${pesos(Math.min(...precios))}` : "Cotiza";
+    const conPrecio = lista.filter(tienePrecio);
+    const sinUnidad = conPrecio.filter((s) => !s.unidad);
+    const base = (sinUnidad.length ? sinUnidad : conPrecio).slice().sort((a, b) => a.precio - b.precio)[0];
+    const desde = base ? `Desde ${pesos(base.precio)}${base.unidad ? ` ${esc(base.unidad)}` : ""}` : "Cotiza";
     return `
       <a class="atajo" href="#${slug(nombre)}">
         ${icono(ICONOS[nombre] || "i-llave")}
@@ -152,10 +163,19 @@ const ICONOS = { Carros: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", Extra
     enlace.href = linkWhatsApp(enlace.dataset.wa || MENSAJE_GENERAL);
   }
 
+  /* Donde la página tenga data-numeros, salen los 3 números como botones */
+  for (const lugar of document.querySelectorAll("[data-numeros]")) {
+    const texto = lugar.dataset.numeros || MENSAJE_GENERAL;
+    lugar.innerHTML = numeros.map((n) => `
+      <a class="btn btn--wa numero" href="${esc(linkWhatsApp(texto, n))}" target="_blank" rel="noopener" aria-label="WhatsApp ${bonito(n)}">
+        ${icono("i-wa")}<span>${bonito(n)}</span>
+      </a>`).join("");
+  }
+
   const anio = document.getElementById("anio");
   if (anio) anio.textContent = new Date().getFullYear();
 
-  if (numero.length !== 12) {
-    console.warn("La Cuadrilla: falta poner tu número en WHATSAPP (script.js). Debe ser 52 + 10 dígitos.");
+  if (!numeros.length || numeros.some((n) => n.length !== 12)) {
+    console.warn("La Cuadrilla: revisa los números en WHATSAPP (script.js). Cada uno debe ser 52 + 10 dígitos.");
   }
 }
