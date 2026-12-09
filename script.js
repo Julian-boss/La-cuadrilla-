@@ -19,6 +19,7 @@ const WHATSAPP = [
    - servicio:  el nombre (también va en el mensaje de WhatsApp)
    - precio:    solo el número, sin $ ni comas (si lo quitas, sale "Cotiza")
    - desde:     true si el precio puede subir (se muestra "desde")
+   - hasta:     opcional, el precio más alto si es un rango (se muestra "de $1,200 a $1,600")
    - unidad:    opcional, por ejemplo "por hora", "por día", "por m²"
    - nota:      opcional, un detalle que sale debajo del nombre
    Para quitar un servicio, borra su renglón completo. */
@@ -26,6 +27,7 @@ const SERVICIOS = [
   { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 200 },
   { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 250 },
   { categoria: "Autos",    servicio: "Lavado de auto grande",            precio: 350 },
+  { categoria: "Autos",    servicio: "Detallado de auto",                precio: 1200, hasta: 1600 },
 
   { categoria: "Casa",     servicio: "Limpieza de patio",                precio: 10,  unidad: "por m²" },
   { categoria: "Casa",     servicio: "Limpieza de cochera",              precio: 200, desde: true },
@@ -108,8 +110,9 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise�
           </span>
           <span class="precio-fila__precio">
             ${tienePrecio(s) ? `
-              ${s.desde ? `<span class="precio-fila__desde">desde</span>` : ""}
+              ${s.desde ? `<span class="precio-fila__desde">desde</span>` : s.hasta ? `<span class="precio-fila__desde">de</span>` : ""}
               <span class="precio-fila__monto">${pesos(s.precio)}</span>
+              ${s.hasta ? `<span class="precio-fila__hasta">a ${pesos(s.hasta)}</span>` : ""}
               ${s.unidad ? `<span class="precio-fila__unidad">${esc(s.unidad)}</span>` : ""}`
             : `<span class="precio-fila__cotiza">Cotiza</span>`}
           </span>
