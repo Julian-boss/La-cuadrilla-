@@ -133,29 +133,11 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise√
       </div>`;
   };
 
-  const atajo = (nombre, lista) => {
-    const conPrecio = lista.filter(tienePrecio);
-    const sinUnidad = conPrecio.filter((s) => !s.unidad);
-    const base = (sinUnidad.length ? sinUnidad : conPrecio).slice().sort((a, b) => a.precio - b.precio)[0];
-    const desde = base ? `Desde ${pesos(base.precio)}${base.unidad ? ` ${esc(base.unidad)}` : ""}` : "Cotiza";
-    return `
-      <a class="atajo" href="#${slug(nombre)}">
-        ${icono(ICONOS[nombre] || "i-llave")}
-        <span class="atajo__nombre">${esc(nombre)}</span>
-        <span class="atajo__desde">${desde}</span>
-      </a>`;
-  };
-
   /* Cada lista se dibuja solo si la p√°gina tiene su lugar */
   const LISTAS = { "lista-servicios": SERVICIOS, "lista-digital": SERVICIOS_DIGITAL };
   for (const [id, datos] of Object.entries(LISTAS)) {
     const lugar = document.getElementById(id);
     if (lugar) lugar.innerHTML = agrupar(datos).map(([nombre, lista]) => categoria(nombre, lista)).join("");
-  }
-
-  const atajos = document.getElementById("atajos");
-  if (atajos) {
-    atajos.innerHTML = agrupar(SERVICIOS).map(([nombre, lista]) => atajo(nombre, lista)).join("");
   }
 
   /* Botones generales: cualquier enlace con data-wa="mensaje" abre WhatsApp */

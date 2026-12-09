@@ -25,8 +25,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
   <!-- El ?v=6 hace que los celulares bajen la versión nueva. Si cambias styles.css o script.js, súbele el número (v=6, v=7...) aquí y en la otra página. -->
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="script.js?v=6" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="script.js?v=7" defer></script>
 </head>
 <body>
 
@@ -37,34 +37,20 @@
     <symbol id="i-casa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
     <symbol id="i-mascota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></g></symbol>
     <symbol id="i-llave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol>
-    <symbol id="i-etiqueta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></g></symbol>
-    <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
-    <symbol id="i-vecinos" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
     <symbol id="i-camara" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></g></symbol>
     <symbol id="i-palomita" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
-    <symbol id="i-escudo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g></symbol>
     <symbol id="i-flecha" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
   </svg>
 
   <!-- ===================== 1. PORTADA ===================== -->
   <header class="portada seccion--negra">
     <div class="contenedor portada__grid">
-      <div class="portada__texto">
+      <div class="portada__cabeza">
         <p class="etiqueta"><span class="punto" aria-hidden="true"></span>Servicios a domicilio en tu colonia</p>
         <h1 class="portada__titulo"><span>La</span> <span>Cuadrilla</span></h1>
-        <p class="portada__sub"><span>Tú descansa.</span> <span>Nosotros le chambeamos.</span></p>
-        <p class="portada__detalle">Lavamos tu auto, limpiamos tu patio, pintamos y cuidamos a tus mascotas. Vecinos de tu colonia.</p>
-        <ul class="sellos" role="list">
-          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Pagas al terminar</li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Precios claros</li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Gente de confianza</li>
-        </ul>
-        <a class="btn btn--wa btn--grande" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener">
-          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
-          Escríbenos por WhatsApp
-        </a>
-        <p class="portada__ayuda">Te decimos precio y horario por mensaje. <a href="#servicios">Ver precios</a></p>
       </div>
+
+      <p class="portada__sub"><span>Tú descansa.</span> <span>Nosotros le chambeamos.</span></p>
 
       <div class="portada__dibujo">
         <svg viewBox="0 0 400 400" role="img" aria-label="Dibujo de una cubeta amarilla con espuma, un jalador, un rodillo de pintura, una llave y un hueso de perro">
@@ -136,9 +122,18 @@
         </svg>
       </div>
 
-      <nav class="atajos" id="atajos" aria-label="Ir a una categoría">
-        <!-- Se llena solo desde script.js con las categorías del arreglo SERVICIOS -->
-      </nav>
+      <div class="portada__accion">
+        <ul class="sellos" role="list">
+          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Pagas al terminar</li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Precios claros</li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Puntuales</li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Gente de confianza</li>
+        </ul>
+        <a class="btn btn--wa btn--grande" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener">
+          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
+          Escríbenos por WhatsApp
+        </a>
+      </div>
     </div>
   </header>
 
@@ -150,7 +145,7 @@
       <div class="contenedor servicios__grid">
         <div class="servicios__intro">
           <h2 class="titulo" id="t-servicios">Servicios y precios</h2>
-          <p class="lead">Toca un servicio y se abre WhatsApp con el mensaje ya escrito. Nomás le das enviar.</p>
+          <p class="lead">Toca uno y te cotizamos por WhatsApp.</p>
         </div>
         <div class="servicios__lista">
           <!-- La lista se genera desde script.js (arreglo SERVICIOS). Ahí cambias nombres y precios. -->
@@ -161,71 +156,24 @@
       </div>
     </section>
 
-    <!-- ===================== 3. CÓMO FUNCIONA ===================== -->
-    <section class="seccion seccion--amarilla" id="como-funciona" aria-labelledby="t-como">
-      <div class="contenedor">
-        <h2 class="titulo cabeza-seccion" id="t-como">Cómo funciona</h2>
+    <!-- ===================== 3. ASÍ DE FÁCIL ===================== -->
+    <section class="seccion seccion--amarilla facil" id="como-funciona" aria-labelledby="t-como">
+      <div class="contenedor facil__grid">
+        <h2 class="titulo facil__titulo" id="t-como">Así de fácil</h2>
         <ol class="pasos" role="list">
-          <li class="paso">
-            <span class="paso__num" aria-hidden="true">1</span>
-            <div>
-              <h3 class="paso__titulo">Nos escribes por WhatsApp</h3>
-              <p>Dinos qué necesitas. Si puedes, manda una foto y así te damos un precio más exacto.</p>
-            </div>
-          </li>
-          <li class="paso">
-            <span class="paso__num" aria-hidden="true">2</span>
-            <div>
-              <h3 class="paso__titulo">Quedamos día y hora</h3>
-              <p>Escoges cuándo te queda mejor y te lo confirmamos por mensaje.</p>
-            </div>
-          </li>
-          <li class="paso">
-            <span class="paso__num" aria-hidden="true">3</span>
-            <div>
-              <h3 class="paso__titulo">Pagas al terminar</h3>
-              <p>Revisas que todo quedó bien y hasta entonces nos pagas.</p>
-            </div>
-          </li>
+          <li class="paso"><span class="paso__num" aria-hidden="true">1</span><h3 class="paso__titulo">Nos mandas foto por WhatsApp</h3></li>
+          <li class="paso"><span class="paso__num" aria-hidden="true">2</span><h3 class="paso__titulo">Quedamos día y hora</h3></li>
+          <li class="paso"><span class="paso__num" aria-hidden="true">3</span><h3 class="paso__titulo">Pagas al terminar</h3></li>
         </ol>
       </div>
     </section>
 
-    <!-- ===================== 4. POR QUÉ LA CUADRILLA ===================== -->
-    <section class="seccion seccion--negra" id="por-que" aria-labelledby="t-porque">
-      <div class="contenedor">
-        <h2 class="titulo cabeza-seccion" id="t-porque">¿Por qué La Cuadrilla?</h2>
-        <div class="razones">
-          <article class="razon">
-            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-escudo"></use></svg></span>
-            <h3 class="razon__titulo">Pagas al terminar</h3>
-            <p>No sueltas un peso hasta ver el trabajo terminado. Primero revisas que todo quedó bien.</p>
-          </article>
-          <article class="razon">
-            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-etiqueta"></use></svg></span>
-            <h3 class="razon__titulo">Precios claros</h3>
-            <p>Los ves aquí antes de escribirnos. Lo que va por metro o por hora te lo confirmamos antes de empezar, no al final.</p>
-          </article>
-          <article class="razon">
-            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-reloj"></use></svg></span>
-            <h3 class="razon__titulo">Puntuales</h3>
-            <p>Llegamos el día y a la hora que quedamos. Si surge algo, te avisamos con tiempo.</p>
-          </article>
-          <article class="razon">
-            <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#i-vecinos"></use></svg></span>
-            <h3 class="razon__titulo">Somos de tu colonia</h3>
-            <p>Gente de confianza, no desconocidos. Nos ves en la calle y nos vas a volver a ver.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 5. ANTES Y DESPUÉS ===================== -->
+    <!-- ===================== 4. ANTES Y DESPUÉS ===================== -->
     <section class="seccion" id="antes-despues" aria-labelledby="t-galeria">
       <div class="contenedor">
         <div class="cabeza-seccion">
           <h2 class="titulo" id="t-galeria">Antes y después</h2>
-          <p class="lead">Trabajos de La Cuadrilla aquí en la colonia.</p>
+          <p class="desliza" aria-hidden="true">Desliza →</p>
         </div>
 
         <!--
@@ -281,14 +229,13 @@
 
     <div class="franja" aria-hidden="true"></div>
 
-    <!-- ===================== 6. CIERRE ===================== -->
+    <!-- ===================== 5. CIERRE ===================== -->
     <section class="seccion seccion--negra cierre" id="contacto" aria-labelledby="t-cierre">
       <div class="contenedor">
         <h2 class="titulo cierre__titulo" id="t-cierre">¿Te echamos la mano?</h2>
-        <p class="lead cierre__lead">Escríbele por WhatsApp al que te quede más a la mano. Te decimos precio y horario.</p>
         <!-- Los 3 números salen solos de la lista WHATSAPP en script.js -->
         <div class="numeros" data-numeros="Hola, vi su página. Quiero cotizar un servicio."></div>
-        <p class="cierre__ayuda">Preguntar no cuesta.</p>
+        <p class="cierre__ayuda">Escríbele al que quieras. Preguntar no cuesta.</p>
 
         <a class="digital" href="digital.html">
           <span class="digital__texto">
@@ -302,10 +249,8 @@
   </main>
 
   <footer class="pie">
-    <div class="contenedor pie__grid">
-      <p class="pie__marca">La Cuadrilla</p>
-      <p>Lavamos, cuidamos y arreglamos. Vecinos de tu colonia.<br>Atendemos solo por WhatsApp.</p>
-      <p>© <span id="anio">2026</span> La Cuadrilla</p>
+    <div class="contenedor">
+      <p><span class="pie__marca">La Cuadrilla</span> · Atendemos solo por WhatsApp · © <span id="anio">2026</span></p>
     </div>
   </footer>
 
