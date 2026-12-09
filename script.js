@@ -23,8 +23,8 @@ const WHATSAPP = [
    - nota:      opcional, un detalle que sale debajo del nombre
    Para quitar un servicio, borra su renglón completo. */
 const SERVICIOS = [
-  { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 250 },
-  { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 200 },
+  { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 200 },
+  { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 250 },
   { categoria: "Autos",    servicio: "Lavado de auto grande",            precio: 350 },
 
   { categoria: "Casa",     servicio: "Limpieza de patio",                precio: 10,  unidad: "por m²" },
