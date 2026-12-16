@@ -31,6 +31,7 @@ const SERVICIOS = [
   { categoria: "Casa",     servicio: "Limpieza de patio",                precio: 10,  unidad: "por m²" },
   { categoria: "Casa",     servicio: "Limpieza de cochera",              precio: 200, desde: true },
   { categoria: "Casa",     servicio: "Limpieza de ventanas",             precio: 20,  unidad: "por m² o ventana" },
+  { categoria: "Casa",     servicio: "Lavado de muebles y sillones" },
   { categoria: "Casa",     servicio: "Pintar rejas o bardas",            precio: 45,  unidad: "por m²", nota: "Sin la pintura" },
   { categoria: "Casa",     servicio: "Armar muebles",                    precio: 150, desde: true },
   { categoria: "Casa",     servicio: "Ayuda en mudanzas",                precio: 100, unidad: "por hora", nota: "Por persona" },
