@@ -519,3 +519,10 @@ a { color: inherit; }
   .wa-flotante .icono { width: 1.6rem; height: 1.6rem; }
   .wa-flotante__texto { display: inline; }
 }
+/* En Netlify (la-cuadrilla.netlify.app) sale abajo a la derecha el sello "Powered by Netlify"
+   (64 px de alto). Si está, el botón sube para que no lo tape, y el pie deja más espacio. */
+:root:has(#nl-badge-frame) .wa-flotante { bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
+:root:has(#nl-badge-frame) .pie { padding-bottom: calc(10rem + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) {
+  :root:has(#nl-badge-frame) .pie { padding-bottom: 5.5rem; }
+}
