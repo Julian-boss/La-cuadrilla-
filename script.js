@@ -3,14 +3,13 @@
    Aquí cambias los números de WhatsApp y los servicios y precios.
    ============================================================= */
 
-/* ---------- 1. NÚMEROS DE WHATSAPP ----------
-   52 + los 10 dígitos de cada número. El PRIMERO es el principal:
-   a ese llegan los mensajes de los servicios y del botón flotante.
-   Los tres salen en la parte de abajo de la página para que el cliente escoja. */
+/* ---------- 1. NÚMERO DE WHATSAPP ----------
+   52 + los 10 dígitos. A este número llegan todos los mensajes:
+   los de los servicios, el botón flotante y el botón de abajo de la página.
+   (Si algún día quieres agregar otro, ponlo en otro renglón: el PRIMERO
+   sigue siendo el principal y todos salen abajo como botones.) */
 const WHATSAPP = [
-  "526143638161",
-  "52 614 609 5747",
-  "52 614 406 5367",
+  "52 614 363 8161",
 ];
 
 /* ---------- 2. SERVICIOS Y PRECIOS (página principal) ----------
@@ -65,7 +64,7 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise�
   const numeros = [].concat(WHATSAPP).map((n) => String(n).replace(/\D/g, "")).filter(Boolean);
   const numero = numeros[0] || "";
 
-  /* "526146095747" → "614 609 5747" */
+  /* "526143638161" → "614 363 8161" */
   const bonito = (n) => {
     const d = n.replace(/^52/, "");
     return d.length === 10 ? `${d.slice(0, 3)} ${d.slice(3, 6)} ${d.slice(6)}` : d;
@@ -148,7 +147,7 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise�
     enlace.href = linkWhatsApp(enlace.dataset.wa || MENSAJE_GENERAL);
   }
 
-  /* Donde la página tenga data-numeros, salen los 3 números como botones */
+  /* Donde la página tenga data-numeros, salen los números de WHATSAPP como botones */
   for (const lugar of document.querySelectorAll("[data-numeros]")) {
     const texto = lugar.dataset.numeros || MENSAJE_GENERAL;
     lugar.innerHTML = numeros.map((n) => `

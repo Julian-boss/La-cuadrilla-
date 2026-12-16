@@ -439,7 +439,8 @@ a { color: inherit; }
 .numeros { display: grid; gap: .9rem; max-width: 420px; margin: 1.5rem auto 0; }
 .numero span { font-family: var(--f-precio); font-size: 1.3125rem; font-weight: 400; letter-spacing: .01em; }
 @media (min-width: 900px) {
-  .numeros { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 960px; }
+  /* Uno o varios números, siempre centrados */
+  .numeros { grid-auto-flow: column; grid-auto-columns: minmax(0, 320px); justify-content: center; max-width: 960px; }
 }
 .cierre__ayuda { margin-top: 1rem; color: var(--gris-claro); text-wrap: balance; }
 

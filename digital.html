@@ -25,8 +25,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
   <!-- El ?v=6 hace que los celulares bajen la versión nueva. Si cambias styles.css o script.js, súbele el número (v=6, v=7...) aquí y en la otra página. -->
-  <link rel="stylesheet" href="styles.css?v=10">
-  <script src="script.js?v=10" defer></script>
+  <link rel="stylesheet" href="styles.css?v=11">
+  <script src="script.js?v=11" defer></script>
 </head>
 <body class="tema-azul">
 
@@ -146,54 +146,35 @@
       <div class="contenedor">
         <div class="cabeza-seccion">
           <h2 class="titulo" id="t-trabajos">Trabajos</h2>
+          <p class="lead">Diseños de muestra: así puede quedar el de tu negocio.</p>
           <p class="desliza" aria-hidden="true">Desliza →</p>
         </div>
 
         <!--
           CÓMO CAMBIAR LAS IMÁGENES
-          1. Sube tus imágenes a la carpeta "fotos" (JPG o PNG, de preferencia cuadradas, unos 800 x 800 px).
-          2. En cada cuadro de abajo, borra el <div class="foto__relleno">...</div> completo
-             y pon en su lugar la línea <img ...> que viene en el comentario de ese cuadro.
-          3. Cambia el texto de alt="..." (describe la imagen) y el de <figcaption> si quieres.
+          Son diseños de muestra (negocios inventados). Cuando tengas trabajos de clientes
+          que te den permiso de mostrar, sube la imagen a la carpeta "fotos"
+          (vertical, unos 600 x 800 px) y cambia el src="..." y el alt="..." del cuadro.
+          Para agregar otro cuadro, copia un <figure>...</figure> completo.
         -->
         <div class="galeria">
           <figure class="foto">
-            <!-- TRABAJO 1: reemplaza el <div> de abajo por:
-                 <img src="fotos/trabajo-1.jpg" alt="Flyer de promoción para una tienda" width="800" height="800" loading="lazy"> -->
-            <div class="foto__relleno" role="img" aria-label="Espacio para imagen: flyer">
-              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
-              <strong>Trabajo 1</strong><span>Flyer</span>
-            </div>
-            <figcaption>Flyer de promoción</figcaption>
+            <img src="fotos/digital-1.jpg" alt="Flyer de ofertas de fin de semana para una tienda de abarrotes, impreso sobre una mesa de madera" width="600" height="800" loading="lazy" decoding="async">
+            <figcaption>Flyer para abarrotes</figcaption>
           </figure>
 
           <figure class="foto">
-            <!-- TRABAJO 2: reemplaza el <div> de abajo por:
-                 <img src="fotos/trabajo-2.jpg" alt="Logo para un negocio de la colonia" width="800" height="800" loading="lazy"> -->
-            <div class="foto__relleno" role="img" aria-label="Espacio para imagen: logo">
-              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
-              <strong>Trabajo 2</strong><span>Logo</span>
-            </div>
-            <figcaption>Logo</figcaption>
+            <img src="fotos/digital-2.jpg" alt="Tarjetas de presentación negras con el logo dorado de una barbería" width="600" height="800" loading="lazy" decoding="async">
+            <figcaption>Logo para barbería</figcaption>
           </figure>
 
           <figure class="foto">
-            <!-- TRABAJO 3: reemplaza el <div> de abajo por:
-                 <img src="fotos/trabajo-3.jpg" alt="Publicación para redes sociales" width="800" height="800" loading="lazy"> -->
-            <div class="foto__relleno" role="img" aria-label="Espacio para imagen: publicación para redes">
-              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
-              <strong>Trabajo 3</strong><span>Publicación</span>
-            </div>
-            <figcaption>Publicación para redes</figcaption>
+            <img src="fotos/digital-3.jpg" alt="Celular sobre la mesa mostrando una publicación de 2x1 en tacos para redes sociales" width="600" height="800" loading="lazy" decoding="async">
+            <figcaption>Publicación para taquería</figcaption>
           </figure>
 
           <figure class="foto">
-            <!-- TRABAJO 4: reemplaza el <div> de abajo por:
-                 <img src="fotos/trabajo-4.jpg" alt="Menú de una fonda" width="800" height="800" loading="lazy"> -->
-            <div class="foto__relleno" role="img" aria-label="Espacio para imagen: menú">
-              <svg class="icono" aria-hidden="true"><use href="#i-camara"></use></svg>
-              <strong>Trabajo 4</strong><span>Menú</span>
-            </div>
+            <img src="fotos/digital-4.jpg" alt="Menú impreso de una fonda sobre un mantel de cuadros rojos" width="600" height="800" loading="lazy" decoding="async">
             <figcaption>Menú para fonda</figcaption>
           </figure>
         </div>
@@ -206,9 +187,9 @@
     <section class="seccion seccion--negra cierre" id="contacto" aria-labelledby="t-cierre">
       <div class="contenedor">
         <h2 class="titulo cierre__titulo" id="t-cierre">¿Le damos una manita de gato a tu negocio?</h2>
-        <!-- Los 3 números salen solos de la lista WHATSAPP en script.js -->
+        <!-- El número sale solo de la lista WHATSAPP en script.js -->
         <div class="numeros" data-numeros="Hola, vi su página. Quiero información de flyers, logo y redes para mi negocio."></div>
-        <p class="cierre__ayuda">Escríbele al que quieras. Preguntar no cuesta.</p>
+        <p class="cierre__ayuda">Preguntar no cuesta.</p>
 
         <a class="digital" href="index.html">
           <span class="digital__texto">
