@@ -1,6 +1,6 @@
 /* =============================================================
    LA CUADRILLA · Función de la agenda del equipo (/api/agenda)
-   Guarda las citas y el dinero de los tres en Netlify Blobs.
+   Guarda las citas, el dinero y los clientes de los tres en Netlify Blobs.
    Solo contesta si le mandan la clave del equipo, que vive en
    Netlify como la variable AGENDA_CLAVE (nunca en el código).
    ============================================================= */
@@ -57,6 +57,7 @@ const limpiarCita = (c) => {
     cliente: tipo === "trabajo" ? texto(c.cliente, 60) : "",
     tel: tipo === "trabajo" ? String(c.tel ?? "").replace(/\D/g, "").slice(0, 13) : "",
     direccion: tipo === "trabajo" ? texto(c.direccion, 140) : "",
+    zona: tipo === "trabajo" ? texto(c.zona, 40) : "",
     precio: tipo === "trabajo" ? pesos(c.precio) : null,
     notas: texto(c.notas, 400),
     estado: estados.includes(c.estado) ? c.estado : "pendiente",
@@ -83,6 +84,24 @@ const limpiarMov = (m) => {
     citaId: esId(m.citaId) ? m.citaId : null,
     notas: texto(m.notas, 400),
     autor: persona(m.autor),
+    cambio: ahora(),
+  };
+};
+
+/* Un cliente: con nombre o con número (o los dos) */
+const limpiarCliente = (c) => {
+  if (!c || typeof c !== "object" || !esId(c.id)) return null;
+  const nombre = texto(c.nombre, 60);
+  const tel = String(c.tel ?? "").replace(/\D/g, "").slice(0, 13);
+  if (!nombre && !tel) return null;
+  return {
+    id: c.id,
+    nombre,
+    tel,
+    zona: texto(c.zona, 40),
+    direccion: texto(c.direccion, 140),
+    notas: texto(c.notas, 400),
+    autor: persona(c.autor),
     cambio: ahora(),
   };
 };
@@ -134,16 +153,20 @@ export const crearManejador = (abrirStore, leerClave) => async (req, context) =>
     const equipo = await leerEquipo(store);
 
     if (url.searchParams.get("todo") === "1") {
-      const [citas, movimientos] = await Promise.all([leerPrefijo(store, "cita/"), leerPrefijo(store, "mov/")]);
-      return json({ equipo, citas, movimientos });
+      const [citas, movimientos, clientes] = await Promise.all([leerPrefijo(store, "cita/"), leerPrefijo(store, "mov/"), leerPrefijo(store, "cliente/")]);
+      return json({ equipo, citas, movimientos, clientes });
     }
 
     const meses = [...new Set((url.searchParams.get("meses") || "").split(",").filter(esMes))].slice(0, MAX_MESES);
-    const porMes = await Promise.all(meses.map(async (mes) => {
-      const [citas, movimientos] = await Promise.all([leerPrefijo(store, `cita/${mes}/`), leerPrefijo(store, `mov/${mes}/`)]);
-      return { mes, citas, movimientos };
-    }));
-    return json({ equipo, meses: porMes });
+    const conClientes = url.searchParams.get("clientes") === "1";
+    const [porMes, clientes] = await Promise.all([
+      Promise.all(meses.map(async (mes) => {
+        const [citas, movimientos] = await Promise.all([leerPrefijo(store, `cita/${mes}/`), leerPrefijo(store, `mov/${mes}/`)]);
+        return { mes, citas, movimientos };
+      })),
+      conClientes ? leerPrefijo(store, "cliente/") : null,
+    ]);
+    return json({ equipo, meses: porMes, ...(clientes ? { clientes } : {}) });
   }
 
   /* ---------- Guardar y borrar ---------- */
@@ -167,6 +190,12 @@ export const crearManejador = (abrirStore, leerClave) => async (req, context) =>
         const mes = item.fecha.slice(0, 7);
         tareas.push(() => store.setJSON(llave(op.tipo, mes, item.id), item));
         if (esMes(op.mesAntes) && op.mesAntes !== mes) tareas.push(() => store.delete(llave(op.tipo, op.mesAntes, item.id)));
+      } else if (op?.accion === "guardar" && op.tipo === "cliente") {
+        const item = limpiarCliente(op.item);
+        if (!item) return json({ error: "datos", tipo: "cliente" }, 400);
+        tareas.push(() => store.setJSON(`cliente/${item.id}`, item));
+      } else if (op?.accion === "borrar" && op.tipo === "cliente" && esId(op.id)) {
+        tareas.push(() => store.delete(`cliente/${op.id}`));
       } else if (op?.accion === "borrar" && (op.tipo === "cita" || op.tipo === "mov") && esId(op.id) && esMes(op.mes)) {
         tareas.push(() => store.delete(llave(op.tipo, op.mes, op.id)));
       } else if (op?.accion === "equipo" && Array.isArray(op.nombres) && op.nombres.length === 3) {

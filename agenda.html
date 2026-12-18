@@ -23,9 +23,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
   <!-- Si cambias styles.css, perfil.css, script.js o agenda.js, súbele el número (?v=…) para que los celulares bajen la versión nueva. -->
   <link rel="stylesheet" href="styles.css?v=14">
-  <link rel="stylesheet" href="perfil.css?v=2">
+  <link rel="stylesheet" href="perfil.css?v=3">
   <script src="script.js?v=15" defer></script>
-  <script src="agenda.js?v=2" defer></script>
+  <script src="agenda.js?v=3" defer></script>
 </head>
 <body class="pagina-agenda">
 
@@ -50,12 +50,15 @@
     <symbol id="i-pase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></g></symbol>
     <symbol id="i-nota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/><path d="M15 3v6h6"/></g></symbol>
     <symbol id="i-salir" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></g></symbol>
+    <symbol id="i-clientes" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M8 2v4M16 2v4"/><circle cx="12" cy="11" r="3"/><path d="M7 20v-1a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v1"/></g></symbol>
+    <symbol id="i-buscar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></g></symbol>
+    <symbol id="i-contacto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></g></symbol>
     <symbol id="i-candado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
   </svg>
 
   <!-- =============================================================
        AGENDA DEL EQUIPO
-       Los datos (citas y dinero) se guardan en Netlify y los ven los tres.
+       Los datos (citas, dinero y clientes) se guardan en Netlify y los ven los tres.
        Para entrar se pide la clave del equipo. Todo lo dibuja agenda.js.
        ============================================================= -->
 
@@ -214,6 +217,25 @@
         </section>
       </section>
 
+      <!-- ========== CLIENTES ========== -->
+      <section id="t-clientes" aria-labelledby="ag-titulo" hidden>
+        <label class="buscar">
+          <svg class="icono" aria-hidden="true"><use href="#i-buscar"></use></svg>
+          <span class="sr-only">Buscar cliente</span>
+          <input type="search" id="buscar-cliente" placeholder="Buscar nombre, número o zona" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="filtro" id="filtro-zonas" role="group" aria-label="Ver clientes de la zona"></div>
+        <div id="lista-clientes"></div>
+        <div class="dia__botones" id="clientes-botones">
+          <button class="boton-linea" type="button" id="btn-vcf">
+            <svg class="icono" aria-hidden="true"><use href="#i-contacto"></use></svg><span id="btn-vcf-texto">Guardar en el celular</span>
+          </button>
+          <button class="boton-linea" type="button" id="btn-csv-clientes">
+            <svg class="icono" aria-hidden="true"><use href="#i-bajar"></use></svg>Bajar en Excel
+          </button>
+        </div>
+      </section>
+
       <!-- ========== EQUIPO ========== -->
       <section id="t-equipo" aria-labelledby="ag-titulo" hidden>
         <div class="equipo-grid">
@@ -234,7 +256,7 @@
 
           <section class="caja" aria-labelledby="t-copia">
             <h2 class="caja__titulo" id="t-copia">Copia de todo</h2>
-            <p class="caja__texto">Baja un archivo con todas las citas y el dinero, por si acaso. Guárdalo o mándatelo por WhatsApp.</p>
+            <p class="caja__texto">Baja un archivo con todas las citas, el dinero y los clientes, por si acaso. Guárdalo o mándatelo por WhatsApp.</p>
             <button class="boton-linea" type="button" id="btn-copia">
               <svg class="icono" aria-hidden="true"><use href="#i-bajar"></use></svg>Bajar copia
             </button>
@@ -259,6 +281,9 @@
       </button>
       <button class="ag-nav__btn" type="button" data-tab="dinero">
         <svg class="icono" aria-hidden="true"><use href="#i-dinero"></use></svg>Dinero
+      </button>
+      <button class="ag-nav__btn" type="button" data-tab="clientes">
+        <svg class="icono" aria-hidden="true"><use href="#i-clientes"></use></svg>Clientes
       </button>
       <button class="ag-nav__btn" type="button" data-tab="equipo">
         <svg class="icono" aria-hidden="true"><use href="#i-equipo"></use></svg>Equipo
@@ -318,15 +343,25 @@
             </label>
             <label class="campo">
               <span class="campo__nombre">Cliente</span>
-              <input type="text" id="c-cliente" maxlength="60" autocomplete="off">
+              <input type="text" id="c-cliente" maxlength="60" autocomplete="off" list="lista-clientes-sugeridos" placeholder="Escribe o escoge uno guardado">
+              <datalist id="lista-clientes-sugeridos"></datalist>
             </label>
             <label class="campo">
               <span class="campo__nombre">WhatsApp del cliente</span>
               <input type="tel" id="c-tel" inputmode="tel" maxlength="20" placeholder="614 123 4567" autocomplete="off">
             </label>
+            <div class="campo">
+              <label class="campo__nombre" for="c-zona">Zona</label>
+              <input type="text" id="c-zona" maxlength="40" autocomplete="off" list="zonas-sugeridas" placeholder="Ej. Cantera">
+              <div class="zonas-rapidas" data-zonas-para="c-zona"></div>
+            </div>
             <label class="campo">
-              <span class="campo__nombre">Dirección o colonia</span>
+              <span class="campo__nombre">Dirección o referencia</span>
               <input type="text" id="c-direccion" maxlength="140" autocomplete="off">
+            </label>
+            <label class="casilla" id="c-campo-guardar" hidden>
+              <input type="checkbox" id="c-guardar-cliente" checked>
+              <span>Guardar en Clientes <small>(número nuevo)</small></span>
             </label>
           </div>
 
@@ -344,6 +379,48 @@
       </div>
       <div class="hoja__botones">
         <button class="boton-borrar" type="button" id="cita-borrar" hidden>Borrar</button>
+        <button class="btn btn--wa hoja__guardar" type="submit">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ===================== HOJA: CLIENTE ===================== -->
+  <dialog class="hoja" id="hoja-cliente" aria-labelledby="cliente-titulo">
+    <form class="hoja__form" id="form-cliente" novalidate>
+      <div class="hoja__cabeza">
+        <h2 class="hoja__titulo" id="cliente-titulo">Nuevo cliente</h2>
+        <button class="hoja__cerrar" type="button" data-cerrar aria-label="Cerrar sin guardar">
+          <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+        </button>
+      </div>
+      <div class="hoja__cuerpo">
+        <div class="campos">
+          <label class="campo">
+            <span class="campo__nombre">Nombre</span>
+            <input type="text" id="k-nombre" maxlength="60" autocomplete="off" autocapitalize="words" placeholder="Ej. Juan Pérez">
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">WhatsApp o teléfono</span>
+            <input type="tel" id="k-tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="614 123 4567">
+          </label>
+          <div class="campo">
+            <label class="campo__nombre" for="k-zona">Zona</label>
+            <input type="text" id="k-zona" maxlength="40" autocomplete="off" list="zonas-sugeridas" placeholder="Ej. Cantera">
+            <div class="zonas-rapidas" data-zonas-para="k-zona"></div>
+          </div>
+          <label class="campo">
+            <span class="campo__nombre">Dirección o referencia</span>
+            <input type="text" id="k-direccion" maxlength="140" autocomplete="off" placeholder="Ej. Calle 5 #120, casa azul">
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">Notas</span>
+            <textarea id="k-notas" rows="2" maxlength="400" placeholder="Ej. tiene 2 perros, prefiere en la tarde"></textarea>
+          </label>
+        </div>
+        <p class="hoja__error" id="cliente-error" role="alert"></p>
+      </div>
+      <div class="hoja__botones">
+        <button class="boton-borrar" type="button" id="cliente-borrar" hidden>Borrar</button>
         <button class="btn btn--wa hoja__guardar" type="submit">Guardar</button>
       </div>
     </form>
@@ -436,6 +513,9 @@
       </div>
     </form>
   </dialog>
+
+  <!-- Zonas ya usadas (para sugerir al escribir la zona) -->
+  <datalist id="zonas-sugeridas"></datalist>
 
 </body>
 </html>
