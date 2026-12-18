@@ -1,0 +1,8 @@
+{
+  "name": "la-cuadrilla",
+  "private": true,
+  "description": "Página de La Cuadrilla y agenda privada del equipo",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.14"
+  }
+}

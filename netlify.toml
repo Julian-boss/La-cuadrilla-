@@ -1,0 +1,31 @@
+# La página no se compila: se sirve tal cual desde esta carpeta.
+# La agenda del equipo guarda sus datos con la función de netlify/functions/agenda.mjs,
+# que pide la clave del equipo (variable AGENDA_CLAVE en Netlify, no en este archivo).
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Archivos internos que no son páginas: que no se puedan abrir
+[[redirects]]
+  from = "/netlify/*"
+  to = "/index.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/index.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/index.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/index.html"
+  status = 404
+  force = true

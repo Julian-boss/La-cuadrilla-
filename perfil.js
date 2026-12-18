@@ -1,10 +1,10 @@
 /* =============================================================
    LA CUADRILLA · perfil.js  (solo para perfil.html)
-   Los servicios, las fotos y el horario se cambian en script.js.
+   Los servicios y las fotos se cambian en script.js.
    Aquí no necesitas cambiar nada.
    ============================================================= */
 {
-  const { esc, icono, linkWhatsApp, pesos, tienePrecio, textoPrecio, agrupar, fechaISO, fechaLarga, hora12, hora24, mayuscula, DIAS, MESES } = window.LC;
+  const { esc, icono, linkWhatsApp, pesos, tienePrecio, agrupar } = window.LC;
   const $ = (sel) => document.querySelector(sel);
 
   /* ---------- Avisito que sale abajo unos segundos ---------- */
@@ -47,10 +47,9 @@
   }
 
   /* =============================================================
-     PESTAÑAS: Trabajos · Precios · Agenda
+     PESTAÑAS: Trabajos · Precios
      ============================================================= */
-  const PANELES = ["trabajos", "precios", "agenda"];
-  const aviso = $("#pf-aviso");
+  const PANELES = ["trabajos", "precios"];
 
   const mostrar = (id, { mover = true } = {}) => {
     if (!PANELES.includes(id)) return;
@@ -61,16 +60,15 @@
       tab.setAttribute("aria-selected", activo);
       tab.tabIndex = activo ? 0 : -1;
     }
-    aviso.hidden = id === "agenda";
     if (location.hash !== `#${id}`) history.replaceState(null, "", `#${id}`);
     if (mover) {
       const tabs = $(".pf-tabs");
       const arriba = tabs.getBoundingClientRect().top + scrollY - $(".pf-barra").offsetHeight;
-      if (scrollY > arriba || id === "agenda") scrollTo({ top: arriba, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      if (scrollY > arriba) scrollTo({ top: arriba, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   };
 
-  /* Cualquier enlace a #trabajos, #precios o #agenda cambia de pestaña */
+  /* Cualquier enlace a #trabajos o #precios cambia de pestaña */
   document.addEventListener("click", (e) => {
     const cerrar = e.target.closest("[data-cerrar]");
     if (cerrar) cerrar.closest("dialog")?.close();
@@ -166,7 +164,7 @@
       icono: "i-palomita",
       slides: [
         { tipo: "paso", numero: 1, etiqueta: "Así de fácil", titulo: "Escoge el servicio", detalle: "Ve los precios en la pestaña Precios." },
-        { tipo: "paso", numero: 2, etiqueta: "Así de fácil", titulo: "Pide día y hora", detalle: "Aquí mismo en Agenda, o mándanos foto por WhatsApp." },
+        { tipo: "paso", numero: 2, etiqueta: "Así de fácil", titulo: "Escríbenos por WhatsApp", detalle: "Mándanos foto si quieres y te decimos precio, día y hora." },
         { tipo: "paso", numero: 3, etiqueta: "Así de fácil", titulo: "Pagas al terminar", detalle: "Sin anticipos. Precios claros desde el principio." },
       ],
     },
@@ -193,9 +191,12 @@
         <a class="btn btn--wa" href="${esc(linkWhatsApp(`Hola, vi su página. Quiero cotizar: ${s.servicio} para mi negocio`))}" target="_blank" rel="noopener">${icono("i-wa")}Cotizar</a>
         <a class="btn historia__btn-claro" href="digital.html">Ver más</a>`;
     }
-    return `
-      <button class="btn btn--wa" type="button" data-agendar="${esc(s.servicio || "")}">${icono("i-calendario")}Agendar</button>
-      ${s.servicio ? `<a class="btn historia__btn-claro" href="${esc(linkWhatsApp(`Hola, quiero cotizar: ${s.servicio}`))}" target="_blank" rel="noopener">${icono("i-wa")}Cotizar</a>` : ""}`;
+    if (s.servicio) {
+      return `
+        <a class="btn btn--wa" href="${esc(linkWhatsApp(`Hola, quiero cotizar: ${s.servicio}`))}" target="_blank" rel="noopener">${icono("i-wa")}Cotizar</a>
+        <a class="btn historia__btn-claro" href="#precios" data-cerrar>Ver precios</a>`;
+    }
+    return `<a class="btn btn--wa" href="${esc(linkWhatsApp(MENSAJE_GENERAL))}" target="_blank" rel="noopener">${icono("i-wa")}Escríbenos</a>`;
   };
 
   const pintarHistoria = () => {
@@ -260,187 +261,7 @@
   });
   historia.addEventListener("close", () => { barras.innerHTML = ""; pausar(false); });
 
-  /* =============================================================
-     AGENDA TU CITA
-     ============================================================= */
-  const form = $("#form-agendar");
-  const selServicio = $("#ag-servicio");
-  const cajaDias = $("#ag-dias");
-  const cajaHoras = $("#ag-horas");
-  const resumen = $("#ag-resumen");
-  const enviar = $("#ag-enviar");
-  const inNombre = $("#ag-nombre");
-  const inDireccion = $("#ag-direccion");
-  const OTRO = "Otro servicio";
-
-  /* Servicios, agrupados como en la lista de precios */
-  selServicio.insertAdjacentHTML("beforeend",
-    agrupar(SERVICIOS).map(([nombre, lista]) => `
-      <optgroup label="${esc(nombre)}">
-        ${lista.map((s) => `<option value="${esc(s.servicio)}">${esc(s.servicio)} · ${esc(textoPrecio(s))}</option>`).join("")}
-      </optgroup>`).join("") +
-    `<optgroup label="Otro"><option value="${OTRO}">Otro (te lo explico por WhatsApp)</option></optgroup>`);
-
-  const buscarServicio = (nombre) => SERVICIOS.find((s) => s.servicio === nombre);
-
-  /* Horas que todavía se pueden escoger ese día (hoy: con al menos 1 hora de aviso) */
-  const horasLibres = (iso) => {
-    const hoy = fechaISO(new Date());
-    if (iso !== hoy) return HORARIO.horas;
-    const ahora = new Date();
-    const limite = ahora.getHours() * 60 + ahora.getMinutes() + 60;
-    return HORARIO.horas.filter((h) => { const [hh, mm = 0] = h.split(":").map(Number); return hh * 60 + mm >= limite; });
-  };
-
-  const pintarDias = () => {
-    const hoy = new Date();
-    hoy.setHours(0, 0, 0, 0);
-    const dias = [];
-    for (let i = 0; i < HORARIO.diasAdelante; i++) {
-      const d = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + i);
-      const iso = fechaISO(d);
-      const descansa = HORARIO.descanso.includes(d.getDay());
-      const lleno = !descansa && !horasLibres(iso).length;
-      const arriba = i === 0 ? "Hoy" : i === 1 ? "Mañana" : DIAS[d.getDay()].slice(0, 3);
-      const abajo = descansa ? "Descanso" : lleno ? "Ya no" : MESES[d.getMonth()].slice(0, 3);
-      dias.push(`
-        <label class="dia-ag${descansa || lleno ? " dia-ag--no" : ""}">
-          <input type="radio" name="dia" value="${iso}"${descansa || lleno ? " disabled" : ""}>
-          <span class="dia-ag__arriba">${arriba}</span>
-          <span class="dia-ag__num">${d.getDate()}</span>
-          <span class="dia-ag__abajo">${abajo}</span>
-        </label>`);
-    }
-    cajaDias.innerHTML = dias.join("");
-  };
-
-  const diaElegido = () => form.querySelector('input[name="dia"]:checked')?.value || "";
-  const horaElegida = () => form.querySelector('input[name="hora"]:checked')?.value || "";
-
-  const pintarHoras = () => {
-    const dia = diaElegido();
-    const antes = horaElegida();
-    const libres = dia ? horasLibres(dia) : HORARIO.horas;
-    cajaHoras.innerHTML = HORARIO.horas.map((h) => {
-      const no = dia && !libres.includes(h);
-      const [num, ampm] = hora12(h).split(" ");
-      return `
-        <label class="hora-ag${no ? " hora-ag--no" : ""}">
-          <input type="radio" name="hora" value="${hora24(h)}"${no ? " disabled" : ""}${!no && antes === hora24(h) ? " checked" : ""}>
-          <span>${num}<small>${ampm}</small></span>
-        </label>`;
-    }).join("") + (dia ? "" : `<p class="horas__ayuda">Primero escoge el día.</p>`);
-    cajaHoras.classList.toggle("horas--espera", !dia);
-  };
-
-  /* Recordar nombre y colonia en este celular para la próxima */
-  const GUARDADO = "lc-mis-datos";
-  try {
-    const d = JSON.parse(localStorage.getItem(GUARDADO) || "{}");
-    if (d.nombre) inNombre.value = d.nombre;
-    if (d.direccion) inDireccion.value = d.direccion;
-  } catch { /* sin memoria, no pasa nada */ }
-  const guardarDatos = () => {
-    try { localStorage.setItem(GUARDADO, JSON.stringify({ nombre: inNombre.value.trim(), direccion: inDireccion.value.trim() })); } catch { /* nada */ }
-  };
-
-  const faltantes = () => {
-    const f = [];
-    if (!selServicio.value) f.push(["servicio", "el servicio", "#paso-servicio"]);
-    if (!diaElegido()) f.push(["dia", "el día", "#paso-dia"]);
-    if (!horaElegida()) f.push(["hora", "la hora", "#paso-hora"]);
-    return f;
-  };
-
-  const mensaje = () => {
-    const s = buscarServicio(selServicio.value);
-    const lineas = [
-      "Hola, quiero agendar una cita 📅",
-      `Servicio: ${selServicio.value}${s && tienePrecio(s) ? ` (${textoPrecio(s)})` : ""}`,
-      `Día: ${fechaLarga(diaElegido())}`,
-      `Hora: ${hora12(horaElegida())}`,
-    ];
-    if (inNombre.value.trim()) lineas.push(`Nombre: ${inNombre.value.trim()}`);
-    if (inDireccion.value.trim()) lineas.push(`Colonia o dirección: ${inDireccion.value.trim()}`);
-    return lineas.join("\n");
-  };
-
-  let intento = false;
-  const actualizar = () => {
-    const s = buscarServicio(selServicio.value);
-    $("#ag-precio").innerHTML = !selServicio.value ? ""
-      : s && tienePrecio(s) ? `<strong>${esc(textoPrecio(s))}</strong> · Pagas al terminar`
-      : "Te cotizamos por WhatsApp antes de ir.";
-
-    const falta = faltantes();
-    const dia = diaElegido();
-    const hora = horaElegida();
-    resumen.classList.toggle("resumen--error", intento && falta.length > 0);
-    resumen.innerHTML = `
-      <p class="resumen__titulo">Tu cita</p>
-      <ul class="resumen__lista" role="list">
-        <li>${selServicio.value ? esc(selServicio.value) : `<span class="resumen__falta">Falta el servicio</span>`}</li>
-        <li>${dia ? esc(mayuscula(fechaLarga(dia))) : `<span class="resumen__falta">Falta el día</span>`}</li>
-        <li>${hora ? esc(hora12(hora)) : `<span class="resumen__falta">Falta la hora</span>`}</li>
-      </ul>`;
-    enviar.href = falta.length ? "#agenda" : linkWhatsApp(mensaje());
-    enviar.classList.toggle("btn--apagado", falta.length > 0);
-  };
-
-  form.addEventListener("change", (e) => {
-    if (e.target.name === "dia") pintarHoras();
-    actualizar();
-  });
-  form.addEventListener("input", (e) => {
-    if (e.target === inNombre || e.target === inDireccion) { guardarDatos(); actualizar(); }
-  });
-  form.addEventListener("submit", (e) => e.preventDefault());
-
-  enviar.addEventListener("click", (e) => {
-    const falta = faltantes();
-    if (falta.length) {
-      e.preventDefault();
-      e.stopPropagation();
-      intento = true;
-      actualizar();
-      const caja = $(falta[0][2]);
-      caja.scrollIntoView({ block: "center", behavior: "smooth" });
-      caja.querySelector("select, input:not([disabled])")?.focus({ preventScroll: true });
-      avisar(`Te falta escoger ${falta.map((f) => f[1]).join(", ")}.`);
-      return;
-    }
-    avisar("Abriendo WhatsApp… manda el mensaje y te confirmamos.");
-  });
-
-  /* Desde una historia o la lista: "Agendar" con el servicio ya escogido */
-  const agendar = (servicio) => {
-    if (servicio && [...selServicio.options].some((o) => o.value === servicio)) selServicio.value = servicio;
-    actualizar();
-    mostrar("agenda");
-  };
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-agendar]");
-    if (!b) return;
-    b.closest("dialog")?.close();
-    agendar(b.dataset.agendar);
-  });
-
-  pintarDias();
-  pintarHoras();
-  actualizar();
-
-  /* Si alguien regresa a la página otro día, que las fechas no queden viejas */
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState !== "visible") return;
-    const elegido = diaElegido();
-    pintarDias();
-    const radio = elegido && cajaDias.querySelector(`input[value="${elegido}"]:not([disabled])`);
-    if (radio) radio.checked = true;
-    pintarHoras();
-    actualizar();
-  });
-
-  /* ---------- Al abrir: la pestaña que diga el enlace (#agenda, #precios…) ---------- */
+  /* ---------- Al abrir: la pestaña que diga el enlace (#precios) ---------- */
   const inicial = location.hash.slice(1);
   if (PANELES.includes(inicial) && inicial !== "trabajos") {
     mostrar(inicial, { mover: false });

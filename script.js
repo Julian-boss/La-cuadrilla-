@@ -93,15 +93,11 @@ const FOTOS = [
   { foto: "trabajo-5.jpg",  texto: "Tablero de razer",      alt: "Tablero y volante de un razer recién limpiados" },
 ];
 
-/* ---------- 5. HORARIO PARA AGENDAR (perfil.html) ----------
-   - horas:        las horas que el cliente puede escoger (formato 24 h: "13:00" es la 1 de la tarde)
-   - descanso:     días que no trabajan: 0 = domingo, 1 = lunes … 6 = sábado.
-                   Ejemplo: [0] para descansar los domingos. Vacío [] = todos los días.
-   - diasAdelante: cuántos días hacia adelante se puede pedir cita */
+/* ---------- 5. HORAS DE TRABAJO (agenda del equipo) ----------
+   Las horas que salen sugeridas al apuntar una cita
+   (formato 24 h: "13:00" es la 1 de la tarde). */
 const HORARIO = {
   horas: ["8:00", "9:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
-  descanso: [],
-  diasAdelante: 21,
 };
 
 /* Mensaje de los botones generales de WhatsApp */
