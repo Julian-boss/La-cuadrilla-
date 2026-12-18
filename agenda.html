@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <!-- La dirección de GitHub (julian-boss.github.io) pasa sola al enlace corto -->
+  <script>
+    if (location.hostname.endsWith("github.io")) location.replace("https://la-cuadrilla.netlify.app/agenda" + location.hash);
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Página solo para el equipo: que no salga en Google -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Agenda · La Cuadrilla</title>
+  <meta name="theme-color" content="#0B0B0F">
+  <!-- Para que se vea como app si la agregas a la pantalla de inicio del celular -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Agenda">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0F'/%3E%3Cpath d='M10 12h8v32h11v8H10z' fill='%23FFD000'/%3E%3Cpath d='M54 12H40a7 7 0 0 0-7 7v26a7 7 0 0 0 7 7h14v-8H41V20h13z' fill='%23FFD000'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
+  <!-- Si cambias styles.css, perfil.css, script.js o agenda.js, súbele el número (?v=…) para que los celulares bajen la versión nueva. -->
+  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="perfil.css?v=1">
+  <script src="script.js?v=14" defer></script>
+  <script src="agenda.js?v=1" defer></script>
+</head>
+<body class="pagina-agenda">
+
+  <!-- Íconos (se usan con <use href="#nombre">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.4Z"/></symbol>
+    <symbol id="i-carro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
+    <symbol id="i-mascota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></g></symbol>
+    <symbol id="i-paleta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1" fill="currentColor"/><circle cx="17.5" cy="10.5" r="1" fill="currentColor"/><circle cx="8.5" cy="7.5" r="1" fill="currentColor"/><circle cx="6.5" cy="12.5" r="1" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/></g></symbol>
+    <symbol id="i-llave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol>
+    <symbol id="i-palomita" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+    <symbol id="i-atras" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></g></symbol>
+    <symbol id="i-adelante" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></g></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></g></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0B0B0F"/><path d="M10 12h8v32h11v8H10z" fill="#FFD000"/><path d="M54 12H40a7 7 0 0 0-7 7v26a7 7 0 0 0 7 7h14v-8H41V20h13z" fill="#FFD000"/></symbol>
+    <symbol id="i-mas" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-lapiz" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></g></symbol>
+    <symbol id="i-portapapeles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></g></symbol>
+    <symbol id="i-bajar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
+    <symbol id="i-subir" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></g></symbol>
+    <symbol id="i-lista" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></g></symbol>
+  </svg>
+
+  <!-- ===================== CABEZA ===================== -->
+  <header class="ag-cabeza seccion--negra">
+    <div class="contenedor">
+      <a class="volver" href="perfil.html">← Perfil</a>
+      <div class="ag-cabeza__fila">
+        <div>
+          <p class="etiqueta"><span class="punto" aria-hidden="true"></span>Agenda del equipo</p>
+          <h1 class="ag-titulo">Citas</h1>
+          <p class="ag-hoy" id="ag-hoy"></p>
+        </div>
+        <button class="btn btn--wa ag-nueva" type="button" data-nueva>
+          <svg class="icono" aria-hidden="true"><use href="#i-mas"></use></svg>Nueva cita
+        </button>
+      </div>
+
+      <!-- Resumen: se llena solo con las citas guardadas -->
+      <ul class="ag-resumen" id="ag-resumen" role="list"></ul>
+    </div>
+  </header>
+
+  <div class="franja" aria-hidden="true"></div>
+
+  <main class="contenedor ag-main">
+    <p class="ag-alerta" id="ag-sin-memoria" hidden>
+      Este navegador no deja guardar datos (¿modo incógnito?). Abre la agenda en una ventana normal para que no se pierdan tus citas.
+    </p>
+
+    <!-- Calendario o lista -->
+    <div class="segmento" role="tablist" aria-label="Cómo ver las citas">
+      <button class="segmento__btn" type="button" role="tab" id="tab-calendario" aria-controls="vista-calendario" aria-selected="true">
+        <svg class="icono" aria-hidden="true"><use href="#i-calendario"></use></svg>Calendario
+      </button>
+      <button class="segmento__btn" type="button" role="tab" id="tab-lista" aria-controls="vista-lista" aria-selected="false" tabindex="-1">
+        <svg class="icono" aria-hidden="true"><use href="#i-lista"></use></svg>Próximas
+      </button>
+    </div>
+
+    <!-- ===================== VISTA: CALENDARIO ===================== -->
+    <section class="ag-vista ag-vista--cal" id="vista-calendario" role="tabpanel" aria-labelledby="tab-calendario">
+      <div class="cal">
+        <div class="cal__cabeza">
+          <button class="cal__flecha" type="button" data-mes="-1" aria-label="Mes anterior">
+            <svg class="icono" aria-hidden="true"><use href="#i-atras"></use></svg>
+          </button>
+          <h2 class="cal__mes" id="cal-mes" aria-live="polite"></h2>
+          <button class="cal__flecha" type="button" data-mes="1" aria-label="Mes siguiente">
+            <svg class="icono" aria-hidden="true"><use href="#i-adelante"></use></svg>
+          </button>
+          <button class="cal__hoy" type="button" data-ir-hoy>Hoy</button>
+        </div>
+        <div class="cal__semana" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+        <div class="cal__dias" id="cal-dias"></div>
+      </div>
+
+      <div class="dia">
+        <div class="dia__cabeza">
+          <h2 class="dia__titulo" id="dia-titulo"></h2>
+          <p class="dia__cuenta" id="dia-cuenta"></p>
+        </div>
+        <ol class="citas" id="dia-citas" role="list"></ol>
+        <div class="dia__botones">
+          <button class="boton-linea" type="button" data-nueva-dia>
+            <svg class="icono" aria-hidden="true"><use href="#i-mas"></use></svg>Cita este día
+          </button>
+          <a class="boton-linea" id="dia-compartir" href="#" target="_blank" rel="noopener">
+            <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>Mandar el día
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VISTA: PRÓXIMAS ===================== -->
+    <section class="ag-vista" id="vista-lista" role="tabpanel" aria-labelledby="tab-lista" hidden>
+      <div id="lista-citas"></div>
+      <button class="boton-linea boton-linea--ancho" type="button" id="ver-pasadas" aria-expanded="false">Ver citas pasadas</button>
+      <div id="lista-pasadas" hidden></div>
+    </section>
+
+    <!-- ===================== RESPALDO ===================== -->
+    <section class="respaldo" aria-labelledby="t-respaldo">
+      <h2 class="respaldo__titulo" id="t-respaldo">Tus citas se guardan en este celular</h2>
+      <p>No se suben a internet: solo las ve quien tenga este celular. Si cambias de celular o borras los datos del navegador se pierden, así que guarda una copia de vez en cuando (y mándatela por WhatsApp).</p>
+      <div class="respaldo__botones">
+        <button class="boton-linea" type="button" id="btn-descargar">
+          <svg class="icono" aria-hidden="true"><use href="#i-bajar"></use></svg>Guardar copia
+        </button>
+        <label class="boton-linea">
+          <svg class="icono" aria-hidden="true"><use href="#i-subir"></use></svg>Cargar copia
+          <input class="sr-only" type="file" id="in-cargar" accept=".json,application/json">
+        </label>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p><span class="pie__marca">La Cuadrilla</span> · Agenda del equipo</p>
+    </div>
+  </footer>
+
+  <!-- ===================== HOJA: NUEVA / EDITAR CITA ===================== -->
+  <dialog class="hoja" id="hoja" aria-labelledby="hoja-titulo">
+    <form class="hoja__form" id="form-cita" novalidate>
+      <div class="hoja__cabeza">
+        <h2 class="hoja__titulo" id="hoja-titulo">Nueva cita</h2>
+        <button class="hoja__cerrar" type="button" data-cerrar aria-label="Cerrar sin guardar">
+          <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+        </button>
+      </div>
+
+      <div class="hoja__cuerpo">
+        <details class="pegar" id="pegar">
+          <summary><svg class="icono" aria-hidden="true"><use href="#i-portapapeles"></use></svg>¿Te llegó por WhatsApp? Pega el mensaje</summary>
+          <p class="pegar__ayuda">Copia el mensaje del cliente (el que dice "quiero agendar una cita") y pégalo aquí: se llenan solos el servicio, el día y la hora.</p>
+          <textarea id="pegar-texto" rows="4" placeholder="Pega aquí el mensaje…"></textarea>
+          <button class="boton-linea" type="button" id="btn-pegar" hidden>
+            <svg class="icono" aria-hidden="true"><use href="#i-portapapeles"></use></svg>Pegar lo que copié
+          </button>
+          <p class="pegar__ok" id="pegar-ok" aria-live="polite"></p>
+        </details>
+
+        <div class="campos">
+          <label class="campo">
+            <span class="campo__nombre">Servicio</span>
+            <span class="selector"><select id="f-servicio" required></select></span>
+          </label>
+          <label class="campo" id="campo-otro" hidden>
+            <span class="campo__nombre">¿Qué servicio?</span>
+            <input type="text" id="f-otro" maxlength="80">
+          </label>
+          <div class="campos__dos">
+            <label class="campo">
+              <span class="campo__nombre">Día</span>
+              <input type="date" id="f-fecha" required>
+            </label>
+            <label class="campo">
+              <span class="campo__nombre">Hora</span>
+              <input type="time" id="f-hora" list="horas-sugeridas" required>
+              <datalist id="horas-sugeridas"></datalist>
+            </label>
+          </div>
+          <label class="campo">
+            <span class="campo__nombre">Precio</span>
+            <span class="campo__pesos"><input type="number" id="f-precio" inputmode="numeric" min="0" step="1" placeholder="Sin precio"></span>
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">Cliente</span>
+            <input type="text" id="f-cliente" maxlength="60" autocomplete="off">
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">WhatsApp del cliente</span>
+            <input type="tel" id="f-tel" inputmode="tel" maxlength="20" placeholder="614 123 4567" autocomplete="off">
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">Dirección o colonia</span>
+            <input type="text" id="f-direccion" maxlength="140" autocomplete="off">
+          </label>
+          <label class="campo">
+            <span class="campo__nombre">Notas</span>
+            <textarea id="f-notas" rows="2" maxlength="400" placeholder="Ej. dejar la llave con la vecina, perro bravo…"></textarea>
+          </label>
+
+          <fieldset class="campo estados">
+            <legend class="campo__nombre">¿Cómo va?</legend>
+            <div class="estados__opciones" id="f-estados"></div>
+          </fieldset>
+        </div>
+        <p class="hoja__error" id="hoja-error" role="alert"></p>
+      </div>
+
+      <div class="hoja__botones">
+        <button class="boton-borrar" type="button" id="btn-borrar" hidden>Borrar</button>
+        <button class="btn btn--wa hoja__guardar" type="submit">Guardar cita</button>
+      </div>
+    </form>
+  </dialog>
+
+</body>
+</html>

@@ -9,6 +9,7 @@
      4. Secciones de la página principal (portada, cierre, pie)
      5. Botón flotante de WhatsApp
    El tema azul de digital.html está al final de la parte 1.
+   Lo de perfil.html y agenda.html está aparte, en perfil.css.
    ============================================================= */
 
 /* ---------- 1. Colores, fuentes y medidas ---------- */
@@ -26,6 +27,9 @@
   --gris-claro: #B8BBC5;       /* texto secundario sobre negro */
   --amarillo-oscuro: #A88800;  /* sombra del botón sobre negro */
   --amarillo-suave: #FFF4C2;   /* fondo al pasar sobre una fila */
+  --linea-fuerte: #C9C3B2;     /* bordes suaves sobre papel */
+  --verde: #1F7A4D;            /* citas terminadas */
+  --rojo: #B3261E;             /* borrar y errores */
 
   /* Fuentes */
   --f-titulo: "Anton", Impact, "Arial Narrow", sans-serif;
@@ -76,6 +80,7 @@ body {
 }
 
 h1, h2, h3, p, figure { margin: 0; }
+[hidden] { display: none !important; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
 a { color: inherit; }
@@ -463,6 +468,26 @@ a { color: inherit; }
   transition: border-color .15s ease;
 }
 .digital:hover { border-color: var(--amarillo); }
+.digital--pegado { margin-top: .75rem; }
+
+/* Enlace "O escoge día y hora" debajo del botón de la portada */
+.agenda-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 44px;
+  margin-top: .75rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--amarillo);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.agenda-link .icono { width: 1.25rem; height: 1.25rem; color: var(--amarillo); }
+@media (min-width: 600px) {
+  .agenda-link { justify-content: flex-start; }
+}
 .digital__texto { flex: 1; }
 .digital__etiqueta { display: block; margin-bottom: .15rem; font-size: .875rem; font-weight: 600; color: var(--amarillo); }
 .digital__flecha {

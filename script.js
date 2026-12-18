@@ -1,6 +1,7 @@
 /* =============================================================
    LA CUADRILLA · script.js
-   Aquí cambias los números de WhatsApp y los servicios y precios.
+   Aquí cambias el número de WhatsApp, los servicios y precios,
+   las fotos de los trabajos y el horario para agendar citas.
    ============================================================= */
 
 /* ---------- 1. NÚMERO DE WHATSAPP ----------
@@ -21,12 +22,13 @@ const WHATSAPP = [
    - hasta:     opcional, el precio más alto si es un rango (se muestra "de $1,200 a $1,600")
    - unidad:    opcional, por ejemplo "por hora", "por día", "por m²"
    - nota:      opcional, un detalle que sale debajo del nombre
+   - foto:      opcional, una foto de la carpeta "fotos" para su historia en perfil.html
    Para quitar un servicio, borra su renglón completo. */
 const SERVICIOS = [
-  { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 200 },
-  { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 250 },
-  { categoria: "Autos",    servicio: "Lavado de auto grande",            precio: 350 },
-  { categoria: "Autos",    servicio: "Detallado de auto",                precio: 1200, hasta: 1600 },
+  { categoria: "Autos",    servicio: "Lavado de auto chico",             precio: 200,  foto: "trabajo-2.jpg" },
+  { categoria: "Autos",    servicio: "Lavado de auto mediano",           precio: 250,  foto: "trabajo-28.jpg" },
+  { categoria: "Autos",    servicio: "Lavado de auto grande",            precio: 350,  foto: "trabajo-8.jpg" },
+  { categoria: "Autos",    servicio: "Detallado de auto",                precio: 1200, hasta: 1600, foto: "trabajo-11.jpg" },
 
   { categoria: "Casa",     servicio: "Limpieza de patio",                precio: 10,  unidad: "por m²" },
   { categoria: "Casa",     servicio: "Limpieza de cochera",              precio: 200, desde: true },
@@ -46,10 +48,61 @@ const SERVICIOS = [
    Para poner precio, agrega por ejemplo   precio: 300,   o   precio: 300, desde: true,
    Sin precio, la fila dice "Cotiza". */
 const SERVICIOS_DIGITAL = [
-  { categoria: "Diseño", servicio: "Flyer",                       nota: "Promociones, eventos o menú" },
-  { categoria: "Diseño", servicio: "Logo",                        nota: "Letrero, tarjetas y redes" },
-  { categoria: "Diseño", servicio: "Imágenes para redes sociales", nota: "Publicaciones, foto de perfil y portada" },
+  { categoria: "Diseño", servicio: "Flyer",                       nota: "Promociones, eventos o menú",              foto: "digital-1.jpg" },
+  { categoria: "Diseño", servicio: "Logo",                        nota: "Letrero, tarjetas y redes",                foto: "digital-2.jpg" },
+  { categoria: "Diseño", servicio: "Imágenes para redes sociales", nota: "Publicaciones, foto de perfil y portada", foto: "digital-3.jpg" },
 ];
+
+/* ---------- 4. FOTOS DE TRABAJOS ----------
+   Salen en la galería de la página principal y en la cuadrícula de perfil.html.
+   CÓMO AGREGAR UNA FOTO NUEVA
+   1. Súbela a la carpeta "fotos" (JPG vertical, 600 x 800 px, sin placas ni caras visibles).
+   2. Copia un renglón de abajo y pégalo HASTA ARRIBA de la lista (lo más nuevo sale primero).
+   3. Cambia el archivo (foto), el título corto (texto) y la descripción para quien no ve la foto (alt). */
+const FOTOS = [
+  { foto: "trabajo-19.jpg", texto: "Lavado de pickup",      alt: "Costado de pickup roja brillando después del lavado" },
+  { foto: "trabajo-20.jpg", texto: "Lavado de pickup",      alt: "Frente de pickup roja recién lavada" },
+  { foto: "trabajo-21.jpg", texto: "Espuma activa",         alt: "Pickup roja cubierta de espuma durante el lavado" },
+  { foto: "trabajo-22.jpg", texto: "Parrilla sin bichos",   alt: "Parrilla de pickup limpia, sin bichos" },
+  { foto: "trabajo-23.jpg", texto: "Lavado de pickup",      alt: "Puerta de pickup roja limpia y brillando" },
+  { foto: "trabajo-24.jpg", texto: "Interior de pickup",    alt: "Tablero y volante de pickup recién limpiados" },
+  { foto: "trabajo-25.jpg", texto: "Lavado de Tacoma",      alt: "Pickup plateada recién lavada frente a la casa" },
+  { foto: "trabajo-26.jpg", texto: "Lavado de Tacoma",      alt: "Costado de pickup plateada recién lavada" },
+  { foto: "trabajo-27.jpg", texto: "Interior de Tacoma",    alt: "Asientos y tablero de pickup recién limpiados" },
+  { foto: "trabajo-28.jpg", texto: "Lavado de camioneta",   alt: "Camioneta roja recién lavada en la cochera" },
+  { foto: "trabajo-29.jpg", texto: "Lavado de camioneta",   alt: "Parte trasera de camioneta roja brillando" },
+  { foto: "trabajo-30.jpg", texto: "Lavado de noche",       alt: "Auto cubierto de espuma, lavado de noche" },
+  { foto: "trabajo-31.jpg", texto: "Lavado de noche",       alt: "Camioneta gris con espuma en la cochera, de noche" },
+  { foto: "trabajo-11.jpg", texto: "Detallado de interior", alt: "Asientos traseros de piel recién limpiados" },
+  { foto: "trabajo-12.jpg", texto: "Asientos de piel",      alt: "Asientos de piel limpios vistos desde atrás" },
+  { foto: "trabajo-13.jpg", texto: "Puerta por dentro",     alt: "Panel de piel de la puerta del conductor recién limpiado" },
+  { foto: "trabajo-14.jpg", texto: "Puerta trasera",        alt: "Panel de la puerta trasera limpio y brillando" },
+  { foto: "trabajo-15.jpg", texto: "Consola",               alt: "Consola central y palanca de cambios recién limpiadas" },
+  { foto: "trabajo-16.jpg", texto: "Tablero",               alt: "Tablero y pantalla recién limpiados" },
+  { foto: "trabajo-17.jpg", texto: "Guantera y tapete",     alt: "Guantera y tapete del copiloto aspirados" },
+  { foto: "trabajo-18.jpg", texto: "Volante",               alt: "Volante y tablero recién limpiados" },
+  { foto: "trabajo-6.jpg",  texto: "Lavado con espuma",     alt: "Auto cubierto de espuma durante el lavado" },
+  { foto: "trabajo-7.jpg",  texto: "Lavado de auto",        alt: "Auto negro brillando después del lavado" },
+  { foto: "trabajo-8.jpg",  texto: "Lavado de camioneta",   alt: "Camioneta blanca limpia en la cochera" },
+  { foto: "trabajo-9.jpg",  texto: "Lavado de camioneta",   alt: "Pickup blanca recién lavada en la cochera" },
+  { foto: "trabajo-10.jpg", texto: "Lavado de camioneta",   alt: "Costado de una pickup negra recién lavada" },
+  { foto: "trabajo-1.jpg",  texto: "Lavado de razer",       alt: "Razer limpio y brillando después del lavado" },
+  { foto: "trabajo-2.jpg",  texto: "Lavado de auto",        alt: "Auto gris en la cochera durante el lavado" },
+  { foto: "trabajo-3.jpg",  texto: "Asientos de razer",     alt: "Asientos de un razer recién lavados" },
+  { foto: "trabajo-4.jpg",  texto: "Lavado de auto",        alt: "Costado de un auto gris recién lavado" },
+  { foto: "trabajo-5.jpg",  texto: "Tablero de razer",      alt: "Tablero y volante de un razer recién limpiados" },
+];
+
+/* ---------- 5. HORARIO PARA AGENDAR (perfil.html) ----------
+   - horas:        las horas que el cliente puede escoger (formato 24 h: "13:00" es la 1 de la tarde)
+   - descanso:     días que no trabajan: 0 = domingo, 1 = lunes … 6 = sábado.
+                   Ejemplo: [0] para descansar los domingos. Vacío [] = todos los días.
+   - diasAdelante: cuántos días hacia adelante se puede pedir cita */
+const HORARIO = {
+  horas: ["8:00", "9:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
+  descanso: [],
+  diasAdelante: 21,
+};
 
 /* Mensaje de los botones generales de WhatsApp */
 const MENSAJE_GENERAL = "Hola, vi su página. Quiero cotizar un servicio.";
@@ -136,6 +189,22 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise�
       </div>`;
   };
 
+  /* Texto corto del precio: "$200", "desde $200", "de $1,200 a $1,600 por m²" o "Cotiza" */
+  const textoPrecio = (s) => {
+    if (!tienePrecio(s)) return "Cotiza";
+    const base = s.hasta ? `de ${pesos(s.precio)} a ${pesos(s.hasta)}` : `${s.desde ? "desde " : ""}${pesos(s.precio)}`;
+    return s.unidad ? `${base} ${s.unidad}` : base;
+  };
+
+  /* Galería de trabajos: donde la página tenga data-galeria salen las FOTOS */
+  for (const lugar of document.querySelectorAll("[data-galeria]")) {
+    lugar.innerHTML = FOTOS.map((f) => `
+      <figure class="foto">
+        <img src="fotos/${esc(f.foto)}" alt="${esc(f.alt || f.texto)}" width="600" height="800" loading="lazy" decoding="async">
+        <figcaption>${esc(f.texto)}</figcaption>
+      </figure>`).join("");
+  }
+
   /* Cada lista se dibuja solo si la página tiene su lugar */
   const LISTAS = { "lista-servicios": SERVICIOS, "lista-digital": SERVICIOS_DIGITAL };
   for (const [id, datos] of Object.entries(LISTAS)) {
@@ -159,6 +228,33 @@ const ICONOS = { Autos: "i-carro", Casa: "i-casa", Mascotas: "i-mascota", "Dise�
 
   const anio = document.getElementById("anio");
   if (anio) anio.textContent = new Date().getFullYear();
+
+  /* Fechas y horas en español (las usan perfil.html y agenda.html) */
+  const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const dos = (n) => String(n).padStart(2, "0");
+  /* Date → "2026-12-19" (con la hora del celular, no la de Londres) */
+  const fechaISO = (d) => `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`;
+  /* "2026-12-19" → Date a medianoche */
+  const leerFecha = (iso) => { const [a, m, d] = iso.split("-").map(Number); return new Date(a, m - 1, d); };
+  /* "2026-12-19" → "viernes 19 de diciembre" */
+  const fechaLarga = (iso) => { const d = leerFecha(iso); return `${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`; };
+  /* "13:00" → "1:00 pm" */
+  const hora12 = (h) => {
+    const [hh, mm = "00"] = String(h).split(":");
+    const n = Number(hh);
+    return `${n % 12 || 12}:${dos(mm)} ${n < 12 ? "am" : "pm"}`;
+  };
+  /* "9:00" → "09:00" (para ordenar y para los campos de hora) */
+  const hora24 = (h) => { const [hh, mm = "00"] = String(h).split(":"); return `${dos(Number(hh))}:${dos(mm)}`; };
+  const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+
+  /* Todo lo que necesitan perfil.js y agenda.js */
+  window.LC = {
+    numero, numeros, bonito, linkWhatsApp, pesos, esc, slug, icono, minuscula, mayuscula,
+    tienePrecio, textoPrecio, agrupar, categoria,
+    DIAS, MESES, fechaISO, leerFecha, fechaLarga, hora12, hora24,
+  };
 
   if (!numeros.length || numeros.some((n) => n.length !== 12)) {
     console.warn("La Cuadrilla: revisa los números en WHATSAPP (script.js). Cada uno debe ser 52 + 10 dígitos.");

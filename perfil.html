@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <!-- La dirección de GitHub (julian-boss.github.io) pasa sola al enlace corto -->
+  <script>
+    if (location.hostname.endsWith("github.io")) location.replace("https://la-cuadrilla.netlify.app/perfil" + location.hash);
+  </script>
+  <link rel="canonical" href="https://la-cuadrilla.netlify.app/perfil">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Cuadrilla · Trabajos, precios y agenda</title>
+  <meta name="description" content="Ve nuestros trabajos y precios, y agenda tu cita: escoge el servicio, el día y la hora. Te confirmamos por WhatsApp y pagas al terminar.">
+  <meta name="theme-color" content="#FBFAF5">
+
+  <!-- Vista previa cuando compartes el link (WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="La Cuadrilla">
+  <meta property="og:title" content="La Cuadrilla · Agenda tu cita">
+  <meta property="og:description" content="Ve nuestros trabajos y precios. Escoge día y hora, te confirmamos por WhatsApp y pagas al terminar.">
+  <meta property="og:image" content="https://la-cuadrilla.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La Cuadrilla: lavamos, cuidamos y arreglamos. Vecinos de tu colonia.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0F'/%3E%3Cpath d='M10 12h8v32h11v8H10z' fill='%23FFD000'/%3E%3Cpath d='M54 12H40a7 7 0 0 0-7 7v26a7 7 0 0 0 7 7h14v-8H41V20h13z' fill='%23FFD000'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
+  <!-- Si cambias styles.css, perfil.css, script.js o perfil.js, súbele el número (?v=…) para que los celulares bajen la versión nueva. -->
+  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="perfil.css?v=1">
+  <script src="script.js?v=14" defer></script>
+  <script src="perfil.js?v=1" defer></script>
+</head>
+<body class="pagina-perfil">
+
+  <!-- Íconos (se usan con <use href="#nombre">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.4Z"/></symbol>
+    <symbol id="i-carro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
+    <symbol id="i-mascota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></g></symbol>
+    <symbol id="i-paleta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1" fill="currentColor"/><circle cx="17.5" cy="10.5" r="1" fill="currentColor"/><circle cx="8.5" cy="7.5" r="1" fill="currentColor"/><circle cx="6.5" cy="12.5" r="1" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/></g></symbol>
+    <symbol id="i-llave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol>
+    <symbol id="i-palomita" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+    <symbol id="i-atras" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></g></symbol>
+    <symbol id="i-adelante" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></g></symbol>
+    <symbol id="i-puntos" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></g></symbol>
+    <symbol id="i-cuadricula" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="9.5" y="3" width="5" height="5" rx="1"/><rect x="16" y="3" width="5" height="5" rx="1"/><rect x="3" y="9.5" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><rect x="16" y="9.5" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><rect x="9.5" y="16" width="5" height="5" rx="1"/><rect x="16" y="16" width="5" height="5" rx="1"/></g></symbol>
+    <symbol id="i-etiqueta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></g></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></g></symbol>
+    <symbol id="i-compartir" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-candado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0B0B0F"/><path d="M10 12h8v32h11v8H10z" fill="#FFD000"/><path d="M54 12H40a7 7 0 0 0-7 7v26a7 7 0 0 0 7 7h14v-8H41V20h13z" fill="#FFD000"/></symbol>
+  </svg>
+
+  <!-- ===================== BARRA DE ARRIBA ===================== -->
+  <header class="pf-barra">
+    <a class="pf-barra__btn" href="index.html" aria-label="Volver a la página principal">
+      <svg class="icono" aria-hidden="true"><use href="#i-atras"></use></svg>
+    </a>
+    <h1 class="pf-barra__nombre">La Cuadrilla</h1>
+    <button class="pf-barra__btn" type="button" data-compartir aria-label="Compartir esta página">
+      <svg class="icono" aria-hidden="true"><use href="#i-puntos"></use></svg>
+    </button>
+  </header>
+
+  <main class="pf">
+    <!-- ===================== CABEZA DEL PERFIL ===================== -->
+    <section class="pf-cabeza" aria-label="Sobre La Cuadrilla">
+      <div class="pf-avatar">
+        <svg viewBox="0 0 64 64" role="img" aria-label="Logo de La Cuadrilla"><use href="#i-logo"></use></svg>
+      </div>
+
+      <div class="pf-datos">
+        <p class="pf-nombre">Lavamos, cuidamos y arreglamos</p>
+        <!-- Los números de trabajos y servicios se cuentan solos desde script.js -->
+        <ul class="pf-numeros" role="list">
+          <li><strong data-cuenta="fotos">31</strong> trabajos</li>
+          <li><strong data-cuenta="servicios">14</strong> servicios</li>
+          <li><strong>$0</strong> cotizar</li>
+        </ul>
+      </div>
+
+      <div class="pf-bio">
+        <p class="pf-bio__cat">Servicios a domicilio</p>
+        <p>Autos · Casa · Mascotas · Negocios</p>
+        <p>Tú descansa, nosotros le chambeamos.</p>
+        <p class="pf-bio__sellos">
+          <span><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Pagas al terminar</span>
+          <span><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Precios claros</span>
+          <span><svg class="icono" aria-hidden="true"><use href="#i-palomita"></use></svg>Puntuales</span>
+        </p>
+        <p class="pf-bio__lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg>Vamos a tu casa, en tu colonia</p>
+      </div>
+
+      <div class="pf-botones">
+        <a class="pf-btn pf-btn--fuerte" href="#agenda">
+          <svg class="icono" aria-hidden="true"><use href="#i-calendario"></use></svg>Agendar
+        </a>
+        <a class="pf-btn" href="#contacto" data-wa="Hola, vi su página. Quiero cotizar un servicio." target="_blank" rel="noopener">
+          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>Mensaje
+        </a>
+        <button class="pf-btn" type="button" data-compartir>
+          <svg class="icono" aria-hidden="true"><use href="#i-compartir"></use></svg>Compartir
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== HISTORIAS DESTACADAS ===================== -->
+    <!-- Se arman solas con las categorías de SERVICIOS (script.js). Cada servicio es una historia. -->
+    <section class="pf-destacadas" aria-label="Historias destacadas">
+      <ul class="destacadas" id="destacadas" role="list"></ul>
+    </section>
+
+    <!-- ===================== PESTAÑAS ===================== -->
+    <nav class="pf-tabs" role="tablist" aria-label="Secciones del perfil">
+      <a class="pf-tab" role="tab" id="tab-trabajos" href="#trabajos" aria-controls="trabajos" aria-selected="true">
+        <svg class="icono" aria-hidden="true"><use href="#i-cuadricula"></use></svg><span>Trabajos</span>
+      </a>
+      <a class="pf-tab" role="tab" id="tab-precios" href="#precios" aria-controls="precios" aria-selected="false" tabindex="-1">
+        <svg class="icono" aria-hidden="true"><use href="#i-etiqueta"></use></svg><span>Precios</span>
+      </a>
+      <a class="pf-tab" role="tab" id="tab-agenda" href="#agenda" aria-controls="agenda" aria-selected="false" tabindex="-1">
+        <svg class="icono" aria-hidden="true"><use href="#i-calendario"></use></svg><span>Agenda</span>
+      </a>
+    </nav>
+
+    <!-- Trabajos: la cuadrícula sale de la lista FOTOS en script.js -->
+    <section class="pf-panel" id="trabajos" role="tabpanel" aria-labelledby="tab-trabajos">
+      <ul class="cuadricula" id="cuadricula" role="list"></ul>
+    </section>
+
+    <!-- Precios: la misma lista de la página principal -->
+    <section class="pf-panel pf-panel--precios" id="precios" role="tabpanel" aria-labelledby="tab-precios" hidden>
+      <p class="pf-panel__ayuda">Toca uno y te cotizamos por WhatsApp.</p>
+      <div id="lista-servicios"></div>
+      <p class="nota-pie">Los precios que pueden variar se confirman antes de empezar.</p>
+    </section>
+
+    <!-- ===================== AGENDA ===================== -->
+    <section class="pf-panel agendar" id="agenda" role="tabpanel" aria-labelledby="tab-agenda" hidden>
+      <div class="agendar__cabeza">
+        <h2 class="titulo">Agenda tu cita</h2>
+        <p class="lead">Escoge servicio, día y hora. Te confirmamos por WhatsApp.</p>
+      </div>
+
+      <form class="agendar__form" id="form-agendar" novalidate>
+        <fieldset class="paso-ag" id="paso-servicio">
+          <legend class="paso-ag__titulo"><span class="paso-ag__num" aria-hidden="true">1</span>¿Qué servicio?</legend>
+          <label class="sr-only" for="ag-servicio">Servicio</label>
+          <div class="selector">
+            <select id="ag-servicio" name="servicio">
+              <option value="">Escoge un servicio…</option>
+            </select>
+          </div>
+          <p class="paso-ag__precio" id="ag-precio" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="paso-ag" id="paso-dia">
+          <legend class="paso-ag__titulo"><span class="paso-ag__num" aria-hidden="true">2</span>¿Qué día?</legend>
+          <div class="dias" id="ag-dias"></div>
+        </fieldset>
+
+        <fieldset class="paso-ag" id="paso-hora">
+          <legend class="paso-ag__titulo"><span class="paso-ag__num" aria-hidden="true">3</span>¿A qué hora?</legend>
+          <div class="horas" id="ag-horas"></div>
+        </fieldset>
+
+        <fieldset class="paso-ag">
+          <legend class="paso-ag__titulo"><span class="paso-ag__num" aria-hidden="true">4</span>Tus datos <small>(si quieres)</small></legend>
+          <div class="campos">
+            <label class="campo">
+              <span class="campo__nombre">Tu nombre</span>
+              <input type="text" id="ag-nombre" name="nombre" autocomplete="name" maxlength="60">
+            </label>
+            <label class="campo">
+              <span class="campo__nombre">Colonia o dirección</span>
+              <input type="text" id="ag-direccion" name="direccion" autocomplete="street-address" maxlength="120">
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="resumen" id="ag-resumen" aria-live="polite"></div>
+
+        <a class="btn btn--wa btn--grande agendar__enviar" id="ag-enviar" href="#contacto" target="_blank" rel="noopener">
+          <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
+          Pedir mi cita por WhatsApp
+        </a>
+        <p class="nota-pie">Te confirmamos la hora por WhatsApp. Pagas al terminar.</p>
+      </form>
+
+      <a class="equipo" href="agenda.html">
+        <svg class="icono" aria-hidden="true"><use href="#i-candado"></use></svg>
+        <span><strong>¿Eres de La Cuadrilla?</strong> Abre la agenda del equipo</span>
+        <svg class="icono" aria-hidden="true"><use href="#i-adelante"></use></svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="pie pie--perfil" id="contacto">
+    <div class="contenedor">
+      <p><span class="pie__marca">La Cuadrilla</span> · Atendemos solo por WhatsApp · © <span id="anio">2026</span></p>
+      <p class="pie__enlaces"><a href="index.html">Página principal</a> · <a href="digital.html">Para negocios</a></p>
+    </div>
+  </footer>
+
+  <!-- Aviso de abajo (como el "Ir al sitio web" de Instagram). Se esconde en la pestaña Agenda. -->
+  <a class="pf-aviso" id="pf-aviso" href="#agenda">
+    <img src="fotos/trabajo-21.jpg" alt="" width="600" height="800">
+    <span class="pf-aviso__texto"><strong>Agenda tu cita</strong><span>Escoge día y hora</span></span>
+    <svg class="icono" aria-hidden="true"><use href="#i-adelante"></use></svg>
+  </a>
+
+  <!-- Visor de fotos (se abre al tocar una foto) -->
+  <dialog class="visor" id="visor" aria-label="Fotos de nuestros trabajos">
+    <div class="visor__cabeza">
+      <span class="mini-avatar"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"></use></svg></span>
+      <span class="visor__nombre">La Cuadrilla <small id="visor-cuenta"></small></span>
+      <button class="visor__cerrar" type="button" data-cerrar aria-label="Cerrar">
+        <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+      </button>
+    </div>
+    <div class="visor__tira" id="visor-tira" tabindex="0" aria-label="Desliza para ver más fotos"></div>
+    <button class="visor__flecha visor__flecha--atras" type="button" data-mover="-1" aria-label="Foto anterior">
+      <svg class="icono" aria-hidden="true"><use href="#i-atras"></use></svg>
+    </button>
+    <button class="visor__flecha visor__flecha--sig" type="button" data-mover="1" aria-label="Foto siguiente">
+      <svg class="icono" aria-hidden="true"><use href="#i-adelante"></use></svg>
+    </button>
+    <div class="visor__pie">
+      <a class="btn btn--wa visor__btn" href="#agenda" data-cerrar>
+        <svg class="icono" aria-hidden="true"><use href="#i-calendario"></use></svg>Agendar
+      </a>
+      <a class="btn visor__btn visor__btn--claro" id="visor-cotizar" href="#contacto" target="_blank" rel="noopener">
+        <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>Cotizar
+      </a>
+    </div>
+  </dialog>
+
+  <!-- Historias (se abren al tocar un círculo de las destacadas) -->
+  <dialog class="historia" id="historia" aria-label="Historia">
+    <div class="historia__marco">
+      <div class="historia__barras" id="historia-barras"></div>
+      <div class="historia__cabeza">
+        <span class="mini-avatar"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"></use></svg></span>
+        <span class="historia__titulo" id="historia-titulo"></span>
+        <button class="historia__cerrar" type="button" data-cerrar aria-label="Cerrar historia">
+          <svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+        </button>
+      </div>
+      <div class="historia__slide" id="historia-slide" aria-live="polite"></div>
+      <button class="historia__zona historia__zona--atras" type="button" data-paso="-1" aria-label="Anterior"></button>
+      <button class="historia__zona historia__zona--sig" type="button" data-paso="1" aria-label="Siguiente"></button>
+      <div class="historia__acciones" id="historia-acciones"></div>
+    </div>
+  </dialog>
+
+</body>
+</html>

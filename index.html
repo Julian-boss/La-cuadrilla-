@@ -30,8 +30,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;600;700;800&display=swap">
   <!-- El ?v=6 hace que los celulares bajen la versión nueva. Si cambias styles.css o script.js, súbele el número (v=6, v=7...) aquí y en la otra página. -->
-  <link rel="stylesheet" href="styles.css?v=12">
-  <script src="script.js?v=13" defer></script>
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="script.js?v=14" defer></script>
 </head>
 <body>
 
@@ -43,6 +43,7 @@
     <symbol id="i-mascota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></g></symbol>
     <symbol id="i-llave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></symbol>
     <symbol id="i-palomita" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></g></symbol>
     <symbol id="i-flecha" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
   </svg>
 
@@ -137,6 +138,10 @@
           <svg class="icono" aria-hidden="true"><use href="#i-wa"></use></svg>
           Escríbenos por WhatsApp
         </a>
+        <a class="agenda-link" href="perfil.html#agenda">
+          <svg class="icono" aria-hidden="true"><use href="#i-calendario"></use></svg>
+          O escoge día y hora para tu cita
+        </a>
       </div>
     </div>
   </header>
@@ -180,139 +185,8 @@
           <p class="desliza" aria-hidden="true">Desliza →</p>
         </div>
 
-        <!--
-          CÓMO AGREGAR UNA FOTO NUEVA
-          1. Súbela a la carpeta "fotos" (JPG vertical, 600 x 800 px, sin placas ni caras visibles).
-          2. Copia un bloque <figure class="foto">...</figure> de abajo y pégalo hasta arriba de la lista,
-             así lo más nuevo sale primero.
-          3. Cambia el nombre del archivo en src="...", la descripción en alt="..." y el texto de <figcaption>.
-        -->
-        <div class="galeria">
-          <figure class="foto">
-            <img src="fotos/trabajo-19.jpg" alt="Costado de pickup roja brillando después del lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de pickup</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-20.jpg" alt="Frente de pickup roja recién lavada" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de pickup</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-21.jpg" alt="Pickup roja cubierta de espuma durante el lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Espuma activa</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-22.jpg" alt="Parrilla de pickup limpia, sin bichos" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Parrilla sin bichos</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-23.jpg" alt="Puerta de pickup roja limpia y brillando" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de pickup</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-24.jpg" alt="Tablero y volante de pickup recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Interior de pickup</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-25.jpg" alt="Pickup plateada recién lavada frente a la casa" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de Tacoma</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-26.jpg" alt="Costado de pickup plateada recién lavada" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de Tacoma</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-27.jpg" alt="Asientos y tablero de pickup recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Interior de Tacoma</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-28.jpg" alt="Camioneta roja recién lavada en la cochera" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de camioneta</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-29.jpg" alt="Parte trasera de camioneta roja brillando" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de camioneta</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-30.jpg" alt="Auto cubierto de espuma, lavado de noche" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de noche</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-31.jpg" alt="Camioneta gris con espuma en la cochera, de noche" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de noche</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-11.jpg" alt="Asientos traseros de piel recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Detallado de interior</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-12.jpg" alt="Asientos de piel limpios vistos desde atrás" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Asientos de piel</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-13.jpg" alt="Panel de piel de la puerta del conductor recién limpiado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Puerta por dentro</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-14.jpg" alt="Panel de la puerta trasera limpio y brillando" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Puerta trasera</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-15.jpg" alt="Consola central y palanca de cambios recién limpiadas" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Consola</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-16.jpg" alt="Tablero y pantalla recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Tablero</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-17.jpg" alt="Guantera y tapete del copiloto aspirados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Guantera y tapete</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-18.jpg" alt="Volante y tablero recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Volante</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-6.jpg" alt="Auto cubierto de espuma durante el lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado con espuma</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-7.jpg" alt="Auto negro brillando después del lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de auto</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-8.jpg" alt="Camioneta blanca limpia en la cochera" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de camioneta</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-9.jpg" alt="Pickup blanca recién lavada en la cochera" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de camioneta</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-10.jpg" alt="Costado de una pickup negra recién lavada" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de camioneta</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-1.jpg" alt="Razer limpio y brillando después del lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de razer</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-2.jpg" alt="Auto gris en la cochera durante el lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de auto</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-3.jpg" alt="Asientos de un razer recién lavados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Asientos de razer</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-4.jpg" alt="Costado de un auto gris recién lavado" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Lavado de auto</figcaption>
-          </figure>
-          <figure class="foto">
-            <img src="fotos/trabajo-5.jpg" alt="Tablero y volante de un razer recién limpiados" width="600" height="800" loading="lazy" decoding="async">
-            <figcaption>Tablero de razer</figcaption>
-          </figure>
-        </div>
+        <!-- Las fotos salen solas de la lista FOTOS en script.js. Ahí agregas las nuevas. -->
+        <div class="galeria" data-galeria></div>
       </div>
     </section>
 
@@ -326,7 +200,15 @@
         <div class="numeros" data-numeros="Hola, vi su página. Quiero cotizar un servicio."></div>
         <p class="cierre__ayuda">Preguntar no cuesta.</p>
 
-        <a class="digital" href="digital.html">
+        <a class="digital" href="perfil.html#agenda">
+          <span class="digital__texto">
+            <span class="digital__etiqueta">Agenda tu cita</span>
+            Escoge el servicio, el día y la hora. Te confirmamos por WhatsApp.
+          </span>
+          <span class="digital__flecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></span>
+        </a>
+
+        <a class="digital digital--pegado" href="digital.html">
           <span class="digital__texto">
             <span class="digital__etiqueta">Para negocios</span>
             ¿Tienes un negocio? Te hacemos flyers, logo y redes.
