@@ -60,6 +60,16 @@ const SERVICIOS_DIGITAL = [
    2. Copia un renglón de abajo y pégalo HASTA ARRIBA de la lista (lo más nuevo sale primero).
    3. Cambia el archivo (foto), el título corto (texto) y la descripción para quien no ve la foto (alt). */
 const FOTOS = [
+  { foto: "trabajo-32.jpg", texto: "Lavado de Jetta",       alt: "Jetta gris recién lavado en la cochera" },
+  { foto: "trabajo-33.jpg", texto: "Lavado de Sportage",    alt: "Camioneta blanca recién lavada, vista de frente" },
+  { foto: "trabajo-34.jpg", texto: "Espuma activa",         alt: "Camioneta blanca cubierta de espuma durante el lavado" },
+  { foto: "trabajo-35.jpg", texto: "Sportage reluciente",   alt: "Costado de camioneta blanca brillando después del lavado" },
+  { foto: "trabajo-36.jpg", texto: "Jetta reluciente",      alt: "Parte trasera de Jetta gris limpio y brillante" },
+  { foto: "trabajo-37.jpg", texto: "Antes: pelo de mascota", alt: "Asiento trasero lleno de pelo de perro antes de la limpieza" },
+  { foto: "trabajo-38.jpg", texto: "Después: sin un pelo",  alt: "Asiento trasero limpio, sin pelo de mascota" },
+  { foto: "trabajo-39.jpg", texto: "Interior de Jetta",     alt: "Interior de Jetta aspirado y limpio" },
+  { foto: "trabajo-40.jpg", texto: "Interior de Sportage",  alt: "Tablero e interior de camioneta limpios" },
+  { foto: "trabajo-41.jpg", texto: "Tablero impecable",     alt: "Tablero de Jetta limpio después del detallado" },
   { foto: "trabajo-19.jpg", texto: "Lavado de pickup",      alt: "Costado de pickup roja brillando después del lavado" },
   { foto: "trabajo-20.jpg", texto: "Lavado de pickup",      alt: "Frente de pickup roja recién lavada" },
   { foto: "trabajo-21.jpg", texto: "Espuma activa",         alt: "Pickup roja cubierta de espuma durante el lavado" },

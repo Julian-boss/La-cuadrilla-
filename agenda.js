@@ -72,8 +72,10 @@
       t = document.createElement("div");
       t.className = "toast";
       t.setAttribute("role", "status");
-      document.body.append(t);
     }
+    /* Si hay una hoja abierta, el aviso va dentro de ella para que no quede tapado */
+    const lugar = $("dialog[open]") || document.body;
+    if (t.parentElement !== lugar) lugar.append(t);
     t.textContent = texto;
     t.classList.add("toast--ver");
     clearTimeout(avisar.reloj);
@@ -123,7 +125,7 @@
     }
     let datos = null;
     try { datos = await r.json(); } catch { /* sin cuerpo */ }
-    if (!r.ok) throw new Fallo({ 401: "clave", 429: "espera", 503: "sin-clave", 400: "datos" }[r.status] || "servidor");
+    if (!r.ok) throw new Fallo({ 401: "clave", 404: "falta", 429: "espera", 503: "sin-clave", 400: "datos" }[r.status] || "servidor");
     return datos;
   };
 
@@ -133,6 +135,7 @@
     "sin-clave": "Falta poner la clave del equipo en Netlify (variable AGENDA_CLAVE).",
     red: "Sin internet. Revisa la señal y vuelve a intentar.",
     datos: "Algo quedó mal escrito. Revisa los datos.",
+    falta: "No se encontró la agenda en Netlify: hay que volver a publicar la página. No se guardó.",
     servidor: "Algo falló en Netlify. Intenta otra vez en un ratito.",
   };
 
@@ -255,18 +258,26 @@
   };
 
   const guardarOps = async (ops) => {
+    let r;
     try {
-      const r = await llamar("POST", "", { ops });
+      r = await llamar("POST", "", { ops });
+    } catch (e) {
+      if (e.tipo === "clave") { claveVencida(); return false; }
+      const texto = e.tipo === "red" ? "Sin internet: no se guardó. Intenta otra vez." : TEXTO_FALLO[e.tipo] || TEXTO_FALLO.servidor;
+      /* Con una hoja abierta el aviso de abajo queda tapado: el error se escribe dentro de la hoja */
+      const caja = $("dialog[open] .hoja__error");
+      if (caja) { caja.textContent = texto; caja.scrollIntoView({ block: "nearest" }); } else avisar(texto);
+      return false;
+    }
+    /* Ya quedó guardado en Netlify. Si algo falla al pintar, igual cuenta como guardado
+       (si no, al picar otra vez se apuntaría dos veces). */
+    try {
       aplicar(ops);
       if (Array.isArray(r?.equipo?.nombres)) equipo = r.equipo.nombres;
       pintar();
-      refrescar();
-      return true;
-    } catch (e) {
-      if (e.tipo === "clave") { claveVencida(); return false; }
-      avisar(e.tipo === "red" ? "Sin internet: no se guardó. Intenta otra vez." : TEXTO_FALLO[e.tipo] || TEXTO_FALLO.servidor);
-      return false;
-    }
+    } catch (e) { console.error(e); }
+    refrescar();
+    return true;
   };
 
   /* Botón de guardar ocupado mientras se manda */
