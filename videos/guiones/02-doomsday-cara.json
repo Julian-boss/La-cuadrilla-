@@ -1,0 +1,338 @@
+{
+ "motor": "m3d",
+ "escenario": "doomsday",
+ "voz": "st5",
+ "vel": 1.2,
+ "sin_pausas": true,
+ "sello": "TEORÍA · DOOMSDAY",
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "¿Por qué Doom tiene la cara de Iron Man? 🤯 (spoilers)",
+ "texto": "¿Teoría 1, 2 o 3? 👇 Ojo, spoilers. #doomsday #avengersdoomsday #doctordoom #marvel #ironman #teoria #sesofrito",
+ "escenas": [
+  {
+   "voz": "¿Por qué Doctor Doom tiene la cara... de Iron Man?",
+   "sv": "¿Por qué Doctor Doom tiene la cara de Iron Man?",
+   "titulos": [
+    [
+     0,
+     "¿Por qué Doom<br>tiene la cara de<br><b>Iron Man?</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.5
+    ]
+   ]
+  },
+  {
+   "voz": "¡Ojo! Trae spoilers. Si no la has visto, guárdalo y vuelves.",
+   "titulos": [
+    [
+     0,
+     "<i>¡Ojo! Spoilers</i>"
+    ],
+    [
+     "guárdalo",
+     "Guárdalo<br><b>y vuelves</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.05
+    ]
+   ]
+  },
+  {
+   "voz": "A ver, en plena pelea, Thor le arranca la máscara... y se queda helado.",
+   "titulos": [
+    [
+     0,
+     "Thor vs Doom"
+    ],
+    [
+     "helado",
+     "<b>¿¡Tony!?</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.02
+    ],
+    [
+     "golpe",
+     0.5
+    ]
+   ]
+  },
+  {
+   "voz": "Neta, un segundo de duda... y le cuesta la vida.",
+   "titulos": [
+    [
+     "segundo",
+     "1 segundo de duda"
+    ],
+    [
+     "cuesta",
+     "<i>Adiós, Thor</i>"
+    ]
+   ],
+   "efectos": [
+    [
+     "subida",
+     0.6
+    ],
+    [
+     "golpe",
+     0.62
+    ]
+   ],
+   "cola": 0.5
+  },
+  {
+   "voz": "¡Es que era la cara de Tony! Y Doom le suelta:",
+   "titulos": [
+    [
+     "cara",
+     "La cara de <b>Tony</b>"
+    ]
+   ],
+   "efectos": []
+  },
+  {
+   "voz": "Tú conociste a un Stark. Yo, enterré, a miles.",
+   "actor": {
+    "voz": "st6",
+    "vel": 1.0,
+    "tono": 0.84
+   },
+   "titulos": [
+    [
+     "miles",
+     "<u>¡A miles!</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "viento",
+     0,
+     1
+    ],
+    [
+     "golpe",
+     0.72
+    ]
+   ],
+   "sv": "Tú conociste a un Stark. Yo enterré a miles."
+  },
+  {
+   "voz": "Entonces, ¿quién es? Van tres teorías.",
+   "titulos": [
+    [
+     0,
+     "¿Quién es?"
+    ],
+    [
+     "van",
+     "<b>3 teorías</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.5
+    ]
+   ]
+  },
+  {
+   "voz": "Teoría uno: es un Tony de otro universo... que salió malo.",
+   "titulos": [
+    [
+     0,
+     "<i>Teoría 1</i><br>Un Tony de otro universo"
+    ]
+   ],
+   "efectos": [
+    [
+     "apagar",
+     0.84
+    ]
+   ],
+   "cola": 0.45
+  },
+  {
+   "voz": "El problema: el jefe de Marvel ya dijo que no. Que es Víctor von Doom, y punto.",
+   "titulos": [
+    [
+     0,
+     "El problema..."
+    ],
+    [
+     "no",
+     "<i>Dijo que no</i>"
+    ],
+    [
+     "víctor",
+     "Es <u>Víctor<br>von Doom</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.53
+    ]
+   ]
+  },
+  {
+   "voz": "Y ojo a esta pista: en sus recuerdos, ya tenía esa cara, ¡antes del accidente!",
+   "titulos": [
+    [
+     0,
+     "Ojo a <b>esta pista</b>"
+    ],
+    [
+     "antes",
+     "Ya tenía <b>esa cara</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.84
+    ]
+   ],
+   "cola": 0.3
+  },
+  {
+   "voz": "Teoría dos: ¡es al revés! Tony era la copia... y Doom, el original. O sea, ¡llevamos años queriendo al clon!",
+   "titulos": [
+    [
+     0,
+     "<b style='color:#4aa8ff'>Teoría 2</b><br>¡Es al revés!"
+    ],
+    [
+     "años",
+     "¿Amamos <i>al clon?</i>"
+    ]
+   ],
+   "efectos": [
+    [
+     "subida",
+     0.28
+    ],
+    [
+     "golpe",
+     0.3
+    ]
+   ]
+  },
+  {
+   "voz": "Teoría tres: viene de los cómics. En dos mil dieciséis, Doom sí se puso la armadura de Iron Man.",
+   "sv": "Teoría tres: viene de los cómics. En 2016, Doom sí se puso la armadura de Iron Man.",
+   "titulos": [
+    [
+     0,
+     "<b>Teoría 3</b><br>Los cómics"
+    ],
+    [
+     "2016",
+     "<b>2016</b><br>Doom fue Iron Man"
+    ]
+   ],
+   "efectos": [
+    [
+     "subida",
+     0.72
+    ],
+    [
+     "golpe",
+     0.74
+    ]
+   ]
+  },
+  {
+   "voz": "¿Y lo peor? Que la peli... ni lo explica.",
+   "titulos": [
+    [
+     "peli",
+     "<i>Ni lo explica</i>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.78
+    ]
+   ],
+   "cola": 0.35
+  },
+  {
+   "voz": "Pero al final, sale otro Tony en una cápsula... y cae en el mundo de Doom.",
+   "titulos": [
+    [
+     "otro",
+     "¡Otro <b>Tony</b>!"
+    ],
+    [
+     "cae",
+     "Cae en el<br><u>mundo de Doom</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "fuga",
+     0.02
+    ],
+    [
+     "golpe",
+     0.93
+    ]
+   ]
+  },
+  {
+   "voz": "Así que la respuesta llegaría en Secret Wars: diecisiete de diciembre, de dos mil veintisiete.",
+   "sv": "Así que la respuesta llegaría en Secret Wars: 17 de diciembre de 2027.",
+   "titulos": [
+    [
+     0,
+     "Secret Wars"
+    ]
+   ],
+   "efectos": [
+    [
+     "tic",
+     0,
+     0.5
+    ],
+    [
+     "golpe",
+     0.62
+    ]
+   ]
+  },
+  {
+   "voz": "¿Tú a cuál le vas? ¿A la una, a la dos, o a la tres? Coméntalo, y sígueme, que esto se pone mejor.",
+   "titulos": [
+    [
+     0,
+     "¿A cuál <b>le vas?</b>"
+    ],
+    [
+     "coméntalo",
+     "Comenta<br><b>1, 2 o 3</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "subida",
+     0.3
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><script type=importmap>{"imports":{"three":"./three.js"}}</script><style>
+@font-face{font-family:MO;font-weight:800;src:url(../fuentes/montserrat-2.ttf)}@font-face{font-family:MO;font-weight:900;src:url(../fuentes/montserrat-3.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000;position:relative;font-family:MO;color:#fff;--a:#FFC914}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.c{position:absolute;left:60px;right:60px;text-align:center}.o{-webkit-text-stroke:14px #0a0a12;paint-order:stroke fill;filter:drop-shadow(0 8px 14px #000a)}
+#sello{top:150px}#sello span{display:inline-block;font:800 30px MO;letter-spacing:1px;border:3px solid var(--a);color:var(--a);background:#0a0a12cc;border-radius:40px;padding:8px 26px}
+#tit{top:235px;font:900 80px/1.08 MO;text-transform:uppercase}#tit b{color:var(--a)}#tit i{font-style:normal;color:#ff5a5a}#tit u{text-decoration:none;color:#5dff9b}#tit{left:40px;right:40px;text-wrap:balance}
+#sub{top:1400px;font:900 66px/1.25 MO;text-transform:uppercase}#sub span{display:inline-block;padding:0 14px;border-radius:16px}#sub .y{background:var(--a);color:#111;-webkit-text-stroke:0}
+#fl{position:absolute;inset:0;background:#fff;opacity:0}#vi{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,#0000 55%,#000b)}#bar{position:absolute;left:0;bottom:0;height:12px;background:var(--a)}
+.et{position:absolute;transform:translate(-50%,-50%);font:800 34px MO;background:#0a0a12dd;border:3px solid #fff;border-radius:40px;padding:6px 24px;white-space:nowrap}
+</style><canvas id=g></canvas><div id=vi></div><div class=c id=sello></div><div class="c o" id=tit></div><div id=ets></div><div class="c o" id=sub></div><div id=fl></div><div id=bar></div><script type=module>
+import {THREE,letra,cl,out,reb} from './motor.js';import {RoomEnvironment} from './RoomEnvironment.js';
+const $=i=>document.getElementById(i);let G,TT,E,ren,cam=new THREE.PerspectiveCamera(38,9/16,.1,150),sc=new THREE.Scene(),key,rimA,rimB,hem,tot;
+window.cargar=async(g,_,W,H)=>{G=g;if(g.color)document.body.style.setProperty('--a',g.color);TT=[0];g.escenas.forEach(e=>TT.push(TT.at(-1)+e.dur));tot=TT.at(-1);await Promise.all(['800','900'].map(w=>document.fonts.load(w+' 20px MO')));await letra();
+ren=new THREE.WebGLRenderer({canvas:$('g'),antialias:true,preserveDrawingBuffer:true});ren.setPixelRatio(1);ren.setSize(W,H,false);ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFShadowMap;ren.toneMapping=THREE.ACESFilmicToneMapping;ren.toneMappingExposure=1.12;
+sc.environment=new THREE.PMREMGenerator(ren).fromScene(new RoomEnvironment(),.04).texture;sc.environmentIntensity=.42;
+key=new THREE.DirectionalLight('#fff4e6',2.6);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-6,right:6,top:7,bottom:-3,near:.5,far:30});key.shadow.bias=-.0006;key.shadow.normalBias=.03;rimA=new THREE.DirectionalLight('#fff',2);rimB=new THREE.DirectionalLight('#fff',2);sc.add(key,key.target,rimA,rimB);
+const m=await import(`./${g.escenario}.js`);E=await m.default(G);E.forEach(x=>{x.g.visible=false;sc.add(x.g)});return TT};
+const cu=(e,x)=>{if(typeof x==='number')return x*e.dur;const k=e.pal.find(q=>q[2].toLowerCase().includes(x.toLowerCase()));if(!k)throw Error('no está la palabra '+x);return k[0]};
+window.dibujar=T=>{let n=0;while(n<G.escenas.length-1&&T>=TT[n+1])n++;const e=G.escenas[n],u=T-TT[n],p=cl(u/e.dur),x=E[n];
+E.forEach((y,i)=>y.g.visible=i===n);const L={key:[3,7,6],sol:2.6,a:'#4aa8ff',b:'#ff4fa0',fa:2.2,fb:1.8,cam:[0,1.6,8],ve:[0,1.4,0],fov:50,giro:0,sac:0,vi:1};
+x.f({u,p,T,L,g:x.g,e,en:q=>cu(e,q),desde:(q,d=.35)=>cl((u-cu(e,q))/d),boca:e.boca?e.boca[Math.min(e.boca.length-1,Math.max(0,Math.round(u*30)))]:0});
+key.position.set(...L.key);key.intensity=L.sol;rimA.color.set(L.a);rimA.intensity=L.fa;rimA.position.set(-6,3,-5);rimB.color.set(L.b);rimB.intensity=L.fb;rimB.position.set(6,3,-5);
+$('vi').style.opacity=L.vi;const s=L.sac*.09;cam.position.set(L.cam[0]+Math.sin(T*83)*s,L.cam[1]+Math.cos(T*71)*s,L.cam[2]);cam.fov=L.fov;cam.setViewOffset(1080,1920,0,-130,1080,1920);cam.up.set(Math.sin(L.giro),Math.cos(L.giro),0);cam.lookAt(...L.ve);ren.render(sc,cam);
+const z=1+.12*(1-out(u/.28))*(n?1:0);$('g').style.transform=`scale(${z})`;$('fl').style.opacity=Math.max(n?.25*(1-cl(u/.1)):0,x.flash||0);
+$('sello').innerHTML=e.sello===''?'':`<span>${e.sello||G.sello}</span>`;
+let t=null;for(const q of e.titulos||[]){const w=cu(e,q[0]);if(u>=w-.02)t=[q[1],w]}$('tit').innerHTML=t?t[0]:'';if(t)$('tit').style.transform=`scale(${.6+.4*reb((u-t[1]+(n||t[1]>.2?.03:1))/.5)})`;
+$('ets').innerHTML='';for(const q of x.et||[]){if(!q.ver)continue;const v=q.o.getWorldPosition(new THREE.Vector3());v.y+=q.y||0;v.project(cam);if(v.z>1)continue;$('ets').innerHTML+=`<div class=et style="left:${(v.x+1)*540}px;top:${(1-v.y)*960}px;border-color:${q.c||'#fff'};color:${q.c||'#fff'}">${q.t}</div>`}
+let w=e.pal.findIndex(q=>u<q[1]);if(w<0)w=e.pal.length-1;const R=e.lineas.find(l=>w>=l[0]&&w<=l[1]);$('sub').innerHTML=u<e.pal[0][0]||e.sinsub?'':e.pal.slice(R[0],R[1]+1).map((q,i)=>`<span class="${i+R[0]===w?'y':''}">${q[2]}</span>`).join('');
+$('bar').style.width=T/tot*100+'%'};
+</script>

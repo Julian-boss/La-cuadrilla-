@@ -39,3 +39,15 @@ Una pregunta loca contada con escenas 3D, sin monito hablando. `VOZ_DIR=... node
 - `num` es el número gigante (`de`, `a`, `suf`, `etq`, o `txt` fijo); `marcas` son letreros; `efectos` son sonidos (`golpe`, `apagar`, `subida`, `tic`, `viento`, `fuga`), con tiempos de 0 a 1 dentro de la escena.
 - Voz del dueño para este estilo: `st5` (hombre), rápida y `"sin_pausas":true`.
 - Imágenes de la Tierra y el cielo: NASA, tomadas del paquete `three-globe`.
+
+## Estilo muñecos 3D (como los de teorías de TikTok)
+`VOZ_DIR=... node videos/cine.js SALIDA videos/guiones/02-doomsday-cara.json` (agrega `1` o `2` al final para sacar solo cuadros de prueba).
+- `m3d/motor.js` tiene las piezas: `mono({...})` arma un muñeco (piel, ropa, pelo, barba, capa, máscara) y `pose({...})` lo mueve; también hay tarima, rayos, letras 3D, letreros y brillos.
+- Cada historia tiene su archivo de escenas (`m3d/doomsday.js`, `m3d/digital.js`), una escena por frase, en el mismo orden que el guion.
+- En el guion: `titulos` son las letras grandes ([palabra con la que aparecen, texto]), `efectos` los sonidos, `actor` cambia la voz de una frase, `cola` alarga la escena, `musica:"alegre"` para los promocionales.
+- Usa three.js (licencia MIT, en `m3d/three-LICENSE`).
+
+## Público y reglas de Seso Frito
+- Público: gente joven, adolescentes. Hablar como ellos (neta, la peli, a cuál le vas), contenido sano, y temas de pelis, juegos, memes, retos y "¿qué pasaría si...?".
+- Durar más de 60 segundos: TikTok en México solo paga videos de 1 minuto o más.
+- Plan diario: 2 videos de Seso Frito y 1 de La Cuadrilla Digital.

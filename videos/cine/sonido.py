@@ -8,14 +8,27 @@ def pon(x,s,v):
 def suave(x,k):return np.convolve(x,np.ones(k)/k,'same')
 # colchón oscuro que cambia de acorde cada 6 s
 A=[(36,43,51),(32,39,48),(34,41,50),(31,38,47)]
-for i in range(int(o['dur']/6)+1):
+al=o.get('musica')=='alegre'
+if al: # música alegre: bajo, acordes cortos, melodía, palmas y platillo
+    A=[(48,52,55),(43,47,50),(45,48,52),(41,45,48)];N=[72,76,79,76,74,79,83,79,72,76,81,76,72,77,81,77];z=.25
+    def nota(m,d,k):u=np.arange(int(d*R))/R;f=440*2**((m-69)/12);return (np.sin(2*np.pi*f*u)+.4*np.sin(4*np.pi*f*u)+.2*np.sin(6*np.pi*f*u))*np.exp(-k*u)*np.minimum(1,u*300)
+    for i in range(int(o['dur']/z)):
+        a=A[(i//8)%4]
+        if i%4==0:u=np.arange(int(.25*R))/R;pon(np.sin(2*np.pi*(52*u+4*(1-np.exp(-30*u))))*np.exp(-14*u),i*z,.6)
+        if i%8==4:u=np.arange(int(.2*R))/R;pon(suave(g.uniform(-1,1,len(u)),3)*np.exp(-22*u),i*z,.4)
+        if i%2==1:
+            u=np.arange(int(.05*R))/R;x=g.uniform(-1,1,len(u));pon((x-suave(x,4))*np.exp(-70*u),i*z,.12)
+            for m in a:pon(nota(m+12,.3,9),i*z,.09)
+        if i%4 in(0,3):pon(nota(a[0]-12,.35,5),i*z,.3)
+        if i%16<13:pon(nota(N[(i%8//2)+4*((i//8)%4)]+(12 if i%2 else 0),.4,7),i*z,.1)
+for i in range(0 if al else int(o['dur']/6)+1):
     u=np.arange(int(7.5*R))/R;e=np.minimum(1,u/1.5)*np.minimum(1,(7.5-u)/1.5);x=0
     for m in A[i%4]:
         f=440*2**((m-69)/12)
         for d in(.997,1,1.004):x=x+np.sin(2*np.pi*f*d*u)+.35*np.sin(4*np.pi*f*d*u)+.12*np.sin(8*np.pi*f*d*u)
     pon(x*e/9,i*6,.5)
 q=60/100 # latido
-for i in range(int(o['dur']/q)):
+for i in range(0 if al else int(o['dur']/q)):
     u=np.arange(int(.3*R))/R;k=np.sin(2*np.pi*(48*u+3*(1-np.exp(-28*u))))*np.exp(-13*u);pon(k,i*q,.55 if i%2==0 else .25)
     m=A[int(i*q/6)%4][[0,2,1,2][i%4]]+24;u=np.arange(int(.5*R))/R;pon(np.sin(2*np.pi*440*2**((m-69)/12)*u)*np.exp(-6*u)*np.minimum(1,u*200),i*q,.1)
 def boom():u=np.arange(int(1.6*R))/R;return np.sin(2*np.pi*(38*u+5*(1-np.exp(-9*u))))*np.exp(-2.6*u)+.35*suave(g.uniform(-1,1,len(u)),30)*np.exp(-7*u)

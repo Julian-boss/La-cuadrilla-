@@ -1,0 +1,173 @@
+{
+ "motor": "m3d",
+ "escenario": "digital",
+ "voz": "st5",
+ "vel": 1.15,
+ "sin_pausas": true,
+ "sello": "LA CUADRILLA DIGITAL",
+ "color": "#FFC914",
+ "publicar": [
+  "Instagram",
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "Dos negocios venden lo mismo… ¿por qué uno sí está lleno? 👀",
+ "texto": "¿A cuál entrarías tú? 👇 Hacemos tu flyer, tu logo y tus redes. WhatsApp 614 363 8161 📲 #negocio #emprendedores #flyer #chihuahua #añonuevo",
+ "escenas": [
+  {
+   "voz": "Dos negocios venden lo mismo. ¿Por qué uno siempre está lleno?",
+   "titulos": [
+    [
+     0,
+     "Venden lo mismo"
+    ],
+    [
+     "por",
+     "¿Por qué <b>uno<br>sí está lleno?</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.05
+    ]
+   ]
+  },
+  {
+   "voz": "Este puso un cartelito a mano... que ni se lee.",
+   "titulos": [
+    [
+     0,
+     "<i>Cartelito a mano</i>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.7
+    ]
+   ]
+  },
+  {
+   "voz": "Este otro puso un flaier, grandote, con su promo bien clarita.",
+   "sv": "Este otro puso un flyer, grandote, con su promo bien clarita.",
+   "titulos": [
+    [
+     "flyer",
+     "<u>Flyer bien hecho</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.3
+    ]
+   ]
+  },
+  {
+   "voz": "Tú vas pasando por la calle. ¿A cuál entras?",
+   "titulos": [
+    [
+     "cuál",
+     "¿A cuál <b>entras?</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.62
+    ]
+   ]
+  },
+  {
+   "voz": "Eso hacemos en La Cuadrilla Digital: tu flaier, tu logo, y tus redes.",
+   "sv": "Eso hacemos en La Cuadrilla Digital: tu flyer, tu logo, y tus redes.",
+   "titulos": [
+    [
+     "eso",
+     "La Cuadrilla<br><b>Digital</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.52
+    ],
+    [
+     "golpe",
+     0.68
+    ],
+    [
+     "golpe",
+     0.84
+    ]
+   ],
+   "cola": 0.55
+  },
+  {
+   "voz": "Nos platicas de tu negocio, tú revisas el diseño, y te lo mandamos listo.",
+   "titulos": [
+    [
+     0,
+     "Todo por <u>WhatsApp</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "tic",
+     0.02,
+     0.1
+    ],
+    [
+     "tic",
+     0.4,
+     0.48
+    ],
+    [
+     "tic",
+     0.75,
+     0.83
+    ]
+   ]
+  },
+  {
+   "voz": "Ya casi es Año Nuevo, ¡que todos se enteren de tus promos!",
+   "titulos": [
+    [
+     0,
+     "Ya casi es<br><b>Año Nuevo</b>"
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.05
+    ],
+    [
+     "golpe",
+     0.4
+    ],
+    [
+     "golpe",
+     0.7
+    ]
+   ]
+  },
+  {
+   "voz": "Mándanos un WhatsApp, ahí está el número. Preguntar no cuesta nada.",
+   "titulos": [
+    [
+     0,
+     "Mándanos <u>WhatsApp</u>"
+    ]
+   ],
+   "efectos": [
+    [
+     "subida",
+     0.12
+    ]
+   ]
+  }
+ ],
+ "musica": "alegre"
+}
