@@ -27,7 +27,7 @@ t: subió=Lo que más <b>subió</b> 📈
 c: esp:azul tar mono:medico@-1/senala e:📈@1,2*1.2>subió
 - ¿La peli del año? Toy Story 5.
 t: Toy=<b>Toy Story 5</b>
-c: esp:turquesa tar e:🤠@-.95,2*1.2>Toy~mece e:🚀@1,2.1*1.1>Story~flota
+c: esp:turquesa tar e:🎬@-.9,2*1.3<Toy e:🍿@.95,1.9*1.3<Toy e:🤠@-.95,2*1.2>Toy~mece e:🚀@1,2.1*1.1>Story~flota
 - Un vaquero de 31 años le ganó a todos los superhéroes.
 t: 31=<b>31 años</b> y ganando
 c: esp:azul tar mono:granjero@-1/brazos mono:rey@.35*.8/triste>superhéroes mono:4@1.5*.8/triste>superhéroes
@@ -42,12 +42,12 @@ t: papá="Me entró una <b>basurita</b>"
 c: cielo:crema piso:madera mono:jefe@-.6/triste e:💧@.35,2.3*.4>lloró<emoción!cae mono:chavo@1.2*.7/cruzado>aceptar
 - ¿El deportista? Ni mexicano es: Haaland, el noruego.
 t: Haaland=<b>Haaland</b> 🇳🇴
-c: cielo:dia piso:pasto mono:vikingo/brazos>Haaland e:⚽@1.25,.7*.7>Haaland~flota
+c: cielo:dia piso:pasto mono:seso@-.7/piensa<Haaland e:🏅@1,2.4*1.1<Haaland~mece mono:vikingo/brazos>Haaland e:⚽@1.25,.7*.7>Haaland~flota
 - Todos los memes le pusieron cuernos de vikingo. Como yo, ahorita.
 c: cielo:dia piso:pasto mono:vikingo@-1/salta mono:seso@1/salta e:⚔️@0,3.2*.7>vikingo
 - En virales: GTA 6, therian y farmear aura.
 t: 0=Los <b>virales</b>
-c: esp:morado tar tele:GTA_6@-1.25,1.9*.42>GTA mono:lobo@.1*.85/saluda>therian mono:nino@1.35*.8/aura>farmear
+c: esp:morado tar tele:GTA_6@-1.25,1.9*.42 e:🔥@.7,1.7*1.3<therian~late mono:lobo@.1*.85/saluda>therian mono:nino@1.35*.8/aura>farmear
 - Los tres ya los expliqué aquí. De nada.
 c: esp:rosa tar mono:seso/brazos
 - Y el álbum del Mundial. ¿Cuánto gastaste en estampitas?
