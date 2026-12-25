@@ -17,3 +17,10 @@ Revisar siempre la hoja `.png` y el aviso "OJO, texto muy largo".
 - Datos curiosos solo si son ciertos y comprobados. No repetir temas.
 - No inventar clientes, reseñas, resultados ni precios. Los diseños de muestra se marcan como muestra.
 - Música y personajes propios; nada copiado de otras cuentas.
+
+## Voz
+Pon en `VOZ_DIR` una carpeta con la voz (no se guarda aquí porque pesa mucho):
+- `pip install --target $VOZ_DIR/py1 "sherpa-onnx<1.13" numpy`
+- Voz: `https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_MX-claude-high.tar.bz2`, extraída en `$VOZ_DIR/x-vits-piper-es_MX-claude-high/`
+
+En el guion: `"voz":"claude-high"` y en cada escena `voz` (lo que dice) y `sv` (subtítulo, si se escribe distinto). `quiz` usa `op`, `ok` y `voz2` (la respuesta). `"navidad":true` pone nieve, gorro y Jingle Bells. Escribir "flaier" y "Yíngel Bels" para que suenen bien.

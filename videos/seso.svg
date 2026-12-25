@@ -7,4 +7,4 @@
 <path d="M280 130c-40-45-115-25-120 25-55 0-80 60-50 100-40 40-20 105 30 112 10 55 80 70 140 45 60 25 130 10 140-45 50-7 70-72 30-112 30-40 5-100-50-100-5-50-80-70-120-25z" fill="#FF8FB8"/>
 <path d="M280 130v90M180 190q45-10 50 30M120 262q40-15 60 15M380 190q-45-10-50 30M440 262q-40-15-60 15" fill=none stroke="#D9558A"/></g>
 <g id=ojos><ellipse cx=220 cy=300 rx=42 ry=48 fill="#fff" stroke="#241236" stroke-width=8 /><ellipse cx=340 cy=300 rx=42 ry=48 fill="#fff" stroke="#241236" stroke-width=8 /><circle cx=230 cy=305 r=19 fill="#241236"/><circle cx=330 cy=305 r=19 fill="#241236"/><circle cx=237 cy=297 r=6 fill="#fff"/><circle cx=337 cy=297 r=6 fill="#fff"/></g>
-<path id=boca transform="translate(0 -65)" fill="#241236" stroke="#241236" stroke-width=8 stroke-linejoin=round /></svg>
+<path id=boca transform="translate(0 -65)" fill="#241236" stroke="#241236" stroke-width=8 stroke-linejoin=round /><g id=gorro stroke="#241236" stroke-width=10 stroke-linejoin=round><path d="M150 150q30-130 170-140q90 10 130 100l-60 10q-10-10-20-8l-10 40z" fill="#E0213A"/><rect x=125 y=125 width=290 height=54 rx=27 fill="#fff"/><circle cx=430 cy=128 r=30 fill="#fff"/></g></svg>
