@@ -46,6 +46,14 @@ Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
 #historia #estafa #paris #sabiasque #curiosidades
 ```
 
+**d06-reyes.mp4** (La Cuadrilla Digital)
+
+```
+¡Se te va a ir el 6 de enero! 👑 Tu negocio todavía alcanza
+¿Tú qué vendes para Reyes? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#reyesmagos #roscadereyes #negocios #emprendedores #chihuahua
+```
+
 ## domingo, 27 de diciembre
 
 **t04-farmear-aura.mp4**
@@ -62,6 +70,14 @@ Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
 Ese botón NO HACE NADA (y lo aprietas diario) 🔘
 ¿Qué otra cosa te engaña diario? Suéltala 👇
 #sabiasque #datoscuriosos #curiosidades #psicologia #trucos
+```
+
+**d01-tacos.mp4** (La Cuadrilla Digital)
+
+```
+Los mejores tacos de la colonia… y nadie lo sabe 🌮
+¿Conoces un negocio así? Etiquétalo 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #tacos #flyer
 ```
 
 ## lunes, 28 de diciembre
@@ -82,6 +98,14 @@ Ese botón NO HACE NADA (y lo aprietas diario) 🔘
 #espacio #sol #quepasariasi #ciencia #sabiasque
 ```
 
+**d07-fechas.mp4** (La Cuadrilla Digital)
+
+```
+5 fechas de 2027 para vender más 📌 Guárdalas
+¿Cuál es la buena para tu negocio? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #2027 #ventas #chihuahua
+```
+
 ## martes, 29 de diciembre
 
 **t12-uvas.mp4**
@@ -98,6 +122,14 @@ Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
 Este animal parece de otro planeta 🐙
 ¿Le creerías a un presidente pulpo? 👇
 #pulpo #animales #sabiasque #datoscuriosos #oceano
+```
+
+**d03-a-o-b.mp4** (La Cuadrilla Digital)
+
+```
+¿A o B? Tienes 3 segundos 🍔
+¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #marketing #chihuahua #redessociales
 ```
 
 ## miércoles, 30 de diciembre
@@ -118,6 +150,14 @@ Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
 #datoscuriosos #sabiasque #ciencia #curiosidades #mundo
 ```
 
+**d02-errores.mp4** (La Cuadrilla Digital)
+
+```
+3 errores que espantan a tus clientes 🚫 (el 3 es el peor)
+¿Cuál tiene tu flyer? Sé honesto 👇 Guárdalo para tu próxima promo. Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#flyer #negocios #emprendedores #marketing #chihuahua
+```
+
 ## jueves, 31 de diciembre
 
 **t08-wrapped.mp4**
@@ -134,6 +174,14 @@ Pon tu artista #1 del año. Sin mentir 👀👇
 En este planeta llueve VIDRIO… de lado 🪐
 ¿A cuál irías 5 minutos? Vidrio, hierro, ácido o diamantes 👇
 #espacio #planetas #ciencia #sabiasque #universo
+```
+
+**d10-que-vendes.mp4** (La Cuadrilla Digital)
+
+```
+Dime qué vendes y te digo qué poner en tu flyer 👇
+Comenta qué vendes y te damos una idea 💡 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #flyer #ideas #chihuahua
 ```
 
 ## viernes, 1 de enero
@@ -154,6 +202,14 @@ Te caes en un hoyo que cruza la Tierra 🕳️ ¿dónde sales?
 #quepasariasi #ciencia #tierra #sabiasque #curiosidades
 ```
 
+**d05-te-buscan.mp4** (La Cuadrilla Digital)
+
+```
+Una clienta te buscó en Instagram… y se fue 😬
+Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #instagram #estetica #emprendedoras #chihuahua
+```
+
 ## sábado, 2 de enero
 
 **t02-gta-vs-minecraft.mp4**
@@ -170,6 +226,14 @@ GTA 6 le está robando jugadores a Minecraft 😳
 Este tiburón puede ser MÁS VIEJO que México 🦈
 Si vivieras 400 años, ¿qué harías primero? 👇
 #tiburon #oceano #animales #sabiasque #mexico
+```
+
+**d08-en-vivo.mp4** (La Cuadrilla Digital)
+
+```
+Así armamos un flyer que da hambre 🌮🔥
+¿Se te antojó? Dinos qué vendes 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#flyer #diseño #tacos #negocios #chihuahua
 ```
 
 ## domingo, 3 de enero
@@ -190,6 +254,14 @@ Le cayó un rayo 7 VECES y sobrevivió ⚡
 #sabiasque #datoscuriosos #historia #increible #rayo
 ```
 
+**d04-logo.mp4** (La Cuadrilla Digital)
+
+```
+Haz esta prueba con tu logo AHORITA 🔍
+¿Tu logo pasó la prueba? Sí o no 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#logo #diseño #negocios #emprendedores #chihuahua
+```
+
 ## lunes, 4 de enero
 
 **t10-backrooms.mp4**
@@ -206,6 +278,14 @@ Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
 Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
 ¿A qué animal le perderías tú? 👇
 #historia #sabiasque #australia #emu #datoscuriosos
+```
+
+**d09-asi-se-pide.mp4** (La Cuadrilla Digital)
+
+```
+"Es que no sé nada de diseño" 😅 Así de fácil es pedir tu flyer
+¿Qué negocio tienes? 👇 Preguntar no cuesta. Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #flyer #chihuahua #diseño
 ```
 
 ## martes, 5 de enero
