@@ -1,0 +1,64 @@
+titulo=Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
+texto=¿A ti te han querido estafar? Cuéntame 👇
+tags=#historia #estafa #paris #sabiasque #curiosidades
+musica=alegre
+tono=1
+
+- ¡Este señor vendió la torre Eiffel! Dos veces.
+t: 0=<b>Vendió</b> la torre | Dos=<i>2 veces</i>
+c: cielo:tarde piso:calle torre@.7,0,-1 mono:conde@-.9/saluda sacude>Dos
+- Y no era suya. Obvio.
+c: cielo:tarde piso:calle torre@.7,0,-1 mono:conde@-.9/brazos letrero:SE_VENDE@.8,1.2,.6*.7>0.1
+- Se llamaba Víctor Lustig. Estafador profesional.
+t: Víctor=<b>Víctor Lustig</b>
+c: esp:morado tar mono:conde/habla
+- París, 1925. Lee en el periódico que cuidar la torre sale carísimo.
+t: 0=París · <b>1925</b>
+c: cielo:crema piso:madera periodico:LA_TORRE\nSALE_CARA@.75,1.9*.95 mono:conde@-1.1*.85/piensa
+- Y se le prende el foco.
+t: foco=💡
+c: esp:negro tar mono:conde/sorpresa e:💡@0,3.7*.8>prende sacude>prende
+- Se inventa que trabaja en el gobierno. Papeles falsos, traje, todo.
+t: falsos=Papeles <i>falsos</i>
+c: cielo:crema piso:madera mono:conde@-.7/brazos e:📜@1.1,2*1.2>Papeles~mece
+- Invita a seis compradores de fierro viejo a un hotel de lujo.
+t: seis=<b>6</b> compradores
+c: esp:dorado tar gente:6@0,0/quieto e:🏨@0,3.2*.9>hotel
+- Y les dice: señores, vamos a tirar la torre. ¿Quién me la compra?
+t: tirar="¿Quién la <b>compra</b>?"
+c: cielo:crema piso:madera mono:conde@-1/habla gente:3@.9,0,-.6*.95/sorpresa>tirar
+- Siete mil toneladas de fierro. Baratito. Pero shhh... es secreto.
+t: 0=<b>7,000</b> toneladas | secreto=🤫 Es <i>secreto</i>
+c: cielo:tarde piso:calle torre@0,0*1.05 mono:conde@-1.4,0,1*.6/habla
+- Uno cae redondito. Paga un dineral, y hasta una mordida extra.
+t: redondito=<i>Cayó</i> 🎣
+c: esp:verde tar mono:jefe@-1/salta mono:conde@1/brazos lluvia:dinero>Paga
+- Lustig agarra su maleta y se pela en tren.
+t: pela=💨
+c: cielo:gris piso:pasto e:🚂@-1.4,1.5*1.6~ve:.2,1.5,0:pela:1 maleta@1.4,.5*.5 mono:conde@.6,0,.8*.7/corre<pela!der
+- Esperó a que saliera en las noticias. Un día. Otro. Y nada.
+c: cielo:crema piso:madera mono:conde@-1/piensa periodico:HOY\nNO_PASÓ\nNADA@.8,1.9*.9>nada
+- ¿Por qué? Porque al comprador le dio tanta pena, que no le dijo a nadie.
+t: pena=Le dio <i>pena</i> 😳
+c: esp:azul tar mono:jefe/triste
+- ¿Y qué hizo Lustig? Regresó. Y la vendió otra vez.
+t: otra=<b>¡OTRA VEZ!</b>
+c: cielo:tarde piso:calle torre@.7,0,-1 mono:conde@-.9/salta>Regresó!izq letrero:SE_VENDE\nx2@.8,1.3,.6*.75>otra sacude>otra
+- Pero esta vez sí avisaron a la policía, y tuvo que huir.
+t: policía=🚨
+c: cielo:noche piso:calle ciudad e:🚓@1.1,1*1.4>policía!der~tiembla mono:conde@-.6/corre
+- También vendía una cajita que, según él, imprimía billetes.
+t: billetes=<i>"Imprime"</i> 💵
+c: esp:verde tar caja:MÁQUINA_DE\nBILLETES@0,.8*1.1 e:💵@0,2.1*.9>imprimía~flota
+- Spoiler: no imprimía nada. Terminó en la cárcel de Alcatraz.
+t: Alcatraz=<b>Alcatraz</b> 🔒
+c: esp:negro tar mono:conde/triste e:🔒@0,3.5*.8>Alcatraz!cae sacude>Alcatraz
+- Así que ya sabes: te urgen, es secreto y está regalado... es estafa.
+t: urgen=1. Te <i>urgen</i> | secreto=2. Es <i>secreto</i> | regalado=3. Está <i>regalado</i>
+c: esp:rojo tar mono:seso@-.9/senala e:🚩@.6,2.6*.7>urgen e:🚩@1.2,2.2*.7>secreto e:🚩@1.7,2.7*.7>regalado
+- Nadie te regala un iPhone por mensaje. Nadie.
+t: Nadie=<i>Nadie.</i>
+c: esp:azul tar celular:🎁_¡GANASTE!@0,1.85*.95 cruz@0,1.9,.6*1.1>mensaje sacude>mensaje
+- ¿A ti te han querido estafar? Cuéntame. Y sígueme.
+t: 0=Cuéntame 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso@-1/salta mono:conde@1/triste

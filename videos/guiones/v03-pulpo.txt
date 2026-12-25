@@ -1,0 +1,67 @@
+titulo=Este animal parece de otro planeta 🐙
+texto=¿Le creerías a un presidente pulpo? 👇
+tags=#pulpo #animales #sabiasque #datoscuriosos #oceano
+musica=alegre
+tono=3
+
+- ¡Este animal tiene tres corazones!
+t: 0=<b>3 corazones</b>
+c: cielo:mar pulpo corazon@-1.4,3.1*.4~late corazon@0,3.7*.4~late corazon@1.4,3.1*.4~late sacude>0.05
+- Sangre azul.
+t: 0=Sangre <b>azul</b>
+c: cielo:mar pulpo corazon:#2a6fff@0,3.5*.7~late
+- Y brazos que piensan solos.
+t: brazos=Brazos que <b>piensan</b>
+c: cielo:mar pulpo*1.1 e:🧠@-1.45,1.3,.8*.4>piensan e:🧠@1.45,1.3,.8*.4>piensan e:🧠@-.7,.4,1.4*.4>solos e:🧠@.7,.4,1.4*.4>solos
+- Es un pulpo. Y neta parece de otro planeta.
+t: planeta=¿De otro <b>planeta</b>? 👽
+c: esp:negro planeta:saturno@1,3.4*.4 pulpo@-.1,.2~flota
+- Dos corazones mandan la sangre a respirar. El otro la reparte a todo el cuerpo.
+t: 0=2 → branquias | otro=1 → <b>todo el cuerpo</b>
+c: esp:rojo tar corazon@-1.1,2.6*.7~late corazon@1.1,2.6*.7~late corazon@0,1.4*1.1>otro~late
+- Y ese se detiene cuando nada. Por eso prefiere caminar.
+t: detiene=Se <i>detiene</i> al nadar
+c: cielo:mar corazon@0,3.6*.6<detiene pulpo@-1,.2*.8~ve:.8,.2,0:prefiere:1.6
+- Igual que yo en educación física.
+c: cielo:dia piso:pasto mono:gamer@.9/corre mono:seso@-.8/duerme
+- Su sangre es azul porque usa cobre. La tuya usa hierro.
+t: cobre=<b>Cobre</b> → azul | hierro=<i>Hierro</i> → roja
+c: esp:azul tar pulpo@-1,.1*.7 mono:chava@1.05/brazos corazon:#2a6fff@-1,3.1*.5>azul corazon@1.05,3.3*.5>hierro
+- Y dos de cada tres neuronas las trae en los brazos.
+t: neuronas=<b>2 de cada 3</b> neuronas
+c: cielo:mar pulpo*1.1 e:⚡@-1.4,1.4,.6*.5>neuronas~late e:⚡@1.4,1.4,.6*.5>brazos~late
+- O sea, un brazo busca comida, y la cabeza ni se entera.
+c: cielo:mar pulpo@0,.2 e:🦀@1.5,.6,.7*.6>comida~tiembla
+- Cambia de color en menos de un segundo.
+t: 0=Cambia en <b>1 segundo</b>
+c: cielo:mar pulpo:colores*1.1
+- Y lo más raro: casi todos ven sin colores.
+t: sin=¡Y <i>no ve</i> colores!
+c: esp:negro tar pulpo:#9aa0aa@0,0
+- No tiene huesos. Si cabe su boca, cabe todo él.
+t: huesos=<b>0 huesos</b>
+c: esp:turquesa tar caja:MUY_CHICA@0,.7*.8 pulpo@0,2.4*.6<cabe!cae mono:chavo@-1.5,0,-1*.7/sorpresa>todo
+- Y es listísimo: abre frascos, sale de laberintos y hasta reconoce caras.
+t: listísimo=Es <b>listísimo</b> 🤓 | caras=Reconoce <b>caras</b>
+c: esp:morado tar pulpo@-.8,0*.85 e:🫙@1.1,1.7*1.1>frascos<caras mono:seso@1.1,0*.8/sorpresa>caras
+- En Nueva Zelanda había uno que se llamaba Inky.
+t: Inky=Él es <b>Inky</b>
+c: esp:azul tar pecera pulpo:#b0563a@0,.25*.7
+- Una noche dejaron su pecera tantito abierta.
+t: abierta=Error. <i>Grave.</i>
+c: cielo:noche piso:madera pecera pulpo:#b0563a@0,.25*.7~ve:0,1.6,0:abierta:.8
+- Se salió, cruzó el piso, y se metió por un tubo que daba al mar.
+t: tubo=→ → 🌊
+c: cielo:noche piso:madera pulpo:#b0563a@-1.5,0*.6~ve:1.1,0,0:cruzó:1.5 e:🕳️@1.3,.9,-.6*1.3>tubo
+- Y nadie lo volvió a ver. Leyenda.
+t: Leyenda=<b>LEYENDA</b> 👑
+c: cielo:mar pulpo:#b0563a@0,.4~flota e:👑@0,3.9*.7>Leyenda!cae
+- ¿Lo triste? La mayoría vive uno o dos años, nada más.
+t: triste=Viven <i>1 o 2 años</i>
+c: esp:negro tar pulpo@-.9,0*.75 reloj:12,0@1.1,2.2*.8/rapido
+- Si vivieran 80, ya mandaban ellos.
+t: mandaban=Presidente <b>pulpo</b>
+c: esp:dorado tar pulpo@0,0 e:🎩@0,3.35*.8>mandaban!cae
+- ¿Votarías por un pulpo? Comenta. Y sígueme, que aquí se te fríe el seso.
+t: 0=¿<u>Votas</u> por él? 🗳️ | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso@-1/salta pulpo@1,0*.75

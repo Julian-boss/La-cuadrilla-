@@ -1,0 +1,62 @@
+titulo=9 pelis de 2027 que te van a dejar SIN LANA 🍿
+texto=Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
+tags=#peliculas #cine #2027 #avengers #shrek5
+musica=alegre
+tono=2
+
+- ¡Nueve pelis que te van a dejar sin lana en 2027!
+t: 0=<b>9 pelis</b><br>de 2027
+c: esp:rojo tar e:🍿@0,2*1.7~late lluvia:dinero
+- Rápido, que son nueve. Febrero: Narnia.
+t: Febrero=FEB · <b>Narnia</b>
+c: cielo:gris piso:nieve lluvia:nieve arboles:8 e:🦁@0,1.5*1.6>Febrero!frente
+- El ropero se abre otra vez. Revisa el tuyo, por si acaso.
+c: cielo:crema piso:madera e:🚪@.6,1.6*1.9 mono:chava@-1.1/piensa
+- 30 de abril: La leyenda de Zelda. Con personas de verdad.
+t: 0=30 ABR · <b>Zelda</b>
+c: cielo:dia piso:pasto arboles:8 e:🗡️@-1,1.9*1.3~flota e:🛡️@1,1.9*1.3~flota
+- Romper jarrones ajenos nunca se vio tan caro.
+c: cielo:crema piso:madera e:🏺@-1,1.3*1.1<jarrones e:🏺@1,1.3*1.1<ajenos mono:chavo/salta sacude>jarrones
+- 28 de mayo: Star Wars, Starfighter.
+t: 0=28 MAY · <b>Star Wars</b>
+c: esp:negro cohete@-.7,.6*.8>0!sube~inclina:-.3 planeta:saturno@1.1,3*.5
+- 18 de junio: por fin, la tercera del Spider-Verso.
+t: 0=18 JUN · <b>Spider-Verso</b>
+c: cielo:noche ciudad piso:calle e:🕷️@0,2.1*1.5>0!cae~pendulo
+- La otra nos dejó colgados cuatro años. Literal.
+t: cuatro=<i>4 años</i> colgados
+c: cielo:noche ciudad piso:calle mono:chavo@0,1.2/cae~pendulo
+- 30 de junio: Shrek 5. El ogro regresa al pantano.
+t: 0=30 JUN · <b>Shrek 5</b>
+c: cielo:tarde piso:pasto arboles:10 e:🧅@-1,1.4*1.2>ogro~mece e:🫏@1,1.4*1.4>regresa
+- 17 años después de la última. Tú todavía usabas pañal.
+t: pañal=Tú 👶
+c: esp:azul tar mono:bebe@-.9/salta calendario:LA_ÚLTIMA,2010@1.05,2*.8
+- 9 de julio: otra de Superman, Man of Tomorrow.
+t: 0=9 JUL · <b>Superman</b>
+c: cielo:dia mono:rey@-.3,.9*.85/salta~inclina:-.5+ve:.2,1.3,0:0.05:2 nube:#ffffff@-1.4,3.2*.6 nube:#ffffff@1.3,.6*.7
+- Noviembre: vuelven los Gremlins. No les des de comer después de medianoche.
+t: 0=NOV · <b>Gremlins 3</b> | medianoche=<i>12:00</i> 🚫🍔
+c: esp:verde tar e:👹@-1,1.6*1.2>Gremlins~tiembla reloj:12,0@1,2.9*.6>medianoche e:🍔@1,1.1*.9>comer
+- Y también Frozen 3. Tu prima la va a cantar seis meses.
+t: Frozen=NOV · <b>Frozen 3</b> ❄️
+c: cielo:gris piso:nieve lluvia:nieve mono:chava@0*.9/canta e:⛄@1.4,1.2*1.1 mono:seso@-1.4*.7/miedo>prima
+- Y para cerrar, 17 de diciembre: Avengers, Secret Wars.
+t: 17=17 DIC · <b>Avengers</b>
+c: esp:morado tar mono:rey@0,0*.85/salta mono:4@-1.3,0,-.2*.75/salta mono:chava@1.3,0,-.2*.75/salta trueno@0,3.45*.5>Avengers sacude>Avengers
+- Exactamente un año después de Doomsday. ¿Ya la viste?
+c: esp:rojo tar calendario:2026,DOOM@-1,1.9*.75 calendario:2027,WARS@1,1.9*.75>después
+- Suma: nueve boletos, nueve palomitas, nueve refrescos.
+t: 0=Suma: <i>💸💸💸</i>
+c: esp:verde tar e:🎟️@-1.2,2.3*1.1>boletos~mece e:🍿@0,2.1*1.1>palomitas~mece e:🥤@1.2,2.3*1.1>refrescos~mece
+- Mejor empieza a ahorrar... desde ayer.
+c: esp:verde tar mono:chavo@-1/triste e:🐷@1,1.4*1.3 e:🪙@1,3*.5>ahorrar!cae<ayer!cae
+- Ojo: las fechas pueden cambiar. Hollywood es así de puntual.
+t: Ojo=⚠️ Pueden <i>cambiar</i>
+c: esp:negro tar mono:jefe/brazos calendario:¿CUÁNDO?,??@1.25,2.9*.5>fechas~tiembla
+- ¿Cuál es la tuya? Solo puedes escoger una.
+t: Solo <b>UNA</b> 👇
+c: esp:morado tar mono:seso/senala e:🎬@-1.35,2.8*.7~flota
+- Yo digo Shrek, y no lo voy a discutir. Guárdalo, y sígueme.
+t: 0=Yo: <u>Shrek</u> 🧅 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/brazos<Guárdalo mono:seso@0/salta>Guárdalo

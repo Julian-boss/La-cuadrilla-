@@ -1,0 +1,63 @@
+titulo=GTA 6 le está robando jugadores a Minecraft 😳
+texto=¿Team GTA o Team Minecraft? No hay respuestas incorrectas (sí hay) 👇
+tags=#minecraft #gta6 #fortnite #roblox #gaming
+musica=alegre
+tono=3
+
+- ¡GTA 6 le está robando jugadores a Minecraft!
+t: 0=<b>GTA 6</b> vs <u>Minecraft</u>
+c: esp:morado tar bloque@-1.05,2*.95~gira tele:GTA_6@1,2*.6 sacude>0.05
+- Y no poquitos: 2.3 millones.
+t: 0=Se fueron
+n: 0>2300000;en=2.3
+c: esp:rojo tar bloque@0,1.6~gira gente:5@0,0,1.6*.8/corre<poquitos!der
+- No lo digo yo. Lo midió Ampere, una empresa que cuenta jugadores.
+t: Ampere=Fuente: <b>Ampere</b>
+c: esp:azul tar mono:medico@-.9/habla lupa@1.1,2*.9>midió~mece
+- Agarraron a 4.4 millones que jugaban Minecraft y se pasaron a probar GTA 6.
+t: 0=Probaron <b>GTA 6</b>
+n: 0>4.4;txt=4.4 millones;en=4.4
+c: esp:turquesa tar bloque@-1.35,1.1*.6 gente:6@-.3,0*.75/corre~ve:.7,0,0 tele:GTA_6@1.2,2.4*.5>GTA
+- ¿Y sabes qué pasó al mes siguiente?
+c: esp:negro tar mono:seso/piensa calendario:NOVIEMBRE,2026@1.25,2.9*.5>mes
+- Más de la mitad ya no regresó.
+t: mitad=<i>53%</i> no volvió
+c: cielo:noche piso:pasto bloque@0,.8*.95 mono:gamer@-1.1*.85/corre<regresó!izq mono:5@1.1*.85/corre<regresó!der
+- Pobre bloque. Solito. Esperando un mensaje.
+t: Solito=Solito 😢
+c: cielo:noche piso:pasto bloque@0,.8~pendulo luna@1.2,3.5*.4 e:💔@0,2.5*.6>mensaje~flota
+- ¿Y los demás juegos? Agárrate.
+c: esp:dorado tar mono:seso/sorpresa e:🎮@-1.3,2.8*.6>juegos~flota e:🕹️@1.3,2.8*.6>juegos~flota
+- Del FC 26, la mitad no volvió. De Battlefield, la otra mitad.
+t: 0=<i>No volvieron</i>
+c: esp:rojo tar barras:FC_26=51=%,BATTLEFIELD=50=%*1.02
+- Hasta GTA 5, el hermano mayor, perdió al 37%.
+t: 37%=GTA 5: <i>-37%</i>
+c: esp:azul tar tele:GTA_5@-.95,1.9*.6 tele:GTA_6@.95,2.1*.75>hermano mono:gamer@-.9,0,1*.55/triste>perdió
+- Roblox aguantó mejor: solo se le fue el 27%.
+t: Roblox=Roblox: <u>-27%</u>
+c: esp:verde tar mono:5@0/brazos e:💪@1.3,2.4*.8>aguantó~mece
+- ¿Y sabes quién ni se despeinó? Fortnite.
+t: Fortnite=<b>Fortnite</b> 😎
+c: esp:morado tar mono:nino/aura>Fortnite!cae mono:seso@-1.3,0,-1*.7/sorpresa sacude>Fortnite
+- Ocho de cada diez se quedaron ahí.
+t: Ocho=<u>8 de cada 10</u>
+c: esp:azul tar gente:8@0,0*1.05/salta
+- ¿Por qué? Yo digo que porque siempre está pasando algo.
+c: esp:rosa escenario mono:cantante@0,.35,-.5/canta gente:5@0,0,1.8*.7/espalda lluvia:confeti>pasando
+- Pero ojo: esto no significa que Minecraft se murió.
+t: ojo=⚠️ Ojo
+c: esp:negro tar e:🪦@0,1.5*1.6<murió cruz@0,1.5,.7*1.1>murió
+- Solo cuenta a los que probaron GTA. Muchos ni lo tocaron.
+c: esp:azul tar gente:7@0,0/quieto bloque@0,3.2*.5>Muchos~gira
+- Minecraft sigue siendo el juego más vendido de la historia.
+t: más=<b>#1</b> de la historia
+c: esp:dorado tar bloque@0,1.9*1.1~gira e:👑@0,3.45*.9>vendido!cae lluvia:confeti>vendido
+- Ese bloque no se rompe tan fácil.
+c: cielo:dia piso:pasto bloque@0,.95*1.1 mono:chavo@-1.55*.75/senala e:⛏️@1.2,2*.9~pendulo
+- Entonces, ¿tú a cuál le vas? ¿Team GTA o Team Minecraft?
+t: ¿<b>GTA</b> o <u>Minecraft</u>?
+c: esp:morado tar mono:seso@0,0,.6*.8/habla tele:GTA_6@-1.2,3*.5>GTA bloque@1.25,2.9*.6>Minecraft~gira
+- Escríbelo ya, antes de que te lo gane tu primo. Y sígueme.
+t: sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso@-.9/salta mono:chavo@.95/celular

@@ -1,0 +1,65 @@
+titulo=Este tiburón puede ser MÁS VIEJO que México 🦈
+texto=Si vivieras 400 años, ¿qué harías primero? 👇
+tags=#tiburon #oceano #animales #sabiasque #mexico
+musica=cine
+tono=0
+
+- ¡Este tiburón puede ser más viejo que México!
+t: 0=Más viejo<br>que <b>México</b>
+c: cielo:mar tiburon@0,1.9~flota e:🇲🇽@0,3.5*.6>México sacude>0.05
+- Neta. Cuando nació, el país ni existía.
+t: existía=México: <i>aún no</i>
+c: cielo:mar tiburon@0,1.4*.35~crece:2
+- Es el tiburón de Groenlandia. Vive mínimo 272 años, y quizá casi 400.
+t: 272=Mínimo <b>272</b> años | quizá=Quizá casi <b>400</b>
+c: cielo:mar tiburon@0,1.9*1.05~flota
+- Cuando Hidalgo dio el Grito, él ya andaba nadando.
+t: Grito=<b>1810</b> 🔔
+c: cielo:noche piso:calle e:🔔@0,2.6*1.2~pendulo gente:4@0,0,-.5*.8/salta<nadando tiburon@0,1.3,1*.6>nadando
+- Cuando inventaron el foco, él ya era señor.
+t: foco=<b>1879</b> 💡
+c: esp:dorado tar e:💡@-1,2.7*.9>foco~late tiburon@.2,1.2*.75 e:🎩@-.7,1.9*.5>señor!cae
+- Y cuando salió el celular, él ya ni quería actualizarse.
+t: celular=📱 "Así estoy bien"
+c: esp:azul tar tiburon@-.2,1.4*.7 celular:ACTUALIZAR@1.3,2.6*.55>celular
+- ¿Y cómo saben su edad, si no trae INE?
+t: INE=¿Y su <b>INE</b>? 🪪
+c: esp:morado tar mono:medico@-1/piensa e:🪪@1,2.2*1.1>INE~flota
+- Por sus ojos. El centro del ojo se forma antes de nacer, y casi no cambia.
+t: ojos=Por sus <b>ojos</b>
+c: cielo:mar e:👁️@0,2.1*1.7>ojos lupa@.6,1.8,.6>centro~mece
+- Es como traer la fecha de nacimiento guardada adentro.
+c: cielo:mar e:👁️@0,2*1.7 calendario:NACÍ,16??@0,2,.5*.45>fecha
+- Estudiaron 28 tiburones. A la más grande le calcularon unos 392 años.
+t: grande=Edad estimada
+n: 0>392;suf= años;en=392
+c: cielo:mar mono:medico@-1.4,0,.6*.65/senala tiburon@.3,1.9*.95
+- Crece menos de un centímetro al año.
+t: menos=<b>-1 cm</b> al año
+c: esp:turquesa tar e:📏@0,3*1.1 tiburon@0,1.4*.7
+- Y nada como a un kilómetro por hora. Tu abuelita lo rebasa.
+t: rebasa=👵 💨
+c: cielo:mar tiburon@.4,2.5*.7~ve:.1,2.5,0:nada:2 mono:abuela@1.6,0*.8/corre>abuelita!der<rebasa!izq
+- Ahora sí, agárrate: puede tener bebés... hasta los 150 años.
+t: 150=Bebés: a los <b>150</b>
+c: cielo:mar tiburon@0,2.2 e:🍼@1.2,3.4*.6>bebés~flota sacude>150
+- ¡150! Y tu tía preguntando que para cuándo la novia.
+t: tía="¿Y la <i>novia</i>?"
+c: cielo:crema piso:madera mono:abuela@-1/senala mono:chavo@1/triste
+- Muchos están casi ciegos. No les importa: cazan en lo oscuro, bajo el hielo.
+t: ciegos=Casi <i>ciegos</i>
+c: cielo:noche tiburon@0,1.6~flota e:🧊@-1.1,3.5*.9 e:🧊@0,3.7*.9 e:🧊@1.1,3.5*.9
+- ¿El secreto para vivir tanto? Agua helada, y cero prisas.
+t: helada=🥶 Agua helada | prisas=🐌 Cero <b>prisas</b>
+c: esp:turquesa tar mono:seso@-.9/duerme e:🧊@1,1.5*1.1>helada e:🐌@1,3*.8>prisas
+- O sea, reprobar por llegar tarde es científicamente saludable.
+t: saludable=(<i>no es cierto</i>)
+c: cielo:crema piso:madera mono:chavo@-1/brazos mono:medico@1/cruzado
+- Ahorita mismo, allá abajo, hay uno que nació antes que tu tatarabuelo.
+t: tatarabuelo=Más viejo que tu <b>tatarabuelo</b>
+c: cielo:mar tiburon@0,1.8~flota e:👴@1.2,3.3*.6>tatarabuelo
+- Y sigue nadando. Tranquilo. Sin contraseña que recordar.
+c: cielo:mar tiburon@1,2*.8~ve:-.6,2.2,0:0.1:3
+- ¿Qué harías tú con 400 años? Comenta. Y sígueme.
+t: 0=Si vives <b>400</b> años… 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta

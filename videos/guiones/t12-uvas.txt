@@ -1,0 +1,64 @@
+titulo=El 31 te vas a meter DEBAJO DE LA MESA 🍇
+texto=Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
+tags=#añonuevo #12uvas #rituales #mexico #2027
+musica=alegre
+tono=0
+
+- ¡El 31 te vas a meter debajo de la mesa!
+t: 0=<b>Debajo</b> de la mesa
+c: esp:dorado tar mesa mono:chava@0,0,.7*.56/sorpresa sacude>0.05
+- Con doce uvas. Y no, no es broma.
+t: uvas=<b>12 uvas</b> 🍇
+c: esp:morado tar e:🍇@0,2.1*1.6~late lluvia:uvas>uvas
+- Dicen que si te las comes ahí abajo... consigues pareja.
+t: pareja=💘 <b>Pareja</b>
+c: esp:rosa tar mesa mono:chavo@0,0,.7*.56/salta lluvia:corazones>pareja
+- ¿Y de dónde salió esto? Las uvas vienen de España, de mil ochocientos y tantos.
+t: España=De <b>España</b> 🇪🇸
+c: cielo:crema piso:madera mono:conde@-.8/brazos e:🍇@1.1,1.8*1.1>uvas~mece e:🇪🇸@1.1,3.1*.6>España
+- Doce campanadas, doce uvas, doce deseos.
+t: 0=🔔 | uvas=🔔 🍇 | deseos=🔔 🍇 ✨
+c: esp:azul tar reloj:12,0@0,2.1 e:🔔@-1.35,3*.6>campanadas~pendulo e:🍇@1.35,3*.6>uvas~flota estrella@0,3.7*.4>deseos~gira
+- Y cuentan que en 1909 sobró un montonal de uva.
+t: 1909=<b>1909</b>: sobró uva
+c: cielo:tarde piso:trigo mono:granjero@-1/triste caja:UVAS@1,.7 caja:UVAS@1,1.95*.9>sobró caja:UVAS@1,3*.75>montonal lluvia:uvas>montonal
+- ¿Qué hicieron los productores? Venderla como uva de la suerte.
+t: suerte="¡De la <b>suerte</b>!" 🍀
+c: cielo:tarde piso:trigo mono:granjero@-1/salta>productores letrero:DE_LA_SUERTE|#0f8a45@.35,3.6*.72>Venderla caja:UVAS@1,.8*1.1
+- El mejor truco de ventas de la historia. Un aplauso.
+c: esp:dorado tar mono:jefe@-1/salta e:👏@1,2.2*1.2~late
+- ¿Y lo de la mesa? Eso se hizo viral en TikTok, hace poquito.
+t: TikTok=<b>Viral</b> en TikTok
+c: esp:turquesa tar celular:🍇_VIRAL@0,1.85*.95 lluvia:corazones
+- El golpe en la cabeza al salir viene incluido.
+t: golpe=<i>¡Auch!</i>
+c: esp:rojo tar mesa mono:chavo@0,0,.7*.56/quieto<golpe mono:chavo@0,.2,.7*.56/sorpresa>golpe~tiembla e:💥@0,2.7,.8*.8>golpe sacude>golpe
+- ¿Qué más hacemos en México? Calzón rojo: amor.
+t: rojo=<i>Rojo</i> = amor
+c: esp:rojo tar calzon:#e0203a@-.9,2*1.05>rojo~mece e:❤️@1,2.1*1.1>amor~late
+- Amarillo: dinero. ¿Te pones los dos? Ambicioso.
+t: 0=<b>Amarillo</b> = dinero | dos=Los 2 = 😏
+c: esp:dorado tar lluvia:monedas calzon:#ffc914@0,2*1.2<dos mono:seso@0/brazos>dos calzon:#e0203a@-1.35,2.8*.45>dos calzon:#ffc914@1.35,2.8*.45>dos
+- Sacar la maleta a darle la vuelta a la cuadra: viajes.
+t: maleta=🧳 = <b>viajes</b>
+c: cielo:noche piso:calle ciudad mono:chava@-.7/corre maleta@.9,.7*.8>maleta~tiembla
+- Tu vecino ve pasar a veinte personas corriendo con maletas, y ya ni pregunta.
+c: cielo:noche piso:calle ciudad gente:7@0,0,-1.2/corre maleta:#b3131b@-1.4,.5,-.3*.5>maletas~tiembla maleta@.1,.5,-.3*.5>maletas~tiembla maleta:#1657a8@1.4,.5,-.3*.5>maletas~tiembla mono:jefe@0,0,1.6*.7/cruzado>pregunta
+- Lentejas: más dinero. Barrer para afuera: adiós, mala vibra.
+t: 0=Lentejas = <b>💵</b> | Barrer=Barrer = adiós <i>mala vibra</i>
+c: cielo:crema piso:madera e:🥣@-1,1.6*1.2 mono:abuela@.6/rema>Barrer e:🧹@1.3,1.2*1.2>Barrer~pendulo
+- ¿Funciona? La ciencia dice que no. Mi tía dice que sí.
+t: ciencia=Ciencia: <i>no</i> | tía=Mi tía: <u>sí</u>
+c: esp:azul tar mono:medico@-1/cruzado>ciencia mono:abuela@1/salta>tía
+- Consejo real: cómetelas una por una, y mastica bien.
+t: 0=Consejo <b>real</b> ⚠️
+c: esp:verde tar mono:chavo@-.9/piensa e:🍇@1,1.9*1.1
+- Y parte las de los niños chiquitos, porque sí se pueden atorar.
+t: parte=<u>Pártelas</u> para los niños
+c: esp:verde tar mono:abuela@-1/habla mono:bebe@.7*.7/salta e:🍇@1.4,2.2*.7>parte
+- Ahora escribe tu deseo aquí, y en un año regresas a ver si se cumplió.
+t: deseo=Escribe tu <b>deseo</b> ✨
+c: esp:morado tar celular:✨_MI_DESEO@-1,1.8*.8 mono:chava@1/celular
+- Yo pido mil seguidores. ¿Me ayudas? Feliz año.
+t: mil=Mi deseo: <b>1,000</b> 🙏 | Feliz=<b>¡Feliz 2027!</b> 🎆
+c: esp:dorado tar mono:seso@0*.8/salta texto:2027@0,3.55*.7>Feliz lluvia:confeti>Feliz

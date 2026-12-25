@@ -1,0 +1,72 @@
+titulo=Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
+texto=¿Qué dato te voló la cabeza? 👇
+tags=#datoscuriosos #sabiasque #ciencia #curiosidades #mundo
+musica=flow
+tono=2
+sello=⏱️ #T s
+
+- ¡Corre tiempo! En un minuto pasan cosas absurdas.
+t: 0=<b>1 minuto</b>
+c: esp:azul tar reloj:12,0@0,2*1.2/rapido sacude>0.05
+- Van a nacer como 250 bebés. ¡Hola!
+t: 0=👶 Bebés
+n: 0>250;en=0
+c: esp:turquesa tar mono:bebe@-1.1*.75/salta mono:bebe@0*.75/salta mono:bebe@1.1*.75/salta
+- Y va a haber más de 2,500 rayos en todo el planeta.
+t: 0=⚡ Rayos
+n: 0>2500;pre=+;en=2
+c: esp:negro tierra@0,1.7*1.1 rayos@-.6,2.6>rayos rayos@.7,2.4>planeta sacude>rayos
+- Tu corazón va a latir unas 75 veces.
+t: 0=❤️ Latidos
+n: 0>75;en=0
+c: esp:rojo tar corazon@0,1.9*1.3~late
+- Y tu sangre alcanza a darle la vuelta completa a tu cuerpo.
+t: vuelta=1 <b>vuelta</b> completa
+c: esp:rojo tar mono:chavo@0/brazos corazon@-1.3,3*.35~ve:1.3,3,0:vuelta:1.2 corazon@1.3,1*.35~ve:-1.3,1,0:vuelta:1.2
+- Vas a parpadear como 15 veces. Ya te diste cuenta, ¿verdad?
+t: 0=👁️ Parpadeos | cuenta=<i>De nada</i> 😈
+c: esp:morado tar e:👁️@-.8,2.2*1.1 e:👁️@.8,2.2*1.1
+- Ahora también sientes tu lengua. ¿Dónde la tienes? De nada.
+t: lengua=👅 ¿Dónde está?
+c: esp:rosa tar mono:seso@-.8/senala e:👅@1.1,2*1.1>lengua~tiembla
+- Tu cuerpo va a fabricar más de 200 millones de células.
+t: 0=🧬 Células
+n: 0>200;pre=+;suf= millones;en=200
+c: esp:verde tar mono:chava/brazos lluvia:corazones
+- O sea, cuando acabe este video, ya eres otro. Tantito.
+c: esp:verde tar mono:chavo@0/quieto<otro mono:rey@0/brazos>otro
+- Y sin salir de tu cama, vas a viajar 1,800 kilómetros.
+t: 0=Sin moverte
+n: 0>1800;suf= km;en=1
+c: cielo:noche e:🛏️@0,1.2*1.8~flota mono:seso@0,1,.5*.6/duerme~flota
+- Porque la Tierra va hecha la mocha alrededor del Sol.
+t: Tierra=🌎 💨
+c: esp:negro orbita:sol*1.1
+- La luz, en ese minuto, recorre 18 millones de kilómetros.
+t: 0=La luz
+n: 0>18000000;suf= km;en=18
+c: esp:dorado sol@-1.3,2.4*.5 e:✨@-1,2.3*.5~ve:1.5,1.5,0:recorre:.8
+- Un colibrí aletea unas 3,000 veces.
+t: 0=Aleteos
+n: 0>3000;en=3
+c: cielo:dia piso:pasto e:🐦@-.4,2.2*1.1~tiembla e:🌺@1.2,1.8*1.1
+- Yo subo dos pisos de escaleras y ya me morí.
+c: cielo:crema piso:madera mono:seso@0/triste caja:PISO_1@-1.4,.5,-1*.8 caja:PISO_2@1.2,.5,-1*.8 caja:PISO_2@1.2,1.5,-1*.8
+- Y la gente va a subir 500 horas de video a YouTube.
+t: 0=Horas de <b>video</b>
+n: 0>500;en=500
+c: esp:rojo tar tele:▶️@0,1.9 gente:4@0,0,1.8*.6/celular
+- ¡En un minuto! Para verlas, necesitas 20 días sin dormir.
+t: 20=<b>20 días</b> sin dormir
+c: esp:negro tar mono:gamer/duerme e:☕@-1.3,2.6*.7>dormir e:☕@1.3,2.6*.7>dormir
+- ¿Y tú? Ya casi llegas al final. Eso no lo hace cualquiera.
+t: final=<u>¡Casi!</u> 👏
+c: esp:azul tar mono:seso/salta e:🏁@1.35,2.6*.8>final~mece
+- La mayoría ya le dio para arriba desde los bebés.
+c: esp:turquesa tar celular:👆@-.9,1.8*.85 mono:bebe@1*.9/triste
+- Entonces dime: ¿cuál dato te voló la cabeza?
+t: ¿<b>Cuál</b> dato? 🤯
+c: esp:morado tar mono:seso/piensa e:🤯@1.3,2.8*.8>voló
+- Comenta tu favorito. Y sígueme: gastaste bien tu minuto.
+t: 0=Comenta 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta lluvia:confeti>gastaste

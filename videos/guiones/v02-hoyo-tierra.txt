@@ -1,0 +1,67 @@
+titulo=Te caes en un hoyo que cruza la Tierra 🕳️ ¿dónde sales?
+texto=¿Te aventarías? Sí o no 👇
+tags=#quepasariasi #ciencia #tierra #sabiasque #curiosidades
+musica=cine
+tono=0
+
+- ¡Te caes en este hoyo! ¿Dónde sales?
+t: 0=¿Dónde <b>sales</b>?
+c: esp:azul tunel:1 sacude>0.05
+- Del otro lado del planeta. En 38 minutos.
+t: 38=<b>38 minutos</b>
+c: esp:azul tar tierra@-.8,2.2*1.1 reloj:12,38@1.2,2.6*.6>38
+- Menos de lo que dura tu clase de mate.
+c: cielo:crema piso:madera mono:chavo@-.9/duerme letrero:2+2=5|#0f6a45@.7,2.9*.9 mono:medico@1.3*.8/senala
+- Imagínate un túnel que atraviesa todo. 12,700 kilómetros de hoyo.
+t: 0=El hoyo mide
+n: 0>12700;suf= km;en=12
+c: esp:azul tunel:0@0,1.6*.82
+- Saltas. Y cada segundo vas más rápido. Y más. Y más.
+t: rápido=Más <b>rápido</b> | más.=Más <i>rápido</i>
+c: esp:azul lluvia:nieve mono:seso@0,.6/cae
+- Al llegar al centro, vas a 28,000 kilómetros por hora.
+t: 0=En el centro
+n: 0>28000;suf= km/h;en=28
+c: esp:naranja lluvia:hierro mono:seso@0,.4*.9/cae
+- Y ahí, justo en el centro... no pesas nada.
+t: pesas=Pesas: <b>0 kg</b>
+c: esp:dorado mono:seso@0,.6/salta~flota+mece
+- Porque toda la Tierra te jala parejo, para todos lados.
+c: esp:naranja mono:seso@0,.9*.7/sorpresa e:⬅️@-1.35,1.9*.6>jala e:➡️@1.35,1.9*.6>jala e:⬆️@0,3.4*.6>parejo e:⬇️@0,.55,.3*.5>parejo
+- Pero traes tanto vuelo que te sigues de largo, y empiezas a frenar.
+t: frenar=Y a <i>frenar</i>
+c: esp:azul tunel:2
+- Llegas justito a la otra orilla. Te asomas, y... ¡agárrate de algo!
+t: agárrate=<i>¡Agárrate!</i>
+c: cielo:dia piso:pasto e:🕳️@0,.25*2 mono:seso@0,-.8*.9/sorpresa>asomas!sube e:🌴@1.5,1.5,-1*1.7
+- Porque si no, te caes de regreso. Y otra vez. Y otra vez. Para siempre.
+t: regreso=Otra vez 🔁 | siempre=<i>Para siempre</i>
+c: esp:azul tunel:3
+- Ahora, la mala noticia.
+t: 0=Mala <i>noticia</i>
+c: esp:rojo tar mono:medico/triste
+- El centro está a más de 5,000 grados. Quedas como chicharrón.
+t: 5,000=<i>+5,000 °C</i>
+c: esp:rojo planeta:lava@0,3.2*.7 mono:humo@0,0*.95/triste>Quedas sacude>chicharrón
+- El aire te frena. Y como la Tierra va girando, te vas pegando en la pared.
+t: pared=Auch. Auch. <i>Auch.</i>
+c: esp:azul caja:PARED@1.5,1.2*1.1 caja:PARED@1.5,2.6*1.1 mono:seso@-.2,.8/cae~ve:.6,.8,0:pegando:.3 e:💥@.95,2.2,.6*.7>pared sacude>pared
+- ¿Y lo más hondo que hemos llegado? 12 kilómetros, en Rusia.
+t: hondo=Récord: <b>12 km</b>
+c: cielo:gris piso:nieve mono:granjero@-1/brazos letrero:12_KM@.8,2.7*.9>12 e:🕳️@.8,.4*1.3
+- Tardaron como veinte años. Y no es ni el uno por ciento del camino.
+t: ni=Ni el <i>1%</i>
+c: esp:azul tar barras:RÉCORD=12=_km,FALTA=12700=_km
+- ¿Y si cavas desde México, sales en China? No. Es mentira.
+t: China=¿China? 🇨🇳 | No=<i>FALSO</i>
+c: cielo:tarde piso:arena mono:chavo@-.8/piensa e:🇨🇳@1,2.2*1.1<No cruz@1,2.2*.7>No
+e: error No
+- Sales en medio del océano Índico. Todo empapado.
+t: Índico=🌊 Océano <b>Índico</b>
+c: cielo:dia olas mono:chavo@0,-.6>0!sube/sorpresa e:🦈@1.5,.5,.5*.9>empapado~flota sacude>empapado
+- Entonces, ¿te aventarías? ¿Sí o no?
+t: ¿<u>Sí</u> o <i>no</i>?
+c: esp:morado tar mono:seso/habla e:👍@-1.35,2.8*.6>Sí e:👎@1.35,2.8*.6>no
+- Yo primero mando a mi primo. Comenta. Y sígueme.
+t: 0=Comenta 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso@-1/senala mono:chavo@1/miedo<sígueme!cae

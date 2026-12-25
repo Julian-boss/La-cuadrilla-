@@ -1,0 +1,65 @@
+titulo=Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
+texto=¿A qué animal le perderías tú? 👇
+tags=#historia #sabiasque #australia #emu #datoscuriosos
+musica=alegre
+tono=4
+
+- ¡Un país le declaró la guerra a unos pájaros!
+t: 0=<b>GUERRA</b><br>contra pájaros
+c: cielo:desierto piso:trigo mono:soldado@-1.1/miedo emu@1/corre manada:5@0,0,-2.5/corre sacude>0.05
+- Y perdió.
+t: 0=Y <i>PERDIÓ</i>
+c: cielo:desierto piso:trigo mono:soldado@0/triste e:🏳️@1.2,2.3*.9
+- Australia, 1932. 20,000 emús llegan a los campos de trigo.
+t: 0=Australia · <b>1932</b>
+n: 0>20000;suf= emús;en=20
+c: cielo:desierto piso:trigo manada:14/corre
+- El emú es como un avestruz, pero en modo caos.
+t: caos=Modo <i>caos</i>
+c: cielo:desierto piso:trigo emu@0,0*1.25^.5
+- Corre a 50 kilómetros por hora, y se come todo.
+t: 50=<b>50</b> km/h
+c: cielo:desierto piso:trigo emu@-1^.3/corre emu@1,0^-.6/come
+- Los granjeros, hartos, llaman al ejército.
+c: cielo:desierto piso:trigo mono:granjero@-.7/celular manada:4@.5,0,-2.5/come
+- Mandan soldados, dos ametralladoras y 10,000 balas.
+t: 10,000=<b>10,000</b> balas
+c: cielo:desierto piso:trigo mono:soldado@-1.2*.8/brazos mono:soldado@-.05*.8/saluda caja:10,000@1.25,.7*.8>10,000
+- Pan comido, ¿no?
+t: ¿no=🤨
+c: cielo:desierto piso:trigo mono:soldado/brazos e:🥖@1.3,2.6*.8>comido
+- Primer intento: los emús se separan en grupitos, y corren.
+t: 0=Intento <b>1</b> | corren=Emús <u>1</u> · Ejército <i>0</i>
+c: cielo:desierto piso:trigo manada:4@-.9,0,-.5<corren!izq manada:4@.9,0,-.5<corren!der mono:soldado@0,0,1*.6/sorpresa>corren
+- Segundo intento: esperan a mil emús juntos... y el arma se traba.
+t: 0=Intento <b>2</b> | traba=Emús <u>2</u> · Ejército <i>0</i>
+c: cielo:desierto piso:trigo manada:14@0,0,-2 mono:soldado@-.7,0,1*.75/quieto<traba mono:soldado@-.7,0,1*.75/triste>traba
+e: error traba
+- Tercer intento: la suben a una camioneta.
+t: 0=Intento <b>3</b>
+c: cielo:desierto piso:trigo auto:#6b7340@0,0*1.1/corre mono:soldado@.75,1*.55/brazos
+- Brincaba tanto, que no podían ni apuntar. Y los emús iban más rápido.
+t: emús=Emús <u>3</u> · Ejército <i>0</i>
+c: cielo:desierto piso:trigo auto:#6b7340@.7,0,-.8*.95/corre~tiembla mono:soldado@1.3,.9,-.8*.5/miedo emu@-1.2,0,.6^-1.4/corre emu@-.2,0,1^-1.4/corre>emús!der
+- Una semana después, se regresan a su casa.
+c: cielo:tarde piso:trigo mono:soldado@-.7/triste mono:soldado@.7/triste
+- Lo vuelven a intentar. Y dicen que gastaron diez balas por cada emú.
+t: diez=10 balas = <b>1</b> emú
+c: cielo:desierto piso:trigo e:💥@-1.2,2.6*.7>diez e:💥@0,3*.7>diez e:💥@1.2,2.6*.7>balas emu@0/corre
+- Hasta el mayor a cargo los admiraba. Dijo: con un ejército así, le ganas a cualquiera.
+t: ganas="Le ganas a <b>cualquiera</b>"
+c: cielo:desierto piso:trigo mono:soldado@-1/saluda emu@1,0^-.5
+- Al final, los emús ahí seguían. Miles. Tragando trigo.
+c: cielo:tarde piso:trigo manada:14/come
+- Marcador final: emús uno, ejército cero.
+t: 0=Final: emús <u>1</u><br>ejército <i>0</i>
+c: esp:dorado tar emu@0,0*1.15^.4 e:🏆@1.4,2.9*.7>uno~mece lluvia:confeti>uno
+- ¿Y sabes quién sale en el escudo de Australia? El emú.
+t: escudo=En el <b>escudo</b> 🇦🇺
+c: esp:azul tar e:🇦🇺@0,2.9*1.1 emu@-1.1*.8^.9>emú e:🦘@1.1,1.2*1.2>emú
+- ¿A qué animal le perderías tú? Yo, a un ganso. Dan miedo.
+t: animal=¿Con <b>cuál</b> pierdes?
+c: cielo:dia piso:pasto mono:seso@-.9/miedo e:🪿@1,1.3*1.4>ganso~tiembla
+- Comenta. Y sígueme, que aquí se te fríe el seso.
+t: 0=Comenta 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso@-1/salta emu@1,0*.9

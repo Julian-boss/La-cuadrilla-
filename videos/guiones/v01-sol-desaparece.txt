@@ -1,0 +1,65 @@
+titulo=¿Y si el Sol DESAPARECE ahorita? (parte 2) ☀️
+texto=¿Qué harías en tus últimos 8 minutos de luz? 👇
+tags=#espacio #sol #quepasariasi #ciencia #sabiasque
+musica=cine
+tono=0
+
+- ¡Puf! El Sol acaba de desaparecer.
+t: 0=<i>¡PUF!</i> | desaparecer=Ya <b>no hay Sol</b>
+c: esp:negro sol@0,2.4*1.2<acaba tierra@1.3,.8*.4 sacude>acaba
+- No se apagó, como en la parte uno. Ya no está. ¿Y tú? Ni en cuenta.
+t: tú=¿Y tú? 😴
+c: cielo:dia piso:pasto arboles:6 mono:chavo@0/celular
+- Porque su luz tarda 8 minutos y 20 segundos en llegar aquí.
+t: 0=La luz tarda | 8=<b>8 min 20 s</b>
+c: esp:negro sol@-1.2,2.8*.6 tierra@1.3,1.2*.5 e:✨@-1,2.6*.4~ve:1.2,1.3,0:8:1.8
+- O sea, lo ves en el cielo, brillando... y ya no existe.
+t: existe=Ya <i>no existe</i>
+c: cielo:dia piso:pasto sol@1,3.4*.5 mono:seso@-.6/senala
+- Y agárrate: la gravedad tarda lo mismo.
+t: gravedad=La <b>gravedad</b> también
+c: esp:morado tar mono:seso/sorpresa
+- Ocho minutos dándole vueltas... a nada.
+t: nada=Girando alrededor de <i>nada</i>
+c: esp:negro orbita:nada*1.15
+- Y de repente, todo negro. En todo el planeta, al mismo tiempo.
+t: negro=<i>Todo negro</i>
+c: cielo:dia<negro cielo:noche piso:oscuro mono:chavo@-1/salta<negro mono:chavo@-1/miedo>negro mono:chava@1/salta<negro mono:chava@1/miedo>negro sacude>negro
+- Y en ese mismo segundo, la Tierra se suelta.
+t: suelta=La Tierra <b>se suelta</b>
+c: esp:negro tierra@0,2*.8<suelta!der sacude>suelta
+- ¿Has girado algo con una cuerda, y la sueltas? Así, igualito.
+c: cielo:dia piso:pasto mono:chavo@-.9/baila tierra@.9,2.4*.4<sueltas!der
+- Salimos en línea recta, a 107,000 kilómetros por hora.
+t: 0=En línea recta
+n: 0>107000;suf= km/h;en=107
+c: esp:negro tierra@-1.6,1.2*.55~ve:1.2,2.8,0:0.1:3
+- ¿Se siente? Nada. Ya íbamos a esa velocidad desde siempre.
+t: Nada=<b>Nada.</b>
+c: esp:azul tar mono:chavo/cruzado
+- La Luna se viene con nosotros. Pero ya no la ves: brillaba con la luz del Sol.
+t: Luna=La <b>Luna</b> se viene | ves=👀 …¿Luna?
+c: cielo:noche piso:oscuro luna@1,3.3*.5<ves mono:chava@-.6/senala
+- Júpiter se entera a los 43 minutos. ¿Y Neptuno? 4 horas después.
+t: 0=Júpiter: <b>43 min</b> | Neptuno=Neptuno: <b>4 horas</b>
+c: esp:negro planeta:jupiter@-1,2.6*.85 planeta:neptuno@1.1,1.3*.65>Neptuno
+- Nadie le avisa. El último del grupo en ver el mensaje.
+t: último=Neptuno: <i>visto ✓✓</i>
+c: esp:negro planeta:neptuno@0,2.2 celular:💬_¿Y_EL_SOL?@1.2,1.2*.5>mensaje
+- Y cada planeta sale volando por su lado. Se acabó el equipo.
+t: equipo=Se acabó el <i>equipo</i>
+c: esp:negro planeta:marte@-.8,2.8*.4<volando!izq planeta:venus@.7,2.9*.45<volando!der planeta:jupiter@0,1.8*.6<lado!sube planeta:saturno@.9,1*.35<lado!cae tierra@-1,1.1*.4<acabó!izq
+- ¿Y si chocamos con otra estrella? Casi imposible.
+c: esp:negro tierra@-1.2,1.6*.5 e:⭐@1.3,3*.6 cruz@0,2.2*.5>imposible
+- La más cercana nos queda a 43,000 años de viaje.
+t: 0=Estrella más cercana
+n: 0>43000;suf= años;en=43
+c: esp:negro tierra@0,1.6*.8 mono:abuela@0,2.4*.4/saluda
+- Y esto no es puro cuento: hay planetas sin sol. Se llaman planetas errantes.
+t: errantes=Planetas <b>errantes</b>
+c: esp:negro planeta:negro@0,2.1*1.3~flota
+- Ahora mismo hay muchos allá afuera, solitos, en lo oscuro.
+c: esp:negro planeta:negro@-1.1,3*.5~flota planeta:neptuno@1.1,2.4*.4~flota planeta:luna@-.4,1.2*.5~flota planeta:negro@1.2,.7*.35~flota
+- ¿Qué harías en tus últimos 8 minutos de luz? Te leo. Y sígueme.
+t: 0=Te quedan <b>8 min</b> ⏳ | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta reloj:12,8@1.3,2.8*.45/rapido

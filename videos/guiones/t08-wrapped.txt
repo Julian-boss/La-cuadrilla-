@@ -1,0 +1,74 @@
+titulo=Lo que TODO México escuchó en 2026 🎧
+texto=Pon tu artista #1 del año. Sin mentir 👀👇
+tags=#spotifywrapped #musica #mexico #badbunny #pesopluma
+musica=flow
+tono=1
+
+- ¡19,500 millones de reproducciones! Un solo artista.
+t: 0=<b>1</b> solo artista
+n: 0>19500;suf= M;en=0;dur=1.8
+c: esp:morado tar nota@-1.25,2.4*.8~flota mono:seso/sorpresa nota@1.25,2.4*.8~flota
+- Adivina quién. Tienes tres segundos.
+t: 0=¿Quién? 🤔 | tres=<b>3… 2… 1…</b>
+e: tic .4 +1
+c: esp:negro tar mono:seso/piensa reloj:12,15@1.3,2.9*.45/rapido
+- Bad Bunny. Número uno en México, y en todo el mundo.
+t: 0=<b>Bad Bunny</b> 🐰
+c: esp:rosa escenario mono:conejo@0,.35,-.5/canta gente:5@0,0,1.8*.7/espalda sacude>0.05
+- Es la quinta vez que gana el mundial de Spotify.
+t: quinta=<b>5</b> veces #1
+c: esp:dorado tar mono:conejo/brazos e:👑@-1.5,3*.45>quinta e:👑@-.75,3.3*.45>quinta e:👑@0,3.5*.45>vez e:👑@.75,3.3*.45>gana e:👑@1.5,3*.45>mundial
+- Un conejo con más coronas que un rey.
+c: esp:dorado tar mono:conejo@-1/baila mono:rey@1/triste>rey
+- ¿Y la canción más escuchada en México? Redoble.
+e: tic .6 +1
+c: esp:negro tar mono:chavo/miedo e:🥁@0,3.2*.9>Redoble~tiembla
+- Daño, de Peso Pluma y Tito Double P.
+t: 0=<b>"Daño"</b>
+c: esp:rojo escenario mono:cantante@-.8,.35,-.5/canta mono:3@.8,.35,-.5/canta sacude>0.05
+- 292 millones de veces, nada más aquí.
+t: 0=Solo en México
+n: 0>292000000;en=0;dur=1.8
+c: esp:rojo tar gente:7@0,0/baila
+- Si cada vez dura tres minutos, son más de 1,600 años de música.
+t: tres=<b>¿Cuánto es eso?</b>
+n: 0>1600;pre=+;suf= años;en=1,600;dur=1
+c: esp:azul tar reloj:3,10@-1,2.1*.8/rapido mono:3@1.05/sorpresa
+- O sea, le ponías play en Teotihuacán, y apenas se acaba hoy.
+t: play=<b>Play</b> ▶️ | hoy=Hoy: <i>se acaba</i> 🥲
+c: cielo:tarde piso:arena piramide@.5,0,-1.2*1.1 mono:cantante@-1.1,0,.6*.8/baila e:🎧@-1.1,2.75,.6*.6>play~flota
+- Es como si cada mexicano la hubiera puesto dos veces.
+t: dos=<b>2</b> veces por persona
+c: esp:azul tar mono:abuela@-1/baila mono:jefe@1/baila
+- Bueno, tu vecino la puso 40. Con la bocina en la ventana.
+t: vecino=Tu <i>vecino</i>: 40 🔊
+c: cielo:noche piso:calle ciudad e:🔊@.95,1.9*1.3>bocina~late mono:2@-.8/baila mono:seso@-1.7,0,.6*.6/miedo>ventana
+- El álbum del año también es de ellos: Dinastía.
+t: Dinastía=<b>Dinastía</b> 💿
+c: esp:morado tar e:💿@0,2.1*1.6~gira
+- Y este dato está bien chido.
+c: esp:azul tar mono:seso/habla
+- De los diez primeros lugares en México, nueve son música mexicana.
+t: 0=Top 10 en México
+n: 0>9;suf= de 10;en=nueve;dur=.5
+c: esp:verde tar gente:8@0,0/canta e:🇲🇽@0,3.2*.8>mexicana~flota
+- Corridos, banda, de todo. México oye a México.
+t: México=México oye a <b>México</b>
+c: cielo:tarde piso:arena mono:granjero@-1/canta e:🎺@.35,2.8*.7>Corridos~mece mono:cantante@1/baila>banda
+- ¿La artista mexicana más escuchada? Mon Laferte.
+t: Mon=<b>Mon Laferte</b> 🌹
+c: esp:rojo escenario mono:chava@0,.35,-.5/canta e:🌹@-1.4,2.8*.6>Mon~flota e:🌹@1.4,2.8*.6>Laferte~flota
+- Nació en Chile, pero ya es más de aquí que el chile en polvo.
+t: aquí=Más de aquí que el <b>🌶️</b>
+c: esp:verde tar e:🇨🇱@-1.1,2.3*.9<pero e:🇲🇽@-1.1,2.3*.9>pero e:🌶️@1.1,2*1.1>chile~mece
+- Ahora tú. ¿Qué salió en tu resumen?
+t: ¿Y <b>el tuyo</b>?
+c: esp:azul tar celular:🎧_TU_AÑO@-1,1.8*.8 mono:chavo@1/celular
+- Porque todos juran que oyen rock clásico...
+c: esp:negro tar mono:gamer/canta e:🎸@1.3,1.9*.9>rock~mece
+- y sale la canción de la caricatura de tu hermanita.
+t: caricatura=#1: <i>🦈🎵</i>
+c: esp:rosa tar mono:gamer@-1/triste celular:🦈@1,1.8*.8>caricatura sacude>caricatura
+- Pon tu artista número uno. Sin mentir. Y sígueme.
+t: 0=Tu <b>#1</b> 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta nota@1.35,2.6*.7~flota

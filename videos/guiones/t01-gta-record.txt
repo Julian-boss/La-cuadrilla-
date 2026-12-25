@@ -1,0 +1,64 @@
+titulo=GTA 6 ganó en 1 día más que la peli más taquillera de la historia 🤯
+texto=Del 1 al 10, ¿valió la pena esperar 13 años? 🎮👇
+tags=#gta6 #gaming #videojuegos #gamer #sabiasque
+musica=flow
+tono=1
+
+- ¡GTA 6 ganó más en un día que Avatar en toda su vida!
+t: 0=<b>GTA 6</b> le ganó<br>a todo el cine | vida=En <i>1 día</i>
+c: esp:morado tar tele:🎮_GTA_6@0,1.75~late lluvia:dinero
+- En. Un. Día.
+t: 0=<i>1 día.</i>
+c: esp:rojo tar calendario:NOVIEMBRE,19,2026@0,1.8*1.15 sacude>0.3 sacude>0.6
+- Salió el 19 de noviembre, 13 años después del GTA 5.
+t: 13=<b>13 años</b> esperando
+c: esp:azul tar mono:bebe@-1/duerme<después mono:gamer@-1/salta>después tele:GTA_5@1,1.7*.6
+- En 24 horas juntó 3,790 millones de dólares.
+t: 0=En <b>24 horas</b>
+n: 0>3790;pre=$;suf= M;en=juntó
+c: esp:verde tar lluvia:dinero mono:jefe/salta
+- Contando las preventas, claro. Pero igual está cañón.
+c: esp:verde mono:jefe@-1/cruzado caja:PREVENTAS@1,.7*.95>0.1 e:💰@1,1.95>preventas~mece
+- La peli más taquillera es Avatar, y lleva como 2,900 millones.
+t: 0=La peli <b>más taquillera</b>
+c: esp:turquesa tar e:🎬@-1.05,2.2*1.1 barras:AVATAR=2900=_M>lleva@1,0*.8
+- El juego la pasó en un solo día.
+t: Avatar vs <b>GTA 6</b>
+c: esp:morado tar barras:AVATAR=2900=_M,GTA_6=3790=_M*1.05
+- 32.5 millones de copias.
+n: 0>32500000
+t: 0=Copias en <b>1 día</b>
+c: cielo:noche piso:oscuro masa:260@0,0,2 cam:9,8,3.4
+- ¿Te lo imaginas? Es llenar el Estadio Azteca más de {350|trescientas cincuenta} veces.
+t: 350=<b>350</b> estadios Azteca
+c: cielo:noche piso:oscuro estadio@0,0*2.4<más estadios:352@0,0,2.6>más!sube cam:8.5,9,4.2,.6
+- Y solo en PlayStation, más de 39 millones de jugadores en los primeros días.
+t: PlayStation=Solo en <b>PS5</b>
+n: 0>39;suf= millones;en=39
+c: esp:azul tar gente:8/salta e:🎮@0,3.3*.8>0.2~flota
+- Ese jueves, más de uno amaneció enfermo. Ajá.
+t: enfermo="<i>Enfermo</i>" 🤒
+c: esp:naranja tar mono:gamer@-.9/duerme<Ajá mono:gamer@-.9/salta>Ajá tele:🎮@1,1.7*.62
+- ¿Y sabes qué es lo más raro?
+c: esp:negro tar mono:seso/piensa e:🤔@1.35,2.9*.7>raro~flota
+- Que ni así quedaron contentos los inversionistas.
+t: así=Y <i>ni así</i>
+c: esp:rojo tar mono:jefe@-1/cruzado mono:2@1/brazos e:📉@0,3.1*.8>contentos
+- Rompes todos los récords, y el jefe: muy bien, ¿y el otro mes?
+t: jefe=<i>"¿Y el otro mes?"</i>
+c: esp:azul mono:gamer@-1/salta<jefe mono:gamer@-1/triste>jefe mono:jefe@1/senala>jefe!der e:🏆@-1,3.1*.7>0.1<jefe!cae
+- El juego pasa en Leonida, su versión de Florida.
+t: Leonida=Bienvenido a <b>Leonida</b>
+c: cielo:tarde piso:arena e:🌴@-1.55,1.5,-1*2 e:🌴@1.6,1.3,-1.5*1.8 auto:#ff4fa0@0,0*1.05/corre>pasa!der e:🐊@.9,.5,1.2*.7>Florida
+- Playas, cocodrilos y gente haciendo tonterías para sus historias. O sea, un martes normal.
+t: martes=Un martes <b>normal</b>
+c: cielo:tarde piso:arena olas:#2f8fc0@0,.2,-12 e:🌴@-1.6,1.5,-1*2 mono:chava@-.8/celular>gente mono:4@.8/baila>tonterías e:🐊@0,.5,1.6*.8>cocodrilos!izq
+- Y por fin hay una mujer de protagonista: Lucía.
+t: mujer=Protagonista: <b>Lucía</b>
+c: cielo:tarde piso:calle ciudad mono:chava/brazos
+- Entonces, ¿valió la pena esperar 13 años?
+t: ¿Valió la pena?
+c: esp:morado tar mono:seso@-1/habla reloj:3,15@1.05,1.9*.8/rapido
+- Califícalo del 1 al 10. Y sígueme, que aquí se te fríe el seso.
+t: 0=Del <b>1</b> al <b>10</b> 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta estrella@-1.3,3*.45>1~gira estrella@0,3.4*.45>10~gira estrella@1.3,3*.45>10~gira

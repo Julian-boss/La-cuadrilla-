@@ -1,0 +1,65 @@
+titulo=Ese botón NO HACE NADA (y lo aprietas diario) 🔘
+texto=¿Qué otra cosa te engaña diario? Suéltala 👇
+tags=#sabiasque #datoscuriosos #curiosidades #psicologia #trucos
+musica=alegre
+tono=2
+
+- ¡Este botón no hace nada!
+t: 0=<i>No hace nada</i>
+c: esp:rojo tar boton sacude>0.05
+- Y tú lo aprietas diario. Con ganas.
+t: diario=Y lo aprietas <b>diario</b>
+c: esp:azul tar elevador mono:chavo@-1.5,0,1.2*.7/senala
+- El de cerrar las puertas del elevador. En Estados Unidos, muchos están de adorno.
+t: elevador=El del <b>elevador</b> | adorno=De <i>adorno</i> 🎀
+c: esp:azul tar elevador e:🎀@1.55,2.7,.4*.5>adorno
+- La ley pide que la puerta se quede abierta un rato, y solo le hace caso a los bomberos.
+t: bomberos=Solo con <b>llave</b> 🔑
+c: esp:rojo tar elevador e:🧑‍🚒@-1.3,1.2,1*1.1>bomberos e:🔑@1.3,1.3,1*.8>bomberos
+- ¿Y el botón para cruzar la calle?
+c: cielo:dia piso:calle ciudad e:🚦@-1,1.9*1.6 mono:chava@.8/senala
+- En Nueva York había mil. ¿Funcionaban? Cien.
+t: 0=Nueva York
+n: 1000>100;suf= sirven;en=Cien;dur=.9
+c: cielo:noche piso:calle ciudad gente:5@0,0/senala
+- ¿Y el del clima, en la oficina? A veces también es falso.
+t: falso=También <i>falso</i>
+c: cielo:crema piso:madera letrero:❄️_21°|#4a5568@.9,2.7*.7 mono:jefe@-.7/senala
+- Lo ponen para que la gente deje de quejarse. Y funciona.
+t: funciona=Y <u>funciona</u> 😅
+c: cielo:crema piso:madera gente:3@0,0/triste<funciona gente:3@0,0/salta>funciona
+- Se llama ilusión de control. Crees que mandas, y te calmas.
+t: ilusión=<b>Ilusión de control</b> 🧠
+c: esp:morado tar mono:rey/brazos e:🎮@1.4,2.6*.7>mandas~flota
+- ¿La bolsa de papas llena de aire? Ni siquiera es aire.
+t: aire=¿Aire? <i>No.</i>
+c: esp:naranja tar e:🍟@0,1.9*1.5~mece
+- Es nitrógeno. Para que no se rompan, y no se pongan aguadas.
+t: nitrógeno=Es <b>nitrógeno</b>
+c: esp:turquesa tar mono:medico@-.9/habla e:🍟@1,1.7*1.1
+- Eso dicen. Yo solo vi cuatro papas.
+t: cuatro=<i>4</i> papas. Cuatro.
+c: esp:rojo tar mono:seso/triste e:🥔@-1.3,2.9*.4>cuatro e:🥔@-.5,3.4*.4>cuatro e:🥔@.5,3.4*.4>papas e:🥔@1.3,2.9*.4>papas
+- ¿Por qué todo cuesta noventa y nueve?
+t: noventa=<b>$99</b> 🤔
+c: esp:verde tar letrero:$199|#c41e2b@0,2.1*1.2~pendulo
+- Porque tu cerebro lee el primer número, y se va corriendo.
+t: primer=Solo lee el <b>1</b>
+c: esp:verde tar mono:seso@.5/corre>corriendo letrero:$199|#c41e2b@0,3.2*.8 e:👀@-1.2,1.8*.8>lee<corriendo
+- Fíjate en los relojes de los anuncios. Casi todos marcan las {10:10|diez y diez}.
+t: 0=Los relojes… | 10:10=Siempre <b>10:10</b>
+c: esp:azul tar reloj:10,10@0,2*1.2
+- Así parece que sonríen, y no tapan la marca.
+t: sonríen=🙂
+c: esp:azul tar reloj:10,10@-1,2.2*.85 e:🙂@1.1,2.2*1.2>sonríen
+- ¿Y la leche? Casi siempre hasta el fondo del súper.
+t: fondo=Hasta el <i>fondo</i> 🥛
+c: cielo:crema piso:madera e:🥛@0,2.2,-6*1.3 mono:chava@-.8/camina caja:CEREAL@1.5,.6,-1*.8 caja:GALLETAS@-1.7,.6,-3*.8
+- Vas por leche... y sales con galletas, una planta y una lámpara.
+t: galletas=🍪 | planta=🍪 🪴 | lámpara=🍪 🪴 💡
+c: cielo:crema piso:madera mono:chava/sorpresa e:🍪@-1.35,2.6*.7>galletas e:🪴@1.35,2.6*.8>planta e:💡@0,3.6*.7>lámpara
+- Ya no vas a ver igual las cosas. De nada.
+c: esp:morado tar mono:seso/brazos
+- ¿Qué otra cosa te engaña diario? Suéltala. Y sígueme.
+t: 0=Suéltala 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta

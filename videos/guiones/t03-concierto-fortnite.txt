@@ -1,0 +1,64 @@
+titulo=19 MILLONES de personas en el mismo concierto 🎤
+texto=¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
+tags=#fortnite #drake #concierto #gaming #musica
+musica=flow
+tono=2
+
+- ¡19 millones de personas en el mismo concierto!
+t: 0=<b>19 millones</b><br>en 1 concierto
+c: esp:rosa escenario mono:cantante@0,.35,-.5/canta masa:200@0,-.2,2.6 lluvia:confeti cam:9.4,8.4,2.4
+- Sin hacer fila. Sin baños asquerosos. Y en pijama.
+t: 0=Sin fila ✅ | baños=Sin baño feo ✅ | pijama=En <b>pijama</b> ✅
+c: esp:azul tar mono:gamer/baila e:🚽@-1.35,2.6*.6>baños<pijama!cae e:🛏️@1.35,2.6*.7>pijama
+- Fue adentro de Fortnite, el 5 de diciembre, con Drake.
+t: 0=Dentro de <b>Fortnite</b>
+c: esp:morado tar tele:🎤_EN_VIVO@-.2,1.9*.95 calendario:DICIEMBRE,5,2026@1.2,3.3*.45>diciembre
+- El pico: 19,436,387 conectados al mismo tiempo.
+t: 0=Al <b>mismo tiempo</b>
+n: 0>19436387;en=0;dur=2.6
+c: cielo:noche piso:oscuro masa:260@0,0,2 cam:8,9.4,3.6
+- Para que te des una idea: son más de 200 estadios Azteca, llenos.
+t: 200=+<b>200</b> estadios Azteca
+c: cielo:noche piso:oscuro estadio@0,0*2.4<200 estadios:208@0,0,2.6>200!sube cam:8.5,9,4.2,.6
+- ¿El récord anterior? 14.3 millones. También de Fortnite.
+t: 0=Récord anterior
+c: esp:azul tar barras:ANTES=14=_M,AHORA=19=_M*1.02
+- O sea, se ganaron a sí mismos.
+t: ganaron=VS. él mismo 😅
+c: esp:rojo tar mono:nino@-1/brazos mono:nino@1/brazos e:🏆@0,2.9*.8>ganaron~mece
+- Llegó tanta gente que se trabó la entrada. 11 minutos.
+t: trabó=<i>ERROR</i> | 11=<i>11 minutos</i>
+c: esp:rojo tar tele:⚠️_ERROR@0,2~tiembla gente:5@0,0,1.7*.7/sorpresa
+e: error trabó
+- Once minutos parecen poquito... hasta que es tu concierto.
+c: esp:negro tar reloj:3,10@-1,2.1*.85/rapido mono:gamer@1/miedo
+- ¿Y por qué fue tan importante?
+c: esp:morado tar mono:seso/habla
+- Porque con el concierto cerraron todo el capítulo 7.
+t: capítulo=Adiós, <b>capítulo 7</b>
+c: esp:azul tar e:📕@0,2*1.5<cerraron e:🔒@0,1.9*1.4>cerraron!cae sacude>cerraron
+- Y arrancó una etapa nueva: Fortnite Infinite.
+t: nueva=Fortnite <b>Infinite</b>
+c: esp:turquesa tar cohete@0,.3*.95>arrancó!sube e:♾️@0,3.55*.7>Infinite
+- Piénsalo. Antes ibas a un concierto si tenías suerte.
+t: Antes=<i>Antes</i>
+c: esp:negro tar mono:chava/piensa e:🎫@1.3,2.7*.8>concierto~flota
+- Suerte de vivir en la ciudad correcta, y de juntar para el boleto.
+c: cielo:noche piso:calle ciudad mono:chava@-.7/triste e:💸@1,1.9*1.1>boleto~flota
+- Y para el estacionamiento. Y para la torta de 200 pesos.
+t: torta=Torta: <i>$200</i> 🥲
+c: cielo:noche piso:calle ciudad auto:#e23b3b@-.4,0*.8 e:🥪@1.05,2.2*1.1>torta!cae sacude>torta
+- Aquí entrabas gratis, vestido de plátano gigante.
+t: plátano=<b>Gratis</b> 🍌
+c: esp:rosa escenario e:🍌@0,1.9*1.7~pendulo gente:5@0,0,1.8*.7/salta lluvia:confeti
+- Y brincabas junto a alguien de Japón, de Brasil, de donde sea.
+c: esp:azul tar tierra@0,3*.65 gente:7@0,0/salta
+- ¿Es igual que uno en vivo? Nel. Pero nadie se quedó afuera.
+t: Nel=Nel. <u>Pero…</u>
+c: esp:morado tar mono:seso@-.9/cruzado mono:abuela@.95/baila>Pero
+- ¿A quién pondrías tú en el próximo? Con dinosaurios, obvio.
+t: ¿A <b>quién</b> pones?
+c: esp:rosa escenario mono:seso@0,.35,-.5/canta e:🦖@-1.35,1.3,.6*1.2>dinosaurios!izq e:🦕@1.4,1.4,.6*1.3>dinosaurios!der
+- Etiqueta a tu artista. Capaz y nos pelan. Y sígueme.
+t: 0=Etiquétalo 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta e:🎤@1.35,2.7*.7~mece

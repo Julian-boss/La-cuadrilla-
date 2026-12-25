@@ -1,0 +1,65 @@
+titulo=1 de cada 16 personas del MUNDO sigue este canal 🤯
+texto=Si fueras famoso, ¿de qué sería tu canal? 👇
+tags=#mrbeast #youtube #creadores #sabiasque #record
+musica=flow
+tono=3
+
+- ¡Una de cada 16 personas del mundo sigue este canal!
+t: 0=<b>1 de cada 16</b><br>personas
+c: esp:azul tar gente:8@0,0/quieto tierra@0,3*.6
+- El de MrBeast. 500 millones de suscriptores.
+t: MrBeast=<b>MrBeast</b>
+n: 0>500000000;en=500
+c: esp:turquesa tar mono:yt/salta lluvia:confeti>millones
+- Llegó el 12 de junio. El primero de la historia.
+t: primero=El <b>primero</b>
+c: esp:dorado tar calendario:JUNIO,12,2026@-1.05,1.8*.75 e:🏆@1.05,1.9*1.3>primero~mece
+- Es más gente que México y Estados Unidos... juntos.
+t: 0=🇲🇽 + 🇺🇸 <b>juntos</b>
+c: esp:azul tar masa:220@0,0,1.6 e:🇲🇽@-1,3.1*.9>México~flota e:🇺🇸@1,3.1*.9>Estados~flota
+- Si se formaran en fila, le darían seis vueltas a la Tierra.
+t: seis=<b>6 vueltas</b> 🌎
+c: esp:negro tierra@0,2*1.15 mono:3@0,3.35*.3/corre
+- Y eso que en las tortillas ya nos desesperamos.
+c: cielo:crema piso:madera gente:4@0,0*1.05/triste e:🌮@1.3,3*.7>tortillas~flota
+- Pero esto te va a sorprender: empezó a los 13 años.
+t: 13=A los <b>13 años</b>
+c: esp:morado tar mono:gamer*.8/celular calendario:EDAD,13@1.3,2.8*.45>13
+- En su cuarto. Y casi nadie lo veía.
+t: nadie=Vistas: <i>3</i>
+c: cielo:noche piso:madera mono:gamer@-.8*.9/triste tele:👁️_3@1,1.8*.6>nadie
+- Una era de su mamá.
+t: mamá=(una era su <b>mamá</b>)
+c: cielo:crema piso:madera mono:3@0/celular e:❤️@1.2,2.6*.7>mamá~late
+- Así pasó años. Hasta que se le ocurrió una locura.
+c: esp:rojo tar reloj:1,20@-1.05,2*.8/rapido mono:yt@1/piensa<locura mono:yt@1/salta>locura
+- Contar hasta 100,000. En voz alta.
+t: 0=Contar hasta
+n: 1>100000;en=0;dur=2.4
+c: esp:azul tar mono:yt/habla
+- Se tardó como 40 horas. Uno, dos, tres... pobre garganta.
+t: 40=<b>40 horas</b> 🥵
+c: esp:negro tar mono:yt@-.8/duerme reloj:4,0@1.1,2*.85/rapido
+- Y explotó. ¿Y sabes qué hacía con el dinero?
+t: explotó=<b>Explotó</b> 🔥
+c: esp:rojo tar mono:yt/salta lluvia:dinero>dinero sacude>explotó
+- Lo metía todo al siguiente video.
+t: todo=Todo al <b>siguiente</b>
+c: esp:verde tar caja:SIGUIENTE\nVIDEO@0,.8*1.1 e:💰@0,2.8*.9>todo~ve:0,1.2,0:todo:1.1
+- Por eso cada uno se ve más loco que el anterior.
+c: esp:naranja tar auto:#ffc914@0,0*.95/corre>uno!izq cohete@-1.3,2.4*.4>loco!sube e:🏝️@1.3,2.9*.8>anterior
+- YouTube le tuvo que hacer una placa especial.
+t: placa=Placa <b>única</b>
+c: esp:turquesa tar mono:yt@-.9/sorpresa letrero:500_M|#0a8f9c@1,2*.8>placa
+- Te paso su truco: en los primeros segundos ya sabes de qué va el video.
+t: truco=El <b>truco</b> 🤫
+c: esp:morado tar mono:seso@-.9/habla celular:▶️_3_SEG@1.05,1.8*.8>segundos
+- ¿Ya notaste que yo hago lo mismo? Te caché.
+t: caché=Te <b>caché</b> 👀
+c: esp:rosa tar mono:seso/senala sacude>caché
+- Nadie empieza con millones. Él empezó con cero. Igual que yo.
+t: cero=Todos con <b>cero</b>
+c: esp:azul tar mono:yt@-1/saluda>Él mono:seso@1/saluda>Igual
+- ¿De qué sería tu canal? Comenta. Y ayúdame: sígueme, voy por los primeros mil.
+t: 0=¿De qué sería <b>tu canal</b>? | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta

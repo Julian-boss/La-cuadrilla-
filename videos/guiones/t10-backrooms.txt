@@ -1,0 +1,67 @@
+titulo=A los 16 subió un video. A los 20 rompió Hollywood 🟨
+texto=Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
+tags=#backrooms #cine #terror #a24 #creadores
+musica=cine
+tono=0
+
+- ¡Tenía 16 años cuando grabó esto en su cuarto!
+t: 0=Lo hizo a los <b>16</b>
+c: corredor mono:chavo@0,.35,1.5*.7/miedo cam:9,6.4,2,1.6 sacude>0.05
+- Un pasillo amarillo. Luces que zumban. Y nadie.
+t: nadie=Y <i>nadie</i>
+c: corredor~ve:0,0,14:0:4 cam:9,8.6,1.9,1.8
+- Se llama Backrooms: los cuartos de atrás de la realidad.
+t: Backrooms=<b>Backrooms</b>
+c: corredor mono:seso@0,0,-9/quieto>atrás cam:7,2,1.9,1.7
+- Todo empezó con una foto anónima en internet, en 2019.
+t: 2019=1 foto · <b>2019</b>
+c: esp:negro tar tele:🟨@0,1.9~late mono:chavo@-1.2,0,1.6*.55/detras
+- La idea: te sales de la realidad y apareces ahí. Solo. Para siempre.
+t: Solo=<i>Solo.</i> | siempre=<i>Para siempre.</i>
+c: corredor mono:chavo@0,0/cae>apareces!cae cam:8.5,10.5,2.4,1.5 sacude>apareces
+- En enero de 2022, Kane Parsons hace un corto y lo sube a YouTube.
+t: Kane=<b>Kane Parsons</b>
+c: cielo:noche piso:madera mono:gamer@-.8/celular tele:🟨_SUBIDO@1,1.9*.62>sube
+- Sin estudio. Sin actores famosos. Con un programa gratis.
+t: gratis=Programa <u>gratis</u>
+c: esp:azul tar e:🎬@-1.2,2.2*.9>estudio e:🌟@0,2.6*.9>actores e:💻@1.2,2.2*1>programa cruz@-1.2,2.2,.4*.7>estudio cruz@0,2.6,.4*.7>famosos
+- Y millones de personas ya no pudieron dormir.
+c: cielo:noche piso:madera e:🛏️@0,.9*1.8 mono:chava@0,.7,.6*.75/miedo
+- Entre todos sus videos: 224 millones de vistas.
+t: 0=Todos sus videos
+n: 0>224;suf= millones;en=224
+c: corredor gente:6@0,0,1/miedo cam:9.4,8.6,2.2,1.5
+- Entonces... le habla Hollywood.
+t: Hollywood=📞 <b>Hollywood</b>
+c: esp:dorado tar mono:gamer@-1/sorpresa mono:jefe@1/celular>Hollywood
+- ¿A un chavito? Sí. Y le dan la película. Como director.
+t: director=<b>Director</b> 🎬
+c: esp:rojo tar mono:gamer/senala>chavito e:🎬@-1.35,2.6*.8>película e:📣@1.35,2.6*.8>director
+- Costó como 10 millones de dólares. En el cine, eso es poquito.
+t: 0=Costó
+n: 0>10;pre=$;suf= M;en=10;dur=.7
+c: esp:verde tar maleta@0,.8*1.2 mono:jefe@-1.4,0,-1*.8/brazos>poquito
+- ¿Primer fin de semana? 118 millones en todo el mundo.
+t: 0=1er fin de semana
+n: 0>118;pre=$;suf= M;en=118
+c: esp:verde tar mono:gamer/salta lluvia:dinero>118
+- Con 20 años, fue el director más joven en llegar al número uno en Estados Unidos.
+t: 20=<b>20 años</b> | número=El más joven <b>#1</b>
+c: esp:dorado tar mono:gamer/brazos e:🏆@1.35,2.5*.8>número~mece lluvia:confeti>número
+- El récord anterior era de uno de 27. O sea, un señor.
+c: esp:azul tar barras:ANTES=27=_años,KANE=20=_años*1.02
+- Al final juntó como 400 millones. Con un pasillo.
+t: 400=<b>$400 M</b> con 1 pasillo
+c: corredor lluvia:dinero cam:9,3,2,1.8
+- Empezó con una compu, en su cuarto. Igual que la tuya.
+t: Igual=<u>Igual</u> que tú
+c: cielo:noche piso:madera mono:gamer@-1/celular mono:chava@1/celular>Igual
+- Cuando te digan que pierdes el tiempo haciendo videos, enséñales este.
+t: tiempo="Pierdes el <i>tiempo</i>"
+c: cielo:crema piso:madera mono:abuela@-1/senala mono:chavo@1/triste<enséñales mono:chavo@1/salta>enséñales
+- Y dime: si apareces aquí, ¿corres... o te quedas quieto?
+t: corres=¿<b>Corres</b> o <i>quieto</i>?
+c: corredor mono:seso@0,0,1*.9/corre<quieto mono:seso@0,0,1*.9/miedo>quieto cam:8.6,7.4,2,1.5
+- Yo ya corrí. Sígueme... si me alcanzas.
+t: Sígueme=<b>Sígueme</b> 🧠🔥
+c: corredor mono:seso@0,0,2/corre~ve:0,0,-22:Sígueme:1.6 cam:9,7.5,2,1.5

@@ -1,0 +1,64 @@
+titulo=¿Qué es un therian? Te lo explico sin burlas 🐺
+texto=¿Qué animal serías tú? 👇 Con respeto, siempre.
+tags=#therian #quadrobics #sabiasque #tendencia #respeto
+musica=alegre
+tono=4
+
+- ¿Qué es un therian? Sin burlas, va.
+t: 0=¿Qué es un <b>therian</b>?
+c: cielo:tarde piso:pasto arboles:6 mono:lobo@-1/saluda mono:zorro@1/brazos
+- Es alguien que siente una conexión muy fuerte con un animal.
+t: conexión=Una <b>conexión</b>
+c: esp:morado tar mono:lobo@-.9/brazos e:🐺@1.05,2*1.1>animal~flota
+- Un lobo. Un zorro. Un gato. El que sea.
+c: esp:verde tar mono:lobo/saluda>lobo mono:zorro/saluda>zorro mono:gato/saluda>gato
+- Y ojo: saben perfecto que son humanos.
+t: humanos=Saben que son <b>humanos</b>
+c: esp:azul tar mono:zorro/habla e:✅@1.3,2.8*.7>humanos
+- Nadie cree que se va a convertir en luna llena.
+t: luna=Esto <i>no</i> 🌕
+c: cielo:noche piso:pasto arboles luna@0,3.5*.6 mono:lobo/salta cruz@0,1.6,1*1.1>convertir
+- Es algo de adentro. Psicológico, o espiritual.
+c: esp:rosa tar mono:gato@-.8/piensa e:🧠@1,2.6*.7>Psicológico~flota e:✨@1.1,1.3*.7>espiritual~flota
+- Unos usan máscara y cola. Otros, nada. Ni te enteras.
+t: Otros=Ni te enteras 👀
+c: esp:turquesa tar mono:lobo@-1/salta mono:chavo@1/quieto>Otros
+- ¿Y los que corren en cuatro patas?
+t: cuatro=En <b>4 patas</b>
+c: cielo:dia piso:pasto arboles mono:gato@-1/cuatro mono:zorro@1/cuatro
+- Eso se llama quadrobics. Y es ejercicio.
+t: quadrobics=<b>Quadrobics</b>
+c: cielo:dia piso:pasto arboles:6 mono:zorro@-1/cuatro mono:gato@1/cuatro e:💪@0,3.1*.8>ejercicio
+- Brincar, correr, caer bonito. Yo lo intenté, y ya no me levanté.
+t: levanté=<i>F</i> por mí
+c: cielo:dia piso:pasto arboles:6 mono:seso@0/salta<intenté mono:seso@0/cuatro>intenté<levanté mono:seso@0,.6/cae>levanté sacude>levanté
+- Mucha gente lo hace por deporte, sin ser therian.
+c: cielo:dia piso:pasto gente:6@0,0/corre arboles:4
+- ¿Es nuevo? Para nada. Hay grupos en internet desde los noventa.
+t: noventa=Desde los <b>90</b>
+c: esp:negro tar tele:💾_1990s@0,1.9 mono:lobo@-1.4,0,1*.6/celular
+- Pero este 2026 explotó: las búsquedas subieron 500% en una semana.
+t: explotó=En <b>1 semana</b>
+n: 0>500;pre=+;suf=%;en=500
+c: esp:rojo tar lupa@0,1.8*1.1>búsquedas~mece
+- ¿Es una enfermedad? La mayoría de los psicólogos dice que no.
+t: enfermedad=¿Enfermedad? | no=<u>No.</u>
+c: esp:azul tar mono:medico@-.9/habla e:📋@1.1,1.8*1.1~mece
+- Dicen que es buscar quién eres. Algo muy normal cuando creces.
+t: buscar=Buscar <b>quién eres</b>
+c: esp:morado tar mono:chava/piensa e:❓@-1.3,2.7*.7>quién~flota e:❓@1.3,2.7*.7>eres~flota
+- ¿Te acuerdas de los emos y los punks? También espantaban a las tías.
+t: emos=Los <b>emos</b> · los <b>punks</b>
+c: esp:negro tar mono:cantante@-1/cruzado mono:2@.2,0*.9/triste mono:abuela@1.3/sorpresa>espantaban
+- Y hoy esos emos son tus papás... pagando la luz.
+t: papás=Tus <b>papás</b> 😂
+c: cielo:crema piso:madera mono:jefe@-1/triste mono:3@1/brazos e:💡@0,3.2*.8>luz~flota
+- Que algo te parezca raro no te da permiso de molestar.
+t: permiso=Raro ≠ <i>molestar</i>
+c: esp:azul tar mono:gato@-1/triste mono:seso@1/senala>permiso
+- Si un compa es therian, trátalo igual. Y ya.
+t: igual=<u>Igual</u> y ya 🤝
+c: cielo:tarde piso:pasto arboles:4 mono:chavo@-1/saluda mono:lobo@1/saluda e:🤝@0,3*.8>igual
+- ¿Qué animal serías tú? Yo, un pulpo. Y sígueme para saber por qué.
+t: 0=¿Qué <b>animal</b> serías? | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:turquesa tar mono:seso@-1/habla pulpo@1.05,.1*.8>pulpo sacude>pulpo

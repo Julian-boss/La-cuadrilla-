@@ -1,0 +1,68 @@
+titulo=¿Cuánta aura tienes? Así empezó la tendencia 🗿
+texto=Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
+tags=#farmearaura #aura #tendencia #mexico #viral
+musica=flow
+tono=0
+
+- Mira. Esto es farmear aura.
+t: 0=<b>+1,000</b> aura
+c: cielo:tarde olas lancha@-.1,0,.4^.55 mono:nino@.55,.5,1.6*.75^.2/aura cam:8.4,7.4,2.5,1.5
+- Cara seria. Movimiento lento. Cero risa.
+t: 0=1. Cara <b>seria</b> | Movimiento=2. <b>Lento</b> | Cero=3. <i>Cero</i> risa
+c: esp:morado tar mono:nino/aura
+- ¿Te tropezaste? Menos 10,000.
+t: 0=Uy…
+n: 0>-10000;suf= aura;en=Menos
+c: esp:rojo tar mono:chavo/aura<tropezaste mono:chavo@0,.8*.95/cae>tropezaste sacude>tropezaste
+e: error Menos
+- El aura son puntos inventados de qué tan chido te ves.
+t: puntos=Puntos <b>inventados</b>
+c: esp:azul tar mono:chava/brazos estrella@-1.3,2.9*.45>puntos~gira estrella@1.3,2.9*.45>inventados~gira estrella@0,3.5*.45>chido~gira
+- Nadie los cuenta. Pero todos saben quién va perdiendo.
+c: esp:azul tar mono:seso@-1/habla mono:chavo@1/triste>perdiendo
+- Y todo explotó por un niño de 11 años.
+t: niño=Un niño de <b>11 años</b>
+c: esp:dorado tar mono:nino/brazos>niño!cae sacude>niño
+- Rayyan, de Indonesia. Bailaba en la punta de una lancha de carreras.
+t: 0=<b>Rayyan</b> · Indonesia
+c: cielo:tarde olas lancha@.1,0,.4^-.55 mono:nino@-.55,.5,1.6*.75^-.2/aura cam:7.6,8.8,3,1.4
+- Atrás, los demás remando con todo. Él, tranquilísimo. Con lentes.
+t: tranquilísimo=<b>Tranquilísimo</b> 😎
+c: cielo:dia olas lancha@0,0,.4^.5 mono:nino@.55,.5,1.6*.75^.3/aura cam:8.4,7.6,2.4,1.5
+- Ese era su trabajo: darles ánimo a los remadores.
+t: trabajo=Su <b>chamba</b>
+c: cielo:dia olas lancha@-.1,0,.4^.55 mono:nino@.55,.5,1.6*.75^.2/baila e:📣@-1.3,3*.8>ánimo~mece cam:8.8,8,2.8,1.5
+- El video le dio la vuelta al mundo, y hasta futbolistas copiaron el baile.
+t: mundo=🌎 Todo el mundo
+c: esp:turquesa tar tierra@0,2.9*.7<futbolistas gente:7@0,0/aura>futbolistas e:⚽@0,3.2*.6>futbolistas~flota
+- Y en México... se salió de control.
+t: control=🇲🇽 <i>Fuera de control</i>
+c: esp:verde tar gente:8@0,0/aura e:🇲🇽@0,3.3*.8>México~flota sacude>control
+- Batallas en los parques. Uno contra uno. El que se ríe, pierde.
+t: 0=<b>Batallas</b> de aura | ríe=El que se ríe <i>pierde</i>
+c: cielo:dia piso:pasto arboles:6 mono:chavo@-1/aura mono:chava@1/aura<ríe mono:chava@1/salta>ríe gente:4@0,0,-2*.8/salta
+- En agosto ya iban más de 200 millones de vistas en TikTok México.
+t: 0=Vistas en <b>México</b>
+n: 0>200;pre=+;suf= millones;en=200
+c: esp:rosa tar celular:👀_AURA@0,1.85*.95 lluvia:corazones
+- Y el gobierno anunció una batalla oficial en Chapultepec. Con premios.
+t: oficial=Batalla <b>oficial</b>
+c: cielo:dia piso:pasto arboles:4 letrero:CHAPULTEPEC@0,3.1*.9 mono:jefe@-1/habla e:🏆@1,1.4*1.2>premios~mece
+- Imagínate explicarle eso a tu abuela.
+t: abuela="Abue, voy a <b>farmear</b>"
+c: cielo:crema piso:madera mono:chavo@-1/habla mono:abuela@1/piensa
+- Y luego te gana ella.
+t: gana=<b>+99,999</b> aura 👵
+c: esp:dorado tar mono:abuela/aura lluvia:confeti>gana sacude>gana
+- ¿Ya pasó de moda? Pues ya casi nadie lo busca.
+t: moda=¿Ya pasó de moda?
+c: esp:negro tar barras:AGOSTO=100=%,DESPUÉS=45=%
+- Pero el aura no se busca. Se tiene.
+t: tiene=Se <b>tiene</b> 🗿
+c: esp:morado tar mono:seso/aura<tiene mono:nino@0/brazos>tiene
+- Reto: mándale esto a tu amigo más serio. Si se ríe, pierde.
+t: Reto=<b>Reto</b> 👇
+c: esp:azul tar celular:😐@-1,1.8*.8 mono:chavo@1/celular
+- ¿Y tú, cuánta aura tienes hoy? Comenta tu número. Y sígueme.
+t: 0=Tu aura: <b>¿?</b> 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/aura<sígueme mono:seso@0/salta>sígueme

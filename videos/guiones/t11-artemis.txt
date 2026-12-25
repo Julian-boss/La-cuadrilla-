@@ -1,0 +1,67 @@
+titulo=Nadie en la historia había llegado TAN LEJOS 🌕
+texto=10 días, sin bañarte, con 3 compas. ¿A quién llevas? 👇
+tags=#luna #nasa #artemis #espacio #sabiasque
+musica=cine
+tono=0
+
+- ¡Nadie en la historia había llegado tan lejos!
+t: 0=El viaje más <b>lejos</b><br>de la historia
+c: esp:negro tierra@-1.2,1*.45 luna@1,3*.6 orion@0,1.7*.5~ve:.6,2.5,0:0.05:2
+- Cuatro personas. A 406,771 kilómetros de tu casa.
+t: 0=Lejos de tu casa
+n: 0>406771;suf= km;en=0;dur=2.4
+c: esp:negro mono:astro@-1.35,.4*.7~flota mono:glover@-.45,.7*.7~flota mono:astra@.45,.4*.7~flota mono:astro@1.35,.7*.7~flota
+- Es como darle diez vueltas a la Tierra. Y tú no quieres ir ni a la tienda.
+t: diez=<b>10 vueltas</b> 🌎 | tienda=🙄
+c: esp:negro tierra@0,2.2*1.3<tú cohete@1.7,2.2*.3<tú mono:chavo@0/duerme>tú
+- Se llama Artemis {2|dos}, y fue en abril de este año.
+t: Artemis=<b>Artemis 2</b>
+c: cielo:dia piso:arena cohete@0,.3*1.1~ve:0,5,0:fue:1.3 sacude>fue calendario:ABRIL,2026@-1.3,2.9*.4>abril
+- El récord era del Apolo 13, de 1970. Duró 56 años.
+t: 0=Récord anterior | 56=Duró <b>56 años</b>
+c: esp:azul tar barras:APOLO_13=400171=_km,ARTEMIS=406771=_km
+- Y ellos lo hicieron de emergencia, porque se les descompuso la nave.
+t: emergencia=<i>¡Emergencia!</i>
+c: esp:rojo orion@0,2.2~tiembla e:🔥@.8,1.6,1.1*.7>descompuso~late sacude>descompuso
+- ¿Quiénes iban ahora? Reid, Víctor, Christina y Jeremy.
+t: Reid=Los <b>4</b>
+c: esp:azul tar mono:astro@-1.4,0,0*.75/saluda>Reid mono:glover@-.48,0,0*.75/saluda>Víctor mono:astra@.48,0,0*.75/saluda>Christina mono:astro@1.4,0,0*.75/saluda>Jeremy
+- Christina Koch: la primera mujer en viajar a la Luna.
+t: primera=<b>1ª mujer</b> en ir
+c: esp:negro luna@.9,3*.7 mono:astra@-.3/brazos~flota
+- Y Víctor Glover: el primer hombre negro.
+t: primer=<b>1er hombre negro</b> en ir
+c: esp:negro luna@-1,3*.7 mono:glover@.3/brazos~flota
+- Pasaron por atrás de la Luna. El lado que desde aquí nunca ves.
+t: atrás=El <b>otro lado</b>
+c: esp:negro luna@0,2.1,0*1.2 orion@-2,2.9,.5*.3~ve:0,3.9,-1.5:atrás:1.2 tierra@1.6,.6,-3*.4
+- Y ahí... se cortó la señal. 40 minutos.
+t: cortó=<i>SIN SEÑAL</i> | 40=<i>40 minutos</i>
+c: esp:negro luna@0,3,-1*.7 tele:📡_SIN_SEÑAL@0,1.5*.8>cortó~tiembla
+e: error cortó
+- Cuarenta minutos sin internet. Tú a los dos ya estás apagando el módem.
+t: dos=Tú a los <b>2</b> minutos 👇
+c: cielo:noche piso:madera mono:gamer@-.9/miedo e:📶@1.1,2.2*1.1~tiembla cruz@1.1,2.2,.4*.8>módem
+- Del otro lado vieron un eclipse de Sol. Desde allá.
+t: eclipse=🌑 <b>Eclipse</b>
+c: esp:negro sol@0,2.4,-2*1.15 luna@-2.6,2.3,0*.85~ve:0,2.3,0:vieron:1.2
+- Y diez días después, regresaron en paracaídas. Al mar.
+t: paracaídas=10 días después 🪂
+c: cielo:dia olas orion@0,3.4*.8~ve:0,.5,0:regresaron:2 e:🪂@0,4.9,-.1*1.3~ve:0,2,-.1:regresaron:2
+- No aterrizaron, eh. Este era el ensayo.
+t: ensayo=Era el <b>ensayo</b>
+c: esp:morado tar luna:cara@0,2.2*1.1 mono:seso@-1.3,0,.8*.6/habla
+- Lo que sigue es volver a pisar la Luna.
+t: pisar=Sigue: <b>pisarla</b> 👣
+c: esp:negro piso:#a4a8b2 tierra@1,3.3*.35 mono:astro@-.3/camina e:🚩@1.2,1.2*1.2>pisar
+- ¿Y el primero en pisar Marte? Capaz que ahorita va en la secundaria.
+t: Marte=¿Y <i>Marte</i>? | secundaria=🎒 ¿<b>Tú</b>?
+c: esp:rojo tar planeta:marte@0,3.1*.7 mono:chava@0/saluda>Capaz e:🎒@1.2,1.1*.8>Capaz
+- Reprobando mate, pero va.
+c: esp:azul tar mono:chava@-.7/triste e:📝@1,1.9*1.1 cruz@1,1.9,.4*.5>mate
+- ¿Tú te subirías? Diez días, sin bañarte, con tres compas.
+t: ¿Te <b>subes</b>?
+c: esp:negro orion@0,3*.7~flota mono:5@-1.2*.75/miedo>Diez mono:2@0*.75/saluda>bañarte mono:3@1.2*.75/celular>tres
+- Etiqueta a los tres. Y sígueme, que aquí se te fríe el seso.
+t: 0=Etiquétalos 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta cohete@1.35,1.9*.4

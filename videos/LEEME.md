@@ -51,3 +51,20 @@ Una pregunta loca contada con escenas 3D, sin monito hablando. `VOZ_DIR=... node
 - Público: gente joven, adolescentes. Hablar como ellos (neta, la peli, a cuál le vas), contenido sano, y temas de pelis, juegos, memes, retos y "¿qué pasaría si...?".
 - Durar más de 60 segundos: TikTok en México solo paga videos de 1 minuto o más.
 - Plan diario: 2 videos de Seso Frito y 1 de La Cuadrilla Digital.
+
+## Guiones rápidos en .txt (los que se usan ahora)
+Un archivo `guiones/tNN-tema.txt` (tendencias) o `guiones/vNN-tema.txt` (curiosidades). Arriba van `titulo=`, `texto=`, `tags=` (máximo 5), `musica=` (`alegre`, `flow` u otra) y `tono=` (0 a 4). Luego, por escena:
+- `- ` lo que dice. Los números y los nombres en inglés se convierten solos a cómo se pronuncian (lista `DIC` en `leer.js`); caso especial: `{lo que se ve|lo que se dice}`.
+- `t:` letrero grande: `palabra=Texto`; `<b>` amarillo, `<i>` rojo, `<u>` verde. `0=` sale desde el inicio.
+- `n:` número gigante que corre: `0>500;pre=$;suf= M;en=palabra;dur=1.2`.
+- `c:` lo que se ve: `tipo:dato@x,y,z*tamaño/pose>entra<sale!animación~movimiento`. Piezas, personajes y poses en `m3d/libre.js`.
+- `e:` sonidos: `golpe palabra | tic .3 +1.4`.
+
+Pasos:
+1. `node videos/revisar.js videos/guiones/*.txt` avisa de palabras o piezas mal escritas.
+2. `VOZ_DIR=... node videos/cine.js SALIDA guion.txt oir` hace solo la voz; con `1` al final hace una hoja con un cuadro por escena. Revisar las dos cosas antes del video completo.
+3. Sin nada al final hace el video (unos 3 o 4 minutos cada uno, usa todo el equipo: de uno en uno). La voz queda guardada en `SALIDA/voces`, así que cambiar solo lo que se ve no la vuelve a generar.
+4. `node videos/textos.js SALIDA` junta títulos, textos y hashtags en `TEXTOS.md` y arma la página con botones de copiar. Los días se cambian en `DIAS`.
+
+Si sale "OJO, muy corto" hay que agregar escenas: si no, mete pausas y se oye lento.
+Personajes siempre genéricos, nunca la cara de una persona real.

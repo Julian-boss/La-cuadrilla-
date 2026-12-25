@@ -1,0 +1,9 @@
+// Revisa guiones .txt sin generar nada: palabras, piezas y poses que no existen. Uso: node revisar.js guiones/*.txt
+const leer=require('./leer.js'),src=require('fs').readFileSync(__dirname+'/m3d/libre.js','utf8');
+const bl=(a,b)=>{const i=src.indexOf(a);return src.slice(i,src.indexOf(b,i))},C=bl('const COSA={','\nconst ALTO'),P=new Set([...bl('const POSE={','\n// ---------- piezas').matchAll(/(?:^|[{,]|\n )(\w+):\(m,T/g)].map(m=>m[1])),T=new Set([...bl('const TIPO={','\nconst EXTRA').matchAll(/(\w+):\{(?=piel)/g)].map(m=>m[1]));
+for(const x of['espalda','come','rapido'])P.add(x);const K=new Set(['esp','cielo','tar','disco','piso','cam','sacude','tiburon','emu','torre','auto','lluvia',...[...C.matchAll(/\n (\w+):/g)].map(m=>m[1])]);
+let mal=0;for(const f of process.argv.slice(2)){const G=leer(f);let pal=0;G.escenas.forEach((e,i)=>{const w=e.sv.split(' ');pal+=e.voz.split(' ').length;const no=m=>{mal++;console.log(`${f} escena ${i+1}: ${m}  [${e.sv}]`)};const ok=k=>typeof k==='number'||/^(0|0?\.\d+|[-+][\d.]+)$/.test(k)||w.some(x=>x.toLowerCase().includes(k.toLowerCase()));
+ for(const [k] of e.titulos)ok(k)||no('título en "'+k+'"');for(const x of e.efectos)x.slice(1).forEach(k=>ok(k)||no('efecto en "'+k+'"'));if(e.num&&e.num.en!==undefined&&!ok(e.num.en))no('número en "'+e.num.en+'"');
+ for(const c of e.cosas){const m=/^([a-z]+)(?::([^@*^\/><~]+))?/u.exec(c),o={};if(!m||!K.has(m[1])){no('pieza '+c);continue}for(const q of c.slice(m[0].length).matchAll(/([@*^\/><~])([^@*^\/><~]+)/gu))o[q[1]]=q[2];for(const q of['>','<'])if(o[q]&&!ok(o[q].split('!')[0]))no(`"${o[q]}" en ${c}`);if(o['/']&&!P.has(o['/']))no('pose '+o['/']);if(m[1]==='mono'&&isNaN(m[2])&&!T.has(m[2]))no('personaje '+m[2]);for(const v of(o['~']||'').split('+')){const p=v.split(':');if(p[0]==='ve'&&p[2]&&!ok(p[2]))no('mov '+v)}}
+ if(!e.cosas.length)no('sin piezas')});console.log(f,G.escenas.length+' escenas',pal+' palabras')}
+process.exit(mal?1:0);

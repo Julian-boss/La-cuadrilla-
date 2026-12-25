@@ -1,0 +1,67 @@
+titulo=Lo MÁS buscado en Google México 2026 🇲🇽 (el #2 no te lo esperas)
+texto=¿Qué fue lo último que buscaste? Sin borrar el historial 👀👇
+tags=#mexico #google #mundial2026 #tendencias #2026
+musica=alegre
+tono=1
+
+- ¡Esto fue lo más buscado en México este año!
+t: 0=Lo <b>más buscado</b><br>de 2026
+c: esp:azul tar lupa@0,2*1.2~mece e:🇲🇽@0,2.05,-.1*.75
+- Y el segundo lugar no te lo esperas.
+t: segundo=El <b>#2</b> 🤨
+c: esp:negro tar mono:seso/sorpresa letrero:#2=???@0,3.3*.8>segundo
+- Primero: el Mundial. Obvio, si fue en nuestra casa.
+t: 0=<b>#1</b> El Mundial
+c: cielo:noche piso:oscuro estadio@0,0*2.4 e:⚽@0,2.6*.9>Mundial!cae cam:8.6,7.6,3.6,1.1
+- ¿Y el segundo? Redoble, por favor.
+e: tic .3 +1.4
+c: esp:rojo tar mono:seso/miedo e:🥁@0,3.2*.9>Redoble~tiembla
+- Pensión.
+t: 0=<b>#2</b> Pensión 👵
+c: esp:dorado tar mono:abuela@0/baila sacude>0.05 lluvia:monedas
+- Ni memes, ni juegos. La pensión. Los abuelitos ya tienen celular, y lo saben usar.
+t: abuelitos=Abuelitos <b>pro</b>
+c: cielo:crema piso:madera mono:abuela@-1/celular mono:chavo@1/sorpresa>celular
+- Ojo: no es lo que más se escribe. Es lo que más subió en el año.
+t: subió=Lo que más <b>subió</b> 📈
+c: esp:azul tar mono:medico@-1/senala e:📈@1,2*1.2>subió
+- ¿La peli del año? Toy Story 5.
+t: Toy=<b>Toy Story 5</b>
+c: esp:turquesa tar e:🤠@-.95,2*1.2>Toy~mece e:🚀@1,2.1*1.1>Story~flota
+- Un vaquero de 31 años le ganó a todos los superhéroes.
+t: 31=<b>31 años</b> y ganando
+c: esp:azul tar mono:granjero@-1/brazos mono:rey@.35*.8/triste>superhéroes mono:4@1.5*.8/triste>superhéroes
+- Ni Spider-Man pudo. Ni La Odisea. Ganó el juguete.
+t: juguete=Ganó <b>el juguete</b> 🧸
+c: esp:rojo tar e:🕷️@-1.2,2.6*.9>Spider~pendulo e:⛵@1.2,2.6*.9>Odisea~mece e:🤠@0,1.3*1.2>juguete!cae sacude>juguete
+- ¿La serie? Regresó Malcolm.
+t: Malcolm=<b>Malcolm</b>, el de en medio
+c: cielo:crema piso:madera tele:📺_MALCOLM@0,2 mono:chavo@-1,0,1.4*.6/salta mono:jefe@1,0,1.4*.7/salta
+- Tu papá lloró de la emoción. No lo va a aceptar.
+t: papá="Me entró una <b>basurita</b>"
+c: cielo:crema piso:madera mono:jefe@-.6/triste e:💧@.35,2.3*.4>lloró<emoción!cae mono:chavo@1.2*.7/cruzado>aceptar
+- ¿El deportista? Ni mexicano es: Haaland, el noruego.
+t: Haaland=<b>Haaland</b> 🇳🇴
+c: cielo:dia piso:pasto mono:vikingo/brazos>Haaland e:⚽@1.25,.7*.7>Haaland~flota
+- Todos los memes le pusieron cuernos de vikingo. Como yo, ahorita.
+c: cielo:dia piso:pasto mono:vikingo@-1/salta mono:seso@1/salta e:⚔️@0,3.2*.7>vikingo
+- En virales: GTA 6, therian y farmear aura.
+t: 0=Los <b>virales</b>
+c: esp:morado tar tele:GTA_6@-1.25,1.9*.42>GTA mono:lobo@.1*.85/saluda>therian mono:nino@1.35*.8/aura>farmear
+- Los tres ya los expliqué aquí. De nada.
+c: esp:rosa tar mono:seso/brazos
+- Y el álbum del Mundial. ¿Cuánto gastaste en estampitas?
+t: álbum=El <b>álbum</b> 💸
+c: esp:verde tar mono:chavo/miedo lluvia:dinero>gastaste
+- No le digas a tu mamá. Te faltaba una, y era la repetida de siempre.
+t: repetida=Repetida ×<i>14</i>
+c: esp:verde tar caja:ESTAMPAS@0,.8*1.05 e:⚽@-1.1,2.5*.5>mamá e:⚽@0,2.6*.5>una e:⚽@1.1,2.5*.5>repetida
+- Gol, pensión y aura. Eso fue México en el 2026.
+t: 0=⚽ 👵 🗿
+c: esp:azul tar e:⚽@-1.3,2.9*.7>Gol mono:abuela@0/salta>pensión mono:nino@1.35*.75/aura>aura
+- Pregunta peligrosa: ¿qué fue lo último que tú buscaste?
+t: último=¿Lo <b>último</b> que buscaste?
+c: esp:rojo tar mono:seso@-.9/senala celular:🔍_???@1.1,1.8*.8>buscaste
+- Sin borrar el historial, eh. Comenta. Y sígueme.
+t: 0=Comenta 👇 | sígueme=<b>Sígueme</b> 🧠🔥
+c: esp:dorado tar mono:seso/salta
