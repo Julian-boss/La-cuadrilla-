@@ -33,7 +33,7 @@ c: esp:verde tar cam:7.6,5.7,2.5,2.25 cel:chat-bueno@0,1.95*1.15~mece
 - Ese sí jala en la playera, en la bolsa, y en la lona.
 t: playera=👕 <b>Playera</b> | bolsa=🛍️ <b>Bolsa</b> | lona=🏪 <b>Lona</b>
 s: DISEÑO DE MUESTRA
-c: esp:dorado tar mono:dueno@-1/saluda arte:logo-barber@-1,1.12,.5*.27>playera e:🛍️@.95,1.35*1.35>bolsa arte:logo-barber@1.1,1.05,.3*.42>bolsa arte:lona@0,3.35*.95>lona!cae
+c: esp:dorado tar mono:dueno@-1,0*.84/saluda arte:logo-barber@-1,.94,.42*.23>playera e:🛍️@.95,1.15*1.2>bolsa arte:logo-barber@1.08,.88,.3*.38>bolsa arte:lona@0,2.95*.84>0.62!cae
 - ¿El tuyo pasó la prueba? Sí, o no.
 t: 0=¿<u>Sí</u> o <i>no</i>? 👇
 c: esp:morado tar mono:duena@0/piensa e:👍@-1.35,2.6*.8>Sí e:👎@1.35,2.6*.8>no

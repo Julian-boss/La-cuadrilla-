@@ -26,7 +26,7 @@ c: cielo:tarde piso:calle ciudad letrero:¿CERRADO?|#6b7280@0,3.1*.85>cerraron!c
 - Ahora mírala así.
 t: 0=Ahora <b>así</b> ✨
 s: DISEÑO DE MUESTRA
-c: esp:rosa tar cel:perfil-bueno@0,1.95*1.2>0.15!sube~mece lluvia:confeti
+c: esp:rosa tar cel:perfil-bueno@0,1.95*1.2>0!sube~mece lluvia:confeti
 - Portada bonita, logo, precios, y botón para hacer cita.
 t: Portada=✅ <b>Portada</b> | logo=✅ <b>Logo</b> | precios=✅ <b>Precios</b> | cita=✅ <b>Cita</b>
 s: DISEÑO DE MUESTRA

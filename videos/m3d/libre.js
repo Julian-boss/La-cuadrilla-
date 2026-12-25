@@ -129,7 +129,7 @@ export default async guion=>{await carga();if(guion.escenas.some(e=>(e.cosas||[]
   for(const w of tie){const k=desde(w,.01);if(k>0)L.sac=Math.max(L.sac,1.5*Math.exp(-(u-cu(w))*3))}
   for(const c of C){if(c.mv){c.mv(T);continue}const {h,o,t}=c;let [w,m]=(c.ent||'').split('!');w=w===''?0:nw(w);const t0=w===0?-(n?.12:1):cu(w),d=u-t0;let on=d>=0,s=1,y=0,x=0,z=0;
    if(on&&d<.7&&!(FIJO[t]))if(!m)s=Math.min(1.12,reb(d/.5));else{const k=out(d/.45);if(m==='cae')y=(1-k)*5;if(m==='sube')y=-(1-k)*4;if(m==='izq')x=-(1-k)*5;if(m==='der')x=(1-k)*5;if(m==='frente')z=(1-k)*7}
-   if(c.sal){const [w2,m2]=c.sal.split('!'),e2=u-cu(nw(w2));if(e2>0){const k=cl(e2/.3);if(m2==='izq')x-=e2*e2*9+e2*3;else if(m2==='der')x+=e2*e2*9+e2*3;else if(m2==='sube')y+=e2*e2*9;else if(m2==='cae')y-=e2*e2*9;else s*=1-k;if(e2>1.5||s<.01)on=false}}
+   if(c.sal){const [w2,m2]=c.sal.split('!'),e2=u-cu(nw(w2));if(e2>0){const k=cl(e2/.3);if(m2==='izq')x-=e2*e2*9+e2*3;else if(m2==='der')x+=e2*e2*9+e2*3;else if(m2==='sube')y+=e2*e2*9;else if(m2==='cae')y-=e2*e2*9;else s*=t==='mono'?0:1-k;if(e2>1.5||s<.01)on=false}}
    h.visible=on;if(!on)continue;let ry=h.r0,rz=0;h.position.set(h.p0[0]+x,h.p0[1]+y,h.p0[2]+z);
    for(const [a,b,w3,dd] of c.mov){if(a==='gira')ry+=T*1.6;if(a==='mece')ry+=Math.sin(T*2.2)*.45;if(a==='flota')h.position.y+=Math.sin(T*2.4+h.p0[0]*2)*.1;if(a==='late')s*=1+.12*Math.max(0,Math.sin(T*8));if(a==='tiembla'){h.position.x+=Math.sin(T*70)*.035;rz+=Math.sin(T*61)*.03}if(a==='inclina')rz+=+b;if(a==='pendulo')rz+=Math.sin(T*2.5)*.18;if(a==='crece')s*=mix(1,+b,q);if(a==='acuesta')h.rx=+b||1.35;
     if(a==='ve'){const f=w3===undefined?0:cu(nw(w3)),k=ss(0,1,(u-f)/(+dd||.9)),D=b.split(',').map(Number);for(const[i,j]of[[0,'x'],[1,'y'],[2,'z']])h.position[j]+=(D[i]-h.p0[i])*k}}
