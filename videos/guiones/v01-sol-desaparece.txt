@@ -54,7 +54,7 @@ c: esp:negro tierra@-1.2,1.6*.5 e:⭐@1.3,3*.6 cruz@0,2.2*.5>imposible
 - La más cercana nos queda a 43,000 años de viaje.
 t: 0=Estrella más cercana
 n: 0>43000;suf= años;en=43
-c: esp:negro tierra@0,1.6*.8 mono:abuela@0,2.4*.4/saluda
+c: esp:negro tierra@0,1.05*.8 mono:abuela@0,1.72*.4/saluda
 - Y esto no es puro cuento: hay planetas sin sol. Se llaman planetas errantes.
 t: errantes=Planetas <b>errantes</b>
 c: esp:negro planeta:negro@0,2.1*1.3~flota
