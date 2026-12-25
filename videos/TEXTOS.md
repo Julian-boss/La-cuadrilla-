@@ -48,12 +48,12 @@ Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
 
 ## domingo, 27 de diciembre
 
-**t08-wrapped.mp4**
+**t04-farmear-aura.mp4**
 
 ```
-Lo que TODO México escuchó en 2026 🎧
-Pon tu artista #1 del año. Sin mentir 👀👇
-#spotifywrapped #musica #mexico #badbunny #pesopluma
+¿Cuánta aura tienes? Así empezó la tendencia 🗿
+Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
+#farmearaura #aura #tendencia #mexico #viral
 ```
 
 **v10-te-enganan.mp4**
@@ -66,12 +66,12 @@ Ese botón NO HACE NADA (y lo aprietas diario) 🔘
 
 ## lunes, 28 de diciembre
 
-**t06-google-mexico.mp4**
+**t05-therians.mp4**
 
 ```
-Lo MÁS buscado en Google México 2026 🇲🇽 (el #2 no te lo esperas)
-¿Qué fue lo último que buscaste? Sin borrar el historial 👀👇
-#mexico #google #mundial2026 #tendencias #2026
+¿Qué es un therian? Te lo explico sin burlas 🐺
+¿Qué animal serías tú? 👇 Con respeto, siempre.
+#therian #quadrobics #sabiasque #tendencia #respeto
 ```
 
 **v01-sol-desaparece.mp4**
@@ -92,22 +92,22 @@ Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
 #añonuevo #12uvas #rituales #mexico #2027
 ```
 
-**v04-guerra-emus.mp4**
+**v03-pulpo.mp4**
 
 ```
-Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
-¿A qué animal le perderías tú? 👇
-#historia #sabiasque #australia #emu #datoscuriosos
+Este animal parece de otro planeta 🐙
+¿Le creerías a un presidente pulpo? 👇
+#pulpo #animales #sabiasque #datoscuriosos #oceano
 ```
 
 ## miércoles, 30 de diciembre
 
-**t03-concierto-fortnite.mp4**
+**t06-google-mexico.mp4**
 
 ```
-19 MILLONES de personas en el mismo concierto 🎤
-¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
-#fortnite #drake #concierto #gaming #musica
+Lo MÁS buscado en Google México 2026 🇲🇽 (el #2 no te lo esperas)
+¿Qué fue lo último que buscaste? Sin borrar el historial 👀👇
+#mexico #google #mundial2026 #tendencias #2026
 ```
 
 **v08-un-minuto.mp4**
@@ -120,12 +120,12 @@ Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
 
 ## jueves, 31 de diciembre
 
-**t09-pelis-2027.mp4**
+**t08-wrapped.mp4**
 
 ```
-9 pelis de 2027 que te van a dejar SIN LANA 🍿
-Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
-#peliculas #cine #2027 #avengers #shrek5
+Lo que TODO México escuchó en 2026 🎧
+Pon tu artista #1 del año. Sin mentir 👀👇
+#spotifywrapped #musica #mexico #badbunny #pesopluma
 ```
 
 **v07-lluvia-vidrio.mp4**
@@ -138,12 +138,12 @@ En este planeta llueve VIDRIO… de lado 🪐
 
 ## viernes, 1 de enero
 
-**t04-farmear-aura.mp4**
+**t09-pelis-2027.mp4**
 
 ```
-¿Cuánta aura tienes? Así empezó la tendencia 🗿
-Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
-#farmearaura #aura #tendencia #mexico #viral
+9 pelis de 2027 que te van a dejar SIN LANA 🍿
+Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
+#peliculas #cine #2027 #avengers #shrek5
 ```
 
 **v02-hoyo-tierra.mp4**
@@ -174,12 +174,12 @@ Si vivieras 400 años, ¿qué harías primero? 👇
 
 ## domingo, 3 de enero
 
-**t10-backrooms.mp4**
+**t03-concierto-fortnite.mp4**
 
 ```
-A los 16 subió un video. A los 20 rompió Hollywood 🟨
-Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
-#backrooms #cine #terror #a24 #creadores
+19 MILLONES de personas en el mismo concierto 🎤
+¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
+#fortnite #drake #concierto #gaming #musica
 ```
 
 **v06-siete-rayos.mp4**
@@ -192,20 +192,20 @@ Le cayó un rayo 7 VECES y sobrevivió ⚡
 
 ## lunes, 4 de enero
 
-**t05-therians.mp4**
+**t10-backrooms.mp4**
 
 ```
-¿Qué es un therian? Te lo explico sin burlas 🐺
-¿Qué animal serías tú? 👇 Con respeto, siempre.
-#therian #quadrobics #sabiasque #tendencia #respeto
+A los 16 subió un video. A los 20 rompió Hollywood 🟨
+Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
+#backrooms #cine #terror #a24 #creadores
 ```
 
-**v03-pulpo.mp4**
+**v04-guerra-emus.mp4**
 
 ```
-Este animal parece de otro planeta 🐙
-¿Le creerías a un presidente pulpo? 👇
-#pulpo #animales #sabiasque #datoscuriosos #oceano
+Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
+¿A qué animal le perderías tú? 👇
+#historia #sabiasque #australia #emu #datoscuriosos
 ```
 
 ## martes, 5 de enero
