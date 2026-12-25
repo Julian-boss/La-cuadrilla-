@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:M;font-weight:500;src:url(../fuentes/montserrat-1.ttf)}@font-face{font-family:M;font-weight:800;src:url(../fuentes/montserrat-2.ttf)}@font-face{font-family:M;font-weight:900;src:url(../fuentes/montserrat-3.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000;position:relative;font-family:M;color:#fff}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.c{position:absolute;left:70px;right:70px;display:block;text-align:center;text-shadow:0 4px 24px #000c,0 0 6px #000a}
+#marca{top:165px;font:800 30px M;opacity:.5;letter-spacing:2px}#sub{top:250px;font:500 62px/1.22 M;color:#ffffffb0}#sub b{font-weight:800;color:#fff}
+#tit{top:1190px;font:900 92px/1.06 M;text-transform:uppercase}#tit b,#etq{color:#FFC24B}#etq{top:1235px;font:800 42px M;letter-spacing:2px;text-transform:uppercase}#num{top:1285px;font:900 128px/1.1 M;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0 -300px}
+#fl{position:absolute;inset:0;background:#fff;opacity:0}.et{position:absolute;font:800 38px M;color:#fff;text-shadow:0 2px 14px #000;transform:translate(-50%,-50%);white-space:nowrap}
+</style><canvas id=g></canvas><div class=c id=marca>SESO FRITO</div><div class=c id=sub></div><div class=c id=tit></div><div class=c id=etq></div><div class=c id=num></div><div id=ets></div><div id=fl></div><script>
+const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),out=x=>1-(1-cl(x))**3;let G,TT,gl,U={};
+window.cargar=async(g,glsl,W,H)=>{G=g;TT=[0];g.escenas.forEach(e=>TT.push(TT.at(-1)+e.dur));const cv=$('g');cv.width=W;cv.height=H;gl=cv.getContext('webgl2',{preserveDrawingBuffer:true});
+const sh=(k,s)=>{const x=gl.createShader(k);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));return x};
+const P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,'#version 300 es\nvoid main(){vec2 p=vec2(gl_VertexID&1,gl_VertexID>>1)*4.-1.;gl_Position=vec4(p,0,1);}'));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,glsl));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(P));gl.useProgram(P);gl.viewport(0,0,W,H);
+for(const n of['R','t','p','T','S','D','N','K'])U[n]=gl.getUniformLocation(P,n);gl.uniform2f(U.R,W,H);
+let i=0;for(const [n,f] of[['D','earth-blue-marble.jpg'],['N','earth-night.jpg'],['K','cielo.jpg']]){const m=new Image();m.src='img/'+f;await m.decode();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.uniform1i(U[n],i++)}
+await Promise.all(['500','800','900'].map(w=>document.fonts.load(w+' 20px M')));return TT};
+const fmt=(x,n)=>n.f=='min'?`${x/60|0}:${String(Math.round(x%60)).padStart(2,'0')}`:(n.signo&&x>0?'+':'')+Math.round(x).toLocaleString('en-US').replace('-','−');
+window.dibujar=T=>{let n=0;while(n<G.escenas.length-1&&T>=TT[n+1])n++;const e=G.escenas[n],u=T-TT[n],p=cl(u/e.dur);
+gl.uniform1f(U.t,u);gl.uniform1f(U.p,p);gl.uniform1f(U.T,T);gl.uniform1i(U.S,e.esc);gl.drawArrays(gl.TRIANGLES,0,3);
+const k=1+.09*(1-out(u/.3)),sk=(e.golpe&&u>e.golpe*e.dur)?Math.exp(-(u-e.golpe*e.dur)*5)*16:0;$('g').style.transform=`translate(${Math.sin(T*91)*sk}px,${Math.cos(T*77)*sk}px) scale(${k+sk*.002})`;$('fl').style.opacity=n?.22*(1-cl(u/.12)):0;
+// subtítulo: palabra actual en blanco, las anteriores en gris
+let w=e.pal.findIndex(x=>u<x[1]);if(w<0)w=e.pal.length-1;const L=e.lineas.find(l=>w>=l[0]&&w<=l[1]);$('sub').innerHTML=u<e.pal[0][0]?'':e.pal.slice(L[0],w+1).map((x,i,a)=>i==a.length-1?`<b>${x[2]}</b>`:x[2]).join(' ');
+$('tit').innerHTML=e.titulo||'';$('tit').style.transform=`scale(${1+.02*Math.sin(T*3)})`;
+const N=e.num,a=N?cl((u-(N.ini||0)*e.dur)/((N.fin||.85)-(N.ini||0))/e.dur):0,s=a*a*(3-2*a),v=N&&u>=(N.ver||0)*e.dur;$('num').textContent=v?(N.txt||fmt(N.de+(N.a-N.de)*s,N)+(N.suf||'')):'';$('etq').textContent=v&&N.etq?N.etq.replace('#',Math.max(1,Math.round(1+(N.cta-1)*s))):e.etq||'';const y=(N&&N.y)||0,an=$('num').firstChild?(()=>{const q=document.createRange();q.selectNodeContents($('num'));$('num').style.transform='none';return q.getBoundingClientRect().width})():0;$('etq').style.top=1235+y+'px';$('num').style.top=1285+y+'px';$('num').style.transform=`scale(${Math.min(1,880/(an||1))}) scale(${v?1+.12*(1-out((u-(N.ver||0)*e.dur)/.25)):1})`;
+$('ets').innerHTML=(e.marcas||[]).filter(m=>p>=m[3]).map(m=>`<div class=et style="left:${m[0]}px;top:${m[1]}px;opacity:${cl((p-m[3])*e.dur/.2)}">${m[2]}</div>`).join('')}
+</script>

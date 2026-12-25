@@ -32,3 +32,10 @@ En cada escena: `voz` (lo que dice, números con letra) y `sv` (subtítulo, si s
 - Fondos: `"navidad":true`, `"fondo":"doom"` (verde oscuro) o `"fondo":"noti"` (morado).
 - Terminar con una pregunta fácil de contestar en comentarios.
 - Películas: sin spoilers. No usar clips, logos ni voces de famosos.
+
+## Estilo "¿Qué pasaría si...?" (el que más le gusta al dueño)
+Una pregunta loca contada con escenas 3D, sin monito hablando. `VOZ_DIR=... node videos/cine.js SALIDA videos/guiones/02-que-pasaria-sol.json` (agrega `1` al final para sacar solo cuadros de prueba).
+- Escenas en `cine/escenas.glsl`, elegidas con `esc`: 0 Sol que se apaga, 1 paisaje de día, 2 última luz, 3 apagón, 4 noche, 5 y 6 Tierra que se congela, 7 mar bajo el hielo, 8 refugio, 9 nieve, 10 órbita, 11 Tierra que sale volando. Para un tema nuevo se programan escenas nuevas con esas mismas piezas (`tierra`, `sol`, `paisaje`, `stars`).
+- `num` es el número gigante (`de`, `a`, `suf`, `etq`, o `txt` fijo); `marcas` son letreros; `efectos` son sonidos (`golpe`, `apagar`, `subida`, `tic`, `viento`, `fuga`), con tiempos de 0 a 1 dentro de la escena.
+- Voz del dueño para este estilo: `st5` (hombre), rápida y `"sin_pausas":true`.
+- Imágenes de la Tierra y el cielo: NASA, tomadas del paquete `three-globe`.

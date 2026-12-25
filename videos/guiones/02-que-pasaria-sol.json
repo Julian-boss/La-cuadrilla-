@@ -1,0 +1,223 @@
+{
+ "motor": "cine",
+ "voz": "st5",
+ "vel": 1.18,
+ "sin_pausas": true,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "¿Y si el Sol se apagara ahorita? 🌞💀",
+ "texto": "¿Tú qué harías en esos 8 minutos? 👇 Parte 2: ¿y si desaparece? #quepasariasi #sabiasque #datoscuriosos #espacio #sesofrito",
+ "escenas": [
+  {
+   "esc": 0,
+   "voz": "¿Qué pasaría si el Sol se apagara, ahorita mismo?",
+   "titulo": "¿Y si el Sol se<br><b>apagara ahorita?</b>",
+   "golpe": 0.62,
+   "efectos": [
+    [
+     "apagar",
+     0.62
+    ]
+   ]
+  },
+  {
+   "esc": 1,
+   "voz": "Lo más raro, es que ni te enterarías.",
+   "num": {
+    "txt": "NI EN CUENTA",
+    "etq": "Tú, bien tranquilo",
+    "ver": 0.3,
+    "y": -330
+   }
+  },
+  {
+   "esc": 2,
+   "voz": "Su luz tarda ocho minutos en llegar. Estarías viendo un Sol... que ya se apagó.",
+   "sv": "Su luz tarda 8 minutos en llegar. Estarías viendo un Sol... que ya se apagó.",
+   "num": {
+    "de": 0,
+    "a": 500,
+    "f": "min",
+    "suf": " min",
+    "etq": "La última luz",
+    "fin": 0.9,
+    "y": 95
+   },
+   "efectos": [
+    [
+     "tic",
+     0,
+     0.88
+    ],
+    [
+     "golpe",
+     0.9
+    ]
+   ]
+  },
+  {
+   "esc": 3,
+   "voz": "Y de repente... oscuridad total.",
+   "golpe": 0.4,
+   "num": {
+    "txt": "MINUTO 8:20",
+    "ver": 0.4,
+    "y": -330
+   },
+   "efectos": [
+    [
+     "apagar",
+     0.38
+    ]
+   ]
+  },
+  {
+   "esc": 4,
+   "voz": "Adiós, Luna, porque ella nomás reflejaba al Sol. Quedan puras estrellas, aunque sea mediodía.",
+   "num": {
+    "txt": "12:00 PM",
+    "etq": "Hora local",
+    "ver": 0.55,
+    "y": -330
+   },
+   "efectos": [
+    [
+     "golpe",
+     0.18
+    ]
+   ]
+  },
+  {
+   "esc": 5,
+   "voz": "En una semana, el planeta ya anda en dieciocho grados bajo cero.",
+   "sv": "En una semana, el planeta ya anda en 18 grados bajo cero.",
+   "num": {
+    "de": 15,
+    "a": -18,
+    "suf": " °C",
+    "etq": "Día #",
+    "cta": 7,
+    "signo": true,
+    "y": 70
+   },
+   "efectos": [
+    [
+     "viento",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "esc": 6,
+   "voz": "En un año, setenta y tres bajo cero.",
+   "sv": "En un año, 73 bajo cero.",
+   "num": {
+    "de": -18,
+    "a": -73,
+    "suf": " °C",
+    "etq": "Mes #",
+    "cta": 12,
+    "fin": 0.8,
+    "y": 70
+   },
+   "efectos": [
+    [
+     "viento",
+     0,
+     1
+    ],
+    [
+     "golpe",
+     0.8
+    ]
+   ]
+  },
+  {
+   "esc": 7,
+   "voz": "Los mares se congelan por arriba. Pero abajo, el agua sigue líquida, gracias al calor de la Tierra.",
+   "marcas": [
+    [
+     540,
+     640,
+     "HIELO",
+     0.3
+    ],
+    [
+     540,
+     1330,
+     "AGUA LÍQUIDA",
+     0.55
+    ]
+   ],
+   "efectos": [
+    [
+     "golpe",
+     0.02
+    ]
+   ]
+  },
+  {
+   "esc": 8,
+   "voz": "¿Y nosotros? Los que queden, a vivir bajo tierra, pegaditos al calor de los volcanes.",
+   "efectos": [
+    [
+     "golpe",
+     0.02
+    ]
+   ]
+  },
+  {
+   "esc": 9,
+   "voz": "Y al final, hasta el aire se congela... y cae como nieve.",
+   "num": {
+    "txt": "NIEVE DE AIRE",
+    "etq": "No es agua",
+    "ver": 0.6,
+    "y": -330
+   },
+   "efectos": [
+    [
+     "viento",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "esc": 10,
+   "voz": "¿Y la Tierra? Sigue dando vueltas como si nada. El Sol se apagó, pero pesa lo mismo.",
+   "marcas": [
+    [
+     540,
+     1100,
+     "SOL APAGADO",
+     0.12
+    ]
+   ]
+  },
+  {
+   "esc": 11,
+   "voz": "Pero si en vez de apagarse, ¡desaparece!, salimos volando a ciento siete mil kilómetros por hora. Eso te lo cuento en la parte dos. Sígueme, para no perdértela.",
+   "sv": "Pero si en vez de apagarse, ¡desaparece!, salimos volando a 107 mil kilómetros por hora. Eso te lo cuento en la parte 2. Sígueme, para no perdértela.",
+   "golpe": 0.24,
+   "num": {
+    "txt": "107,000 km/h",
+    "etq": "Directo a la nada",
+    "ver": 0.26
+   },
+   "efectos": [
+    [
+     "subida",
+     0.23
+    ],
+    [
+     "fuga",
+     0.24
+    ]
+   ]
+  }
+ ]
+}
