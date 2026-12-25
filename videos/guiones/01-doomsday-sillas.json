@@ -1,0 +1,87 @@
+{
+ "tema": "seso",
+ "rapido": true,
+ "voz": "st1",
+ "vel": 1.17,
+ "bpm": 128,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "Lo más raro de Avengers Doomsday 🪑🤯 (sin spoilers)",
+ "texto": "¿Qué te sorprendió más? 👇 #avengersdoomsday #marvel #robertdowneyjr #datoscuriosos #cine",
+ "fondo": "doom",
+ "escenas": [
+  {
+   "h": "de vistas",
+   "voz": "Doscientos setenta y cinco millones de vistas.",
+   "emoji": "👀",
+   "num": "275 millones",
+   "sv": "275 millones de vistas."
+  },
+  {
+   "h": "¡Por ver <b>unas sillas!</b>",
+   "voz": "¡Por ver unas sillas! Neta.",
+   "emoji": "🪑"
+  },
+  {
+   "h": "Y eso no es <b>lo más raro</b>",
+   "voz": "Y no es lo más raro de Doomsday. Aquí van cinco, sin spoilers.",
+   "emoji": [
+    "😳",
+    "🤫"
+   ]
+  },
+  {
+   "h": "Lo de <b>las sillas</b>",
+   "voz": "Uno. Para anunciar a los actores, Marvel puso sillas con sus nombres, en vivo, durante más de cinco horas. Y la gente ahí, pegada.",
+   "emoji": [
+    "🪑",
+    "⏰",
+    "😵"
+   ],
+   "sv": "1. Para anunciar a los actores, Marvel puso sillas con sus nombres, en vivo, durante más de 5 horas. Y la gente ahí, pegada."
+  },
+  {
+   "h": "De héroe <b>a villano</b>",
+   "voz": "Dos. El malo de la película es Robert Downey Junior. Sí, ¡el mismo que era Iron Man! Ahora es Doctor Doom.",
+   "emoji": [
+    "🦸",
+    "🦹",
+    "😱"
+   ],
+   "sv": "2. El malo de la película es Robert Downey Jr. Sí, ¡el mismo que era Iron Man! Ahora es Doctor Doom."
+  },
+  {
+   "h": "Su única <b>condición</b>",
+   "voz": "Tres. Y no volvió así nomás. Puso una condición: que dirigieran los hermanos Russo, los mismos de Endgame.",
+   "emoji": [
+    "☝️",
+    "🎬"
+   ],
+   "sv": "3. Y no volvió así nomás. Puso una condición: que dirigieran los hermanos Russo, los mismos de Endgame."
+  },
+  {
+   "h": "Iba a ser <b>otra película</b>",
+   "voz": "Cuatro. Esta película ni existía. La que venía se llamaba La Dinastía Kang. Cambiaron el villano, el título, ¡todo!",
+   "emoji": [
+    "🗑️",
+    "🔄"
+   ],
+   "sv": "4. Esta película ni existía. La que venía se llamaba La Dinastía Kang. Cambiaron el villano, el título, ¡todo!"
+  },
+  {
+   "h": "México la vio <b>antes</b>",
+   "voz": "Y cinco. En México se estrenó antes que en Estados Unidos. Por una vez, ¡los de los spoilers éramos nosotros!",
+   "emoji": [
+    "🇲🇽",
+    "😎"
+   ],
+   "sv": "Y 5. En México se estrenó antes que en Estados Unidos. Por una vez, ¡los de los spoilers éramos nosotros!"
+  },
+  {
+   "h": "¿Cuál te <b>sorprendió más?</b>",
+   "voz": "¿Cuál no te sabías? Dime el número en los comentarios. Y sígueme, que mañana te frío el seso otra vez."
+  }
+ ]
+}

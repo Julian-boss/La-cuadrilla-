@@ -1,0 +1,87 @@
+{
+ "tema": "seso",
+ "rapido": true,
+ "voz": "st1",
+ "vel": 1.17,
+ "bpm": 128,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "MrBeast y el Coliseo de Roma: ¿se pasó? 🏛️😡",
+ "texto": "¿Está bien o se pasó? 👇 #mrbeast #beastgames #roma #noticias #sesofrito",
+ "fondo": "noti",
+ "escenas": [
+  {
+   "h": "MrBeast se metió <b>al Coliseo</b>",
+   "voz": "Míster Bist hizo un concurso adentro del Coliseo romano.",
+   "emoji": "🏛️",
+   "sv": "MrBeast hizo un concurso adentro del Coliseo romano."
+  },
+  {
+   "h": "de euros",
+   "voz": "Pagaron dos millones de euros.",
+   "emoji": "💶",
+   "num": "2 millones",
+   "sv": "Pagaron 2 millones de euros."
+  },
+  {
+   "h": "Y en Roma <b>están furiosos</b>",
+   "voz": "Y en Roma, están que echan lumbre. Te cuento el chisme.",
+   "emoji": [
+    "😡",
+    "🔥",
+    "☕"
+   ]
+  },
+  {
+   "h": "¿Para qué <b>lo quería?</b>",
+   "voz": "Es para la final de su programa, Beast Games. Metió campeones de ciento noventa y seis países, y el premio son cinco millones de dólares.",
+   "emoji": [
+    "🎮",
+    "🌎",
+    "💰"
+   ],
+   "sv": "Es para la final de su programa, Beast Games. Metió campeones de 196 países, y el premio son 5 millones de dólares."
+  },
+  {
+   "h": "El gobierno <b>dijo que sí</b>",
+   "voz": "El gobierno de Italia le dio permiso. Hasta ahí, todo bien.",
+   "emoji": [
+    "🇮🇹",
+    "✅"
+   ]
+  },
+  {
+   "h": "Pero al ayuntamiento, <b>ni un mensaje</b>",
+   "voz": "Pero el ayuntamiento de Roma dice que nadie le preguntó. ¡Que se enteró ya que todo estaba arreglado! Imagínate el coraje.",
+   "emoji": [
+    "📵",
+    "🤬"
+   ]
+  },
+  {
+   "h": "Él <b>se defiende</b>",
+   "voz": "Míster Bist dice que lo cuidaron con reglas súper estrictas. Y el dinero fue para el parque del Coliseo.",
+   "emoji": [
+    "😇",
+    "📋",
+    "🏛️"
+   ],
+   "sv": "MrBeast dice que lo cuidaron con reglas súper estrictas. Y el dinero fue para el parque del Coliseo."
+  },
+  {
+   "h": "La final: <b>13 de enero</b>",
+   "voz": "La final sale el trece de enero, y ahí vamos a ver si valió la pena tanto pleito.",
+   "emoji": [
+    "🏁",
+    "👀"
+   ],
+   "sv": "La final sale el 13 de enero, y ahí vamos a ver si valió la pena tanto pleito."
+  },
+  {
+   "h": "¿Está bien o <b>se pasó?</b>",
+   "voz": "Ahora imagínate que lo hicieran en las pirámides de Teotihuacán. ¿Tú los dejas, o no? Te leo en los comentarios."
+  }
+ ]
+}

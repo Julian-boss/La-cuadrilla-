@@ -1,0 +1,94 @@
+{
+ "tema": "seso",
+ "rapido": true,
+ "voz": "st1",
+ "vel": 1.17,
+ "bpm": 128,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "Doomsday: ¿tan mala como dicen? 😱 (sin spoilers)",
+ "texto": "Ponle calificación del 1 al 10, SIN spoilers 👇 #avengersdoomsday #marvel #doomsday #avengers #cine",
+ "fondo": "doom",
+ "escenas": [
+  {
+   "h": "Los críticos <b>la odiaron</b>",
+   "voz": "Los críticos la odiaron.",
+   "emoji": "👎"
+  },
+  {
+   "h": "Y rompió <b>todo</b>",
+   "voz": "Y aun así, rompió el récord.",
+   "emoji": "💥"
+  },
+  {
+   "h": "¿Qué pasa con <b>Doomsday?</b>",
+   "voz": "¿Qué está pasando con Doomsday? Te cuento, sin spoilers.",
+   "emoji": [
+    "🤨",
+    "🤫"
+   ]
+  },
+  {
+   "h": "de los críticos",
+   "voz": "A ver. A los críticos, nomás a cuatro de cada diez les gustó. Es la calificación más baja de todas las películas de Marvel Studios.",
+   "emoji": [
+    "🍅",
+    "📉"
+   ],
+   "num": "40%"
+  },
+  {
+   "h": "del público",
+   "voz": "Pero al público, a más de ocho de cada diez. ¡El doble!",
+   "emoji": [
+    "🍿",
+    "🙌"
+   ],
+   "num": "83%",
+   "sv": "Pero al público, a más de 8 de cada 10. ¡El doble!"
+  },
+  {
+   "h": "Récord en <b>Estados Unidos</b>",
+   "voz": "Y en taquilla, una locura. Trescientos sesenta y cinco millones de dólares en un fin de semana. ¡Nadie había hecho eso allá!",
+   "emoji": [
+    "💵",
+    "🤯",
+    "🏆"
+   ],
+   "sv": "Y en taquilla, una locura. 365 millones de dólares en un fin de semana. ¡Nadie había hecho eso allá!"
+  },
+  {
+   "h": "Pobre <b>Spider-Man</b>",
+   "voz": "¿Y a quién le quitó el récord? A Spider-Man, que lo acababa de romper este mismo año. Ni lo pudo presumir.",
+   "emoji": [
+    "🕷️",
+    "😭"
+   ]
+  },
+  {
+   "h": "de personas en <b>México</b>",
+   "voz": "¿Y México? Agárrate. Cinco millones de personas fueron a verla en un solo fin de semana.",
+   "emoji": [
+    "🇲🇽",
+    "🎟️",
+    "🍿"
+   ],
+   "num": "5 millones",
+   "sv": "¿Y México? Agárrate. 5 millones de personas fueron a verla en un solo fin de semana."
+  },
+  {
+   "h": "Pero no le ganó a <b>Endgame</b>",
+   "voz": "Eso sí, en el mundo no pudo con Endgame. Esa sigue siendo la reina de los estrenos.",
+   "emoji": [
+    "🌎",
+    "👑"
+   ]
+  },
+  {
+   "h": "¿A quién <b>le crees?</b>",
+   "voz": "Entonces, ¿a quién le crees? ¿A los críticos, o a la gente? Si ya la viste, ponle calificación del uno al diez. ¡Y sin spoilers, no seas gacho!"
+  }
+ ]
+}

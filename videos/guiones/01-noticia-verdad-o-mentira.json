@@ -1,0 +1,93 @@
+{
+ "tema": "seso",
+ "rapido": true,
+ "voz": "st1",
+ "vel": 1.17,
+ "bpm": 128,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "¿Verdad o mentira? Noticias de estos días 🤥",
+ "texto": "¿Cuántas le atinaste? Sin trampa 👇 #verdadomentira #noticias #trivia #retos #sesofrito",
+ "fondo": "noti",
+ "escenas": [
+  {
+   "h": "No te dejes <b>engañar</b>",
+   "voz": "¡Aguas! Aquí te quiero engañar.",
+   "emoji": "🚨"
+  },
+  {
+   "h": "¿Verdad <b>o mentira?</b>",
+   "voz": "Cinco noticias. Unas son reales y otras me las inventé. ¿Las cachas?",
+   "emoji": [
+    "🤥",
+    "🧐"
+   ],
+   "sv": "5 noticias. Unas son reales y otras me las inventé. ¿Las cachas?"
+  },
+  {
+   "tipo": "quiz",
+   "h": "Hormigas que dan <b>primeros auxilios</b>",
+   "op": [
+    "Verdad",
+    "Mentira"
+   ],
+   "ok": 0,
+   "voz": "Hay hormigas que curan a sus heridas en plena batalla.",
+   "voz2": "¡Verdad! Lo acaban de publicar. Las más chiquitas son las enfermeras."
+  },
+  {
+   "tipo": "quiz",
+   "h": "MrBeast <b>compró</b> el Coliseo",
+   "op": [
+    "Verdad",
+    "Mentira"
+   ],
+   "ok": 1,
+   "voz": "Míster Bist compró el Coliseo romano.",
+   "voz2": "¡Mentira! Nomás pagó por grabar ahí. Dos millones de euros, eso sí.",
+   "sv": "MrBeast compró el Coliseo romano.",
+   "sv2": "¡Mentira! Nomás pagó por grabar ahí. 2 millones de euros, eso sí."
+  },
+  {
+   "tipo": "quiz",
+   "h": "300 millones de estrellas <b>en una imagen</b>",
+   "op": [
+    "Verdad",
+    "Mentira"
+   ],
+   "ok": 0,
+   "voz": "La NASA sacó una imagen con trescientos millones de estrellas.",
+   "voz2": "¡Verdad! Es de su telescopio nuevo, el Roman. Y la tomó en menos de un día.",
+   "sv": "La NASA sacó una imagen con 300 millones de estrellas."
+  },
+  {
+   "tipo": "quiz",
+   "h": "Doomsday, el mejor estreno <b>del mundo</b>",
+   "op": [
+    "Verdad",
+    "Mentira"
+   ],
+   "ok": 1,
+   "voz": "Doomsday tuvo el mejor estreno de la historia en todo el mundo.",
+   "voz2": "¡Mentira! Quedó en segundo. La reina sigue siendo Endgame."
+  },
+  {
+   "tipo": "quiz",
+   "h": "Un cáncer que <b>se contagia</b> entre peces",
+   "op": [
+    "Verdad",
+    "Mentira"
+   ],
+   "ok": 0,
+   "voz": "La última, la difícil. Encontraron un cáncer que se contagia entre peces.",
+   "voz2": "¡Verdad! Lo descubrieron este año en bagres. Y tranquilo, no se conoce riesgo para la gente."
+  },
+  {
+   "h": "¿Cuántas <b>le atinaste?</b>",
+   "voz": "¿Cuántas llevas? Si sacaste cinco, eres un genio. Ponlo en los comentarios, ¡y sin hacer trampa!",
+   "sv": "¿Cuántas llevas? Si sacaste 5, eres un genio. Ponlo en los comentarios, ¡y sin hacer trampa!"
+  }
+ ]
+}

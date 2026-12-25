@@ -19,8 +19,16 @@ Revisar siempre la hoja `.png` y el aviso "OJO, texto muy largo".
 - Música y personajes propios; nada copiado de otras cuentas.
 
 ## Voz
-Pon en `VOZ_DIR` una carpeta con la voz (no se guarda aquí porque pesa mucho):
+La voz elegida por el dueño es la 3: `"voz":"st1"` (Supertonic 3, mujer), `"vel":1.17`. La carpeta va en `VOZ_DIR` (no se guarda aquí porque pesa mucho):
 - `pip install --target $VOZ_DIR/py1 "sherpa-onnx<1.13" numpy`
-- Voz: `https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_MX-claude-high.tar.bz2`, extraída en `$VOZ_DIR/x-vits-piper-es_MX-claude-high/`
+- Extraer ahí `https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2`
 
-En el guion: `"voz":"claude-high"` y en cada escena `voz` (lo que dice) y `sv` (subtítulo, si se escribe distinto). `quiz` usa `op`, `ok` y `voz2` (la respuesta). `"navidad":true` pone nieve, gorro y Jingle Bells. Escribir "flaier" y "Yíngel Bels" para que suenen bien.
+En cada escena: `voz` (lo que dice, números con letra) y `sv` (subtítulo, si se escribe distinto). `quiz` usa `op`, `ok` y `voz2` (la respuesta). Para que suene bien: "Míster Bist", "flaier".
+
+## Estilo
+- Hablar coloquial, como amigo contando un chisme. Nada de tono de noticiero.
+- Los primeros 4 segundos son 2 o 3 escenas cortísimas: primero lo más raro, luego la pregunta. Nunca empezar con saludo ni presentación.
+- `"rapido":true`; `emoji` puede ser lista para que cambie dentro de la escena; `num` pone un número gigante (máximo unas 12 letras).
+- Fondos: `"navidad":true`, `"fondo":"doom"` (verde oscuro) o `"fondo":"noti"` (morado).
+- Terminar con una pregunta fácil de contestar en comentarios.
+- Películas: sin spoilers. No usar clips, logos ni voces de famosos.

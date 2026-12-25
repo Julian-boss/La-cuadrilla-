@@ -1,8 +1,84 @@
-{"tema":"seso","navidad":true,"voz":"claude-high","vel":1.0,"bpm":116,"publicar":["TikTok","YouTube"],"titulo":"5 datos de Navidad que suenan a mentira 🎄🤯","texto":"¿Cuál no te la creías? 👇 #navidad #datoscuriosos #sabiasque #curiosidades #sesofrito","escenas":[
-{"h":"5 datos de Navidad <b>increíbles</b>","voz":"Cinco datos de Navidad que suenan a mentira, pero son reales. Y el último pasó en el espacio."},
-{"h":"En Japón cenan <b>pollo KFC</b>","emoji":"🍗","voz":"Número uno. En Japón, muchas familias celebran la Navidad con pollo de Kentucky. Lo apartan con semanas de anticipación. Todo empezó con una campaña en los años setenta."},
-{"h":"Rodolfo nació <b>en una tienda</b>","emoji":"🦌","voz":"Número dos. Rodolfo, el reno de la nariz roja, nació como promoción de una tienda. En mil novecientos treinta y nueve, un empleado escribió su cuento para regalarlo a los clientes.","sv":"Número dos. Rodolfo, el reno de la nariz roja, nació como promoción de una tienda. En 1939, un empleado escribió su cuento para regalarlo a los clientes."},
-{"h":"Suecia se detiene por el <b>Pato Donald</b>","emoji":"🦆","voz":"Número tres. En Suecia, cada veinticuatro de diciembre a las tres de la tarde, millones de personas se sientan a ver al Pato Donald. Llevan haciéndolo más de sesenta años.","sv":"Número tres. En Suecia, cada 24 de diciembre a las 3 de la tarde, millones de personas se sientan a ver al Pato Donald. Llevan haciéndolo más de 60 años."},
-{"h":"Oaxaca y sus <b>rábanos gigantes</b>","emoji":"🏆","voz":"Número cuatro. En Oaxaca, cada veintitrés de diciembre, hacen esculturas con rábanos gigantes y compiten por premios. La tradición viene desde mil ochocientos noventa y siete.","sv":"Número cuatro. En Oaxaca, cada 23 de diciembre, hacen esculturas con rábanos gigantes y compiten por premios. La tradición viene desde 1897."},
-{"h":"La primera canción <b>en el espacio</b>","emoji":"🚀","voz":"Y número cinco. La primera canción que se tocó en el espacio fue Yíngel Bels. En mil novecientos sesenta y cinco, dos astronautas metieron a escondidas una armónica y unos cascabeles. Y antes de tocar, bromearon con que habían visto un ovni.","sv":"Y número cinco. La primera canción que se tocó en el espacio fue Jingle Bells. En 1965, dos astronautas metieron a escondidas una armónica y unos cascabeles. Y antes de tocar, bromearon con que habían visto un ovni."},
-{"h":"¿Cuál <b>no te la creías?</b>","voz":"¿Cuál no te la creías? Escríbelo en los comentarios, y sígueme para que te fría el seso todos los días. ¡Feliz Navidad!"}]}
+{
+ "tema": "seso",
+ "rapido": true,
+ "voz": "st1",
+ "vel": 1.17,
+ "bpm": 128,
+ "publicar": [
+  "TikTok",
+  "YouTube"
+ ],
+ "titulo": "5 datos de Navidad que suenan a mentira 🎄🤯",
+ "texto": "¿Cuál no te la creías? 👇 #navidad #datoscuriosos #sabiasque #curiosidades #sesofrito",
+ "navidad": true,
+ "escenas": [
+  {
+   "h": "Esta canción sonó <b>en el espacio</b>",
+   "voz": "¿Sabías que Jingle Bells se tocó en el espacio?",
+   "emoji": "🚀"
+  },
+  {
+   "h": "5 datos de Navidad <b>increíbles</b>",
+   "voz": "Aquí van cinco datos de Navidad que suenan a mentira, ¡pero son neta!",
+   "emoji": [
+    "🎄",
+    "🤯"
+   ],
+   "sv": "Aquí van 5 datos de Navidad que suenan a mentira, ¡pero son neta!"
+  },
+  {
+   "h": "Japón y su <b>pollo frito</b>",
+   "voz": "Uno. En Japón, muchísimas familias cenan pollo de Kentucky en Navidad. ¡Y lo apartan semanas antes! Como si fueran boletos para un concierto.",
+   "emoji": [
+    "🍗",
+    "🇯🇵",
+    "🎟️"
+   ],
+   "sv": "1. En Japón, muchísimas familias cenan pollo de Kentucky en Navidad. ¡Y lo apartan semanas antes! Como si fueran boletos para un concierto."
+  },
+  {
+   "h": "Rodolfo era <b>publicidad</b>",
+   "voz": "Dos. ¿Te acuerdas de Rodolfo, el reno? Pues era publicidad. Una tienda mandó escribir su cuento en mil novecientos treinta y nueve, para regalarlo a los clientes.",
+   "emoji": [
+    "🦌",
+    "🛍️",
+    "📖"
+   ],
+   "sv": "2. ¿Te acuerdas de Rodolfo, el reno? Pues era publicidad. Una tienda mandó escribir su cuento en 1939, para regalarlo a los clientes."
+  },
+  {
+   "h": "Suecia y el <b>Pato Donald</b>",
+   "voz": "Tres. En Suecia, cada veinticuatro de diciembre, a las tres en punto, se paran todos a ver al Pato Donald. Llevan más de sesenta años así. ¡Son millones!",
+   "emoji": [
+    "🇸🇪",
+    "🦆",
+    "📺"
+   ],
+   "sv": "3. En Suecia, cada 24 de diciembre, a las 3 en punto, se paran a ver al Pato Donald. Llevan más de 60 años así. ¡Son millones!"
+  },
+  {
+   "h": "Oaxaca y sus <b>rábanos</b>",
+   "voz": "Cuatro. En Oaxaca hacen esculturas ¡con rábanos! Gigantes. Hay concurso y toda la cosa, desde mil ochocientos noventa y siete.",
+   "emoji": [
+    "🇲🇽",
+    "🎨",
+    "🏆"
+   ],
+   "sv": "4. En Oaxaca hacen esculturas ¡con rábanos! Gigantes. Hay concurso y toda la cosa, desde 1897."
+  },
+  {
+   "h": "La broma <b>del ovni</b>",
+   "voz": "Y cinco. Dos astronautas metieron a escondidas una armónica y unos cascabeles. Dijeron que habían visto un ovni, ¡y se soltaron tocando Jingle Bells! Fue la primera canción en el espacio.",
+   "emoji": [
+    "👨‍🚀",
+    "🛸",
+    "🔔"
+   ],
+   "sv": "Y 5. Dos astronautas metieron a escondidas una armónica y unos cascabeles. Dijeron que habían visto un ovni, ¡y se soltaron tocando Jingle Bells! Fue la primera canción en el espacio."
+  },
+  {
+   "h": "¿Cuál <b>no te la creías?</b>",
+   "voz": "¿Cuál no te la creías? Cuéntame en los comentarios. ¡Y feliz Navidad!"
+  }
+ ]
+}
