@@ -10,28 +10,28 @@ tono=3
 t: 0=<b>5 fechas</b> para vender | Guárdalas=<b>Guárdalas</b> 📌
 c: esp:dorado tar texto:2027|#ffc914@0,3 mono:duena@0,0*.85/salta lluvia:confeti
 - Uno. 6 de enero: Reyes. Rosca, juguetes, chocolate.
-t: 6=1. <b>Reyes</b> 👑
+t: 0=1. <b>Reyes</b> 👑
 s: DISEÑO DE MUESTRA
-c: esp:morado tar calendario:ENERO,6,2027@-1.18,2.6*.6 arte:rosca@.72,1.95*.86>Reyes!der
+c: esp:morado tar calendario:ENERO,6,2027@-1.18,2.6*.6 arte:rosca@.72,1.95*.86>0.1!der
 - Dos. 2 de febrero: la Candelaria. ¿A quién le salió el muñeco?
-t: Candelaria=2. <b>Candelaria</b> 🫔
+t: 0=2. <b>Candelaria</b> 🫔
 s: DISEÑO DE MUESTRA
-c: esp:naranja tar calendario:FEBRERO,2,2027@-1.18,2.6*.6 arte:tamal@.72,1.95*.86>Candelaria!der
+c: esp:naranja tar calendario:FEBRERO,2,2027@-1.18,2.6*.6 arte:tamal@.72,1.95*.86>0.1!der
 - Ya sabes: a ese le tocan los tamales.
-t: tamales=Le tocan los <b>tamales</b> 😂
-c: esp:verde tar mono:chavo@0/sorpresa e:🫔@-1.3,2.6*.8>tamales~flota e:🫔@1.3,2.6*.8>tamales~flota e:👶@0,3.4*.6
+t: 0=Le tocan los <b>tamales</b> 😂
+c: esp:verde tar mono:chavo@0/sorpresa e:🫔@-1.3,2.6*.8>ese~flota e:🫔@1.3,2.6*.8>ese~flota e:👶@0,3.4*.6
 - Tres. 14 de febrero. Flores, cenas, peinados. Y cae en domingo.
-t: 14=3. <b>San Valentín</b> ❤️ | domingo=¡Cae en <b>domingo</b>!
+t: 0=3. <b>San Valentín</b> ❤️ | domingo=¡Cae en <b>domingo</b>!
 s: DISEÑO DE MUESTRA
-c: esp:rosa tar calendario:FEBRERO,14,2027@-1.18,2.6*.6 arte:valentin@.72,1.95*.86>Flores!der e:❤️@-1.18,.9*.8~late
+c: esp:rosa tar calendario:FEBRERO,14,2027@-1.18,2.6*.6 arte:valentin@.72,1.95*.86>0.1!der e:❤️@-1.18,.9*.8~late
 - Cuatro. 30 de abril: Día del Niño.
-t: Niño=4. <b>Día del Niño</b> 🍦
+t: 0=4. <b>Día del Niño</b> 🍦
 s: DISEÑO DE MUESTRA
-c: esp:turquesa tar calendario:ABRIL,30,2027@-1.18,2.6*.6 arte:nino@.72,1.95*.86>Día!der
+c: esp:turquesa tar calendario:ABRIL,30,2027@-1.18,2.6*.6 arte:nino@.72,1.95*.86>0.1!der
 - Cinco. 10 de mayo. Ese ni te lo explico.
-t: mayo=5. <b>10 de mayo</b> 💐
+t: 0=5. <b>10 de mayo</b> 💐
 s: DISEÑO DE MUESTRA
-c: esp:rojo tar calendario:MAYO,10,2027@-1.18,2.6*.6 arte:mama@.72,1.95*.86>mayo!der
+c: esp:rojo tar calendario:MAYO,10,2027@-1.18,2.6*.6 arte:mama@.72,1.95*.86>0.1!der
 - El truco: avisa una semana antes. No el mero día.
 t: truco=El <b>truco</b> 🤫 | semana=<b>1 semana</b> antes
 c: esp:azul tar mono:dueno@-.9/habla reloj:9,0@1,2.3*.85>semana/rapido

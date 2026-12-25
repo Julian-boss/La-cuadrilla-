@@ -10,28 +10,28 @@ tono=1
 t: 0="No sé <i>nada</i> de diseño" | Perfecto=<u>Perfecto</u> 😎
 c: esp:azul tar mono:dueno@-.9/sorpresa mono:duena@.9/cruzado>Perfecto e:❓@-.9,3.5*.6~flota<Perfecto e:😎@.9,3.6*.6>Perfecto~flota
 - Así de fácil pides tu flyer. Mira.
-t: fácil=Así de <b>fácil</b>
-c: esp:morado tar mono:dueno@.95/celular cel:chat-0@-.75,1.95*1.1>flyer!sube
+t: 0=Así de <b>fácil</b>
+c: esp:morado tar mono:dueno@.95/celular cel:chat-0@-.75,1.95*1.1>0!sube
 - Uno: nos mandas mensaje. Hola, vendo pasteles.
 t: mensaje=1. Nos <b>escribes</b>
 s: EJEMPLO
 c: esp:azul tar cel:chat-0@0,1.95*1.2<Hola cel:chat-1@0,1.95*1.2>Hola
 - Te preguntamos qué promo traes, y te decimos el precio antes de empezar.
-t: promo=¿Qué <b>promo</b> traes? | precio=El <b>precio</b>, antes de empezar
+t: 0=¿Qué <b>promo</b> traes? | precio=El <b>precio</b>, antes de empezar
 s: EJEMPLO
-c: esp:azul tar cel:chat-1@0,1.95*1.2<precio cel:chat-2@0,1.95*1.2>precio
+c: esp:azul tar cel:chat-1@0,1.95*1.2<preguntamos cel:chat-promo@0,1.95*1.2>preguntamos<precio cel:chat-2@0,1.95*1.2>precio
 - Dos: te mandamos el diseño, y tú lo revisas.
-t: diseño=2. Tú lo <b>revisas</b> 👀
+t: 0=2. Tú lo <b>revisas</b> 👀
 s: DISEÑO DE MUESTRA
-c: esp:rosa tar arte:pastel@-.7,1.95*.95>diseño!frente mono:duena@1.2,0*.8/piensa
+c: esp:rosa tar arte:pastel@-.7,1.95*.95>0!frente mono:duena@1.2,0*.8/piensa
 - ¿Le cambiamos algo? Nos dices, sin pena.
 t: cambiamos=¿Le <b>cambiamos</b> algo? | pena=Sin <u>pena</u>
 s: DISEÑO DE MUESTRA
 c: esp:rosa tar arte:pastel@-.7,1.95*.95<cambiamos arte:pastel2@-.7,1.95*.95>cambiamos mono:duena@1.2,0*.8/salta
 - Tres: te lo mandamos listo para tus redes, y para imprimir.
-t: listo=3. <u>¡Listo!</u> | imprimir=Y para <b>imprimir</b> 🖨️
+t: 0=3. <u>¡Listo!</u> | imprimir=Y para <b>imprimir</b> 🖨️
 s: DISEÑO DE MUESTRA
-c: esp:verde tar cel:cel-pastel@-.8,1.95*1.05>redes arte:pastel2@1,1.95*.8^-.2>imprimir!der
+c: esp:verde tar cel:cel-pastel@-.8,1.95*1.05>0!sube arte:pastel2@1,1.95*.8^-.2>redes!der
 - Todo por WhatsApp. Sin vueltas.
 t: 0=Todo por <u>WhatsApp</u>
 c: esp:verde tar mono:dueno@0/salta e:💬@-1.3,2.8*.8~flota e:✅@1.3,2.8*.8>vueltas

@@ -16,9 +16,9 @@ c: esp:dorado tar gente:5@0,0/camina e:🧸@-1.3,3*.7>juguetes e:🍫@0,3.3*.7>c
 t: Calladito=<i>Calladito</i> 🤫
 c: cielo:noche piso:calle ciudad mono:dueno@0/triste e:🤫@1.2,3*.8>Calladito
 - No necesitas gran cosa. Un flyer que diga tres cosas.
-t: tres=<b>3</b> cosas
+t: 0=Con un <b>flyer</b> basta | tres=<b>3</b> cosas
 s: DISEÑO DE MUESTRA
-c: esp:morado tar capa:rosca-1@0,1.95*1.05>flyer!frente capa:rosca-6@0,1.95,.3*1.05 letrero:1|#e0263c@0,2.75,.4*.75>tres letrero:2|#e0263c@0,1.95,.4*.75>cosas letrero:3|#e0263c@0,1.15,.4*.75>cosas
+c: esp:morado tar capa:rosca-1@0,1.95*1.05>0!frente capa:rosca-6@0,1.95,.3*1.05 letrero:1|#e0263c@0,2.75,.4*.75>flyer letrero:2|#e0263c@0,1.95,.4*.75>diga letrero:3|#e0263c@0,1.15,.4*.75>tres
 - Qué vendes. Cuánto cuesta. Y cómo te lo piden.
 t: Qué=1. <b>Qué</b> vendes | Cuánto=2. <b>Cuánto</b> cuesta | cómo=3. <b>Cómo</b> pedirlo
 s: DISEÑO DE MUESTRA
