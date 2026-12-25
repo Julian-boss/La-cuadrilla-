@@ -1,0 +1,45 @@
+titulo=5 fechas de 2027 para vender más 📌 Guárdalas
+texto=¿Cuál es la buena para tu negocio? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#negocios #emprendedores #2027 #ventas #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=3
+
+- ¡Cinco fechas para vender en 2027! Guárdalas.
+t: 0=<b>5 fechas</b> para vender | Guárdalas=<b>Guárdalas</b> 📌
+c: esp:dorado tar texto:2027|#ffc914@0,3 mono:duena@0,0*.85/salta lluvia:confeti
+- Uno. 6 de enero: Reyes. Rosca, juguetes, chocolate.
+t: 6=1. <b>Reyes</b> 👑
+s: DISEÑO DE MUESTRA
+c: esp:morado tar calendario:ENERO,6,2027@-1.18,2.6*.6 arte:rosca@.72,1.95*.86>Reyes!der
+- Dos. 2 de febrero: la Candelaria. ¿A quién le salió el muñeco?
+t: Candelaria=2. <b>Candelaria</b> 🫔
+s: DISEÑO DE MUESTRA
+c: esp:naranja tar calendario:FEBRERO,2,2027@-1.18,2.6*.6 arte:tamal@.72,1.95*.86>Candelaria!der
+- Ya sabes: a ese le tocan los tamales.
+t: tamales=Le tocan los <b>tamales</b> 😂
+c: esp:verde tar mono:chavo@0/sorpresa e:🫔@-1.3,2.6*.8>tamales~flota e:🫔@1.3,2.6*.8>tamales~flota e:👶@0,3.4*.6
+- Tres. 14 de febrero. Flores, cenas, peinados. Y cae en domingo.
+t: 14=3. <b>San Valentín</b> ❤️ | domingo=¡Cae en <b>domingo</b>!
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar calendario:FEBRERO,14,2027@-1.18,2.6*.6 arte:valentin@.72,1.95*.86>Flores!der e:❤️@-1.18,.9*.8~late
+- Cuatro. 30 de abril: Día del Niño.
+t: Niño=4. <b>Día del Niño</b> 🍦
+s: DISEÑO DE MUESTRA
+c: esp:turquesa tar calendario:ABRIL,30,2027@-1.18,2.6*.6 arte:nino@.72,1.95*.86>Día!der
+- Cinco. 10 de mayo. Ese ni te lo explico.
+t: mayo=5. <b>10 de mayo</b> 💐
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar calendario:MAYO,10,2027@-1.18,2.6*.6 arte:mama@.72,1.95*.86>mayo!der
+- El truco: avisa una semana antes. No el mero día.
+t: truco=El <b>truco</b> 🤫 | semana=<b>1 semana</b> antes
+c: esp:azul tar mono:dueno@-.9/habla reloj:9,0@1,2.3*.85>semana/rapido
+- ¿Cuál es la buena para tu negocio? Comenta.
+t: 0=¿<b>Cuál</b> es la tuya? 👇
+c: esp:morado tar gente:5@0,0/piensa e:💬@0,3.3*.9>Comenta~late
+- Y si quieres tu flyer listo a tiempo, mándanos un WhatsApp.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1

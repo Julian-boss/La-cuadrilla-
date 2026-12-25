@@ -1,0 +1,43 @@
+titulo=Dime qué vendes y te digo qué poner en tu flyer 👇
+texto=Comenta qué vendes y te damos una idea 💡 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#negocios #emprendedores #flyer #ideas #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=2
+
+- ¡Dime qué vendes, y te digo qué poner en tu flyer!
+t: 0=¿<b>Qué vendes</b>? 👇
+c: esp:morado tar mono:duena@0/senala e:🌮@-1.35,3.1*.65~flota e:💅@0,3.5*.65~flota e:✂️@1.35,3.1*.65~flota
+- ¿Tacos? El taco bien grande, y la promo del día.
+t: 0=<b>Tacos</b> 🌮
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:taco@0,1.95*1.02!frente~mece
+- ¿Uñas? Tu mejor diseño, y cómo hacen cita.
+t: 0=<b>Uñas</b> 💅
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar arte:unasB@0,1.95*1.02!der~mece
+- ¿Barbería? Corte más barba, precio y horario.
+t: 0=<b>Barbería</b> 💈
+s: DISEÑO DE MUESTRA
+c: esp:azul tar arte:barber@0,1.95*1.02!izq~mece
+- ¿Ropa? Una prenda, un precio. No todo el perchero.
+t: 0=<b>Ropa</b> 👕 | perchero=No todo el <i>perchero</i>
+s: DISEÑO DE MUESTRA
+c: esp:turquesa tar arte:ropa@0,1.95*1.02!frente~mece
+- ¿Pasteles? La rebanada, que se vea el relleno.
+t: 0=<b>Pasteles</b> 🍰
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar arte:pastel@0,1.95*1.02!der~mece
+- ¿Abarrotes? Tres ofertas, y si llevas a domicilio, dilo.
+t: 0=<b>Abarrotes</b> 🛒
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:abarrotes@0,1.95*1.02!izq~mece
+- ¿El tuyo no salió? Comenta qué vendes, y te damos una idea.
+t: Comenta=<b>Comenta</b> qué vendes 💡
+c: esp:dorado tar gente:5@0,0/habla e:💡@0,3.3*1>idea~late
+- Y si lo quieres ya hecho, mándanos un WhatsApp.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1

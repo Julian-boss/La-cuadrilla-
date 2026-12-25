@@ -1,0 +1,49 @@
+titulo=Así armamos un flyer que da hambre 🌮🔥
+texto=¿Se te antojó? Dinos qué vendes 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#flyer #diseño #tacos #negocios #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=4
+
+- ¡Mira cómo se arma un flyer que da hambre!
+t: 0=Un flyer que <b>da hambre</b>
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:taco@0,1.95*1.02!frente~mece sacude>hambre
+- Primero, el fondo. Oscuro, para que la comida brille.
+t: fondo=1. El <b>fondo</b>
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02>fondo!frente
+- Luego, lo que vendes. Grandote. Que se antoje.
+t: vendes=2. <b>Lo que vendes</b> 🌮
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02 capa:taco-2@0,1.95,.12*1.02>vendes!cae sacude>Grandote
+- La promo. Una sola, y que se lea desde la banqueta.
+t: promo=3. <b>Una</b> promo
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02 capa:taco-2@0,1.95,.12*1.02 capa:taco-3@0,1.95,.26*1.02>promo!frente sacude>promo
+- Tu nombre arriba, para que sepan de quién es.
+t: nombre=4. Tu <b>nombre</b>
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02 capa:taco-2@0,1.95,.12*1.02 capa:taco-3@0,1.95,.26*1.02 capa:taco-4@0,1.95,.2*1.02>nombre!cae
+- Tu número abajo, bien claro.
+t: número=5. Tu <b>número</b> 📞
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02 capa:taco-2@0,1.95,.12*1.02 capa:taco-3@0,1.95,.26*1.02 capa:taco-4@0,1.95,.2*1.02 capa:taco-5@0,1.95,.2*1.02>número!sube
+- Y la salsita: unos adornos.
+t: salsita=6. La <b>salsita</b> 🌶️
+s: DISEÑO DE MUESTRA
+c: esp:azul tar capa:taco-1@0,1.95*1.02 capa:taco-2@0,1.95,.12*1.02 capa:taco-3@0,1.95,.26*1.02 capa:taco-4@0,1.95,.2*1.02 capa:taco-5@0,1.95,.2*1.02 capa:taco-6@0,1.95,.32*1.02>salsita!cae
+- Listo. ¿Se te antojó? De eso se trata.
+t: Listo=<u>¡Listo!</u> ✨ | antojó=¿Se te <b>antojó</b>? 🤤
+s: DISEÑO DE MUESTRA
+c: esp:dorado tar arte:taco@-.75,2.2*.95^.15~mece mono:chavo@1.2,0,.3*.8/salta>antojó mono:chavo@1.2,0,.3*.8/sorpresa<antojó lluvia:confeti
+- Ahora imagínate el de tu negocio.
+t: tu=El de <b>tu negocio</b>
+s: DISEÑO DE MUESTRA
+c: esp:morado tar arte:barber@-1.06,1.95*.7^.15 arte:pastel@.9,1.95*.7^-.15 arte:unasB@0,1.95,.7*.85>tu!frente
+- Dinos qué vendes, y lo platicamos por WhatsApp.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1

@@ -1,0 +1,46 @@
+titulo=¿A o B? Tienes 3 segundos 🍔
+texto=¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#negocios #emprendedores #marketing #chihuahua #redessociales
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=1
+
+- ¿A o B? Tienes tres segundos.
+t: 0=¿<b>A</b> o <b>B</b>? ⏱️
+s: DISEÑO DE MUESTRA
+c: esp:morado tar arte:burgerA@-1.06,1.95*.72 arte:burgerB@.88,1.95*.72 letrero:A|#2563eb@-1.06,3.55,.2*.62 letrero:B|#2563eb@.88,3.55,.2*.62
+e: tic .5 +1.2
+- Misma hamburguesa, y mismo precio.
+t: 0=<b>Misma</b> hamburguesa | precio=<b>Mismo</b> precio
+c: esp:azul tar e:🍔@-1,2*1.3~mece e:🍔@1,2*1.3~mece letrero:=|#1d2433@0,2,.3*.9>mismo
+- Escogiste la B, ¿verdad? Yo también.
+t: B=¿La <b>B</b>? 😏
+s: DISEÑO DE MUESTRA
+c: esp:verde tar arte:burgerB@.75,1.95*.95~mece mono:seso@-1.25,0,.4*.8/senala
+- Y ni la probaste. Decidiste con los ojos.
+t: ojos=Con los <b>ojos</b> 👀
+c: esp:rosa tar e:🍔@1.2,2.9*.8<ojos~flota mono:chavo@0/piensa<ojos mono:chavo@0/sorpresa>ojos e:👀@0,3.2*1.1>ojos~late
+- Va otra. Uñas. ¿A o B?
+t: 0=Ronda <b>2</b> 💅
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar arte:unasA@-1.06,1.95*.72>otra!izq arte:unasB@.88,1.95*.72>otra!der letrero:A|#be185d@-1.06,3.55,.2*.62>Uñas letrero:B|#be185d@.88,3.55,.2*.62>Uñas
+e: tic .7 +.8
+- Otra vez la B. ¿Ya viste?
+t: B=Otra vez la <b>B</b>
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar arte:unasA@-1.06,1.95*.72<B!izq arte:unasB@.88,1.95*.72<B arte:unasB@0,1.95*1.05>B lluvia:confeti
+- Pues eso mismo hace tu cliente contigo. Diario.
+t: cliente=Tu <b>cliente</b> hace lo mismo
+c: cielo:dia piso:calle ciudad mono:chava@-.8/celular mono:chavo@.8/celular
+- Entonces dime: ¿tu negocio hoy es la A, o la B?
+t: negocio=¿<b>A</b> o <b>B</b>? 👇
+c: esp:dorado tar mono:dueno@0/piensa letrero:A|#c41e2b@-1.35,3*.9>A letrero:B|#12805a@1.35,3*.9>B
+- Si es la A, no te agüites. Te echamos la mano.
+t: 0=No te <b>agüites</b> 🤝
+c: esp:azul tar mono:dueno@-.8/triste<echamos mono:dueno@-.8/salta>echamos mono:duena@.8/habla e:🤝@0,3.3*.9>echamos
+- Mándanos un WhatsApp.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1

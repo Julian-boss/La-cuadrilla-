@@ -1,0 +1,54 @@
+titulo=3 errores que espantan a tus clientes 🚫 (el 3 es el peor)
+texto=¿Cuál tiene tu flyer? Sé honesto 👇 Guárdalo para tu próxima promo. Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#flyer #negocios #emprendedores #marketing #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=2
+
+- ¡Este flyer está espantando a tus clientes!
+t: 0=Este flyer <i>espanta</i>
+s: EJEMPLO
+c: esp:morado tar arte:malo0@0,1.95*1.05~tiembla sacude>espantando
+- Y seguro has visto uno igualito. Ven, lo arreglamos.
+t: arreglamos=Lo <b>arreglamos</b> 🛠️
+s: EJEMPLO
+c: esp:azul tar arte:malo0@.72,1.95*.8^-.2 mono:dueno@-1.2,0*.9/senala
+- Error uno: le metiste todo. Parece contrato.
+t: 0=Error <b>1</b> | todo=Demasiado <i>texto</i>
+s: EJEMPLO
+c: esp:rojo tar arte:malo0@0,1.95~crece:1.12 cruz@0,1.95,.4*.9>contrato
+e: error contrato
+- Una sola promo. La buena.
+t: 0=<u>Una</u> sola promo ✅
+s: EJEMPLO
+c: esp:verde tar arte:malo0@0,1.95<sola arte:malo1@0,1.95>sola
+- Error dos: siete colores y cuatro letras distintas.
+t: 0=Error <b>2</b> | siete=<b>7</b> colores 🤡
+s: EJEMPLO
+c: esp:rojo tar arte:malo1@0,1.95~crece:1.12 cruz@0,1.95,.4*.9>distintas
+e: error distintas
+- Escoge dos colores, y ya. ¿Ves?
+t: 0=<u>2</u> colores ✅
+s: DISEÑO DE MUESTRA
+c: esp:verde tar arte:malo1@0,1.95<ya arte:malo2@0,1.95>ya!frente
+- Error tres, el peor: ¿y el teléfono?
+t: 0=Error <b>3</b> | teléfono=¿Y el <i>teléfono</i>?
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:malo2@0,1.95~crece:1.08 lupa@.7,1.2,.6*.55>teléfono~flota
+- Grandote, hasta abajo. Que te encuentren rápido.
+t: 0=<u>Grandote</u> ✅
+s: DISEÑO DE MUESTRA
+c: esp:verde tar arte:malo2@0,1.95<abajo arte:taco@0,1.95>abajo!frente sacude>abajo
+- Ahora sí. ¿A cuál le haces caso?
+t: cuál=¿A <b>cuál</b>?
+s: DISEÑO DE MUESTRA
+c: esp:azul tar arte:malo0@-1.08,1.95*.72^.12 arte:taco@.88,1.95*.72^-.12>sí!der e:✅@.88,3.55,.3*.55>caso e:❌@-1.08,3.55,.3*.55>caso
+- Guárdalo. Y si te da flojera, nosotros te lo hacemos.
+t: Guárdalo=<b>Guárdalo</b> 📌 | nosotros=O te lo <b>hacemos</b>
+c: esp:dorado tar mono:duena@-.8/habla mono:dueno@.8/salta>nosotros e:📌@0,3.4*.8<nosotros
+- Mándanos un WhatsApp y cotizamos.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1

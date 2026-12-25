@@ -68,3 +68,11 @@ Pasos:
 
 Si sale "OJO, muy corto" hay que agregar escenas: si no, mete pausas y se oye lento.
 Personajes siempre genéricos, nunca la cara de una persona real.
+
+## Videos para conseguir clientes de La Cuadrilla Digital (`dNN-tema.txt`)
+Mismo formato .txt, con `sello=LA CUADRILLA DIGITAL`, `min=0` y `musica=alegre`. Duran de 20 a 30 segundos: una sola idea, gancho en la primera frase y al final el WhatsApp.
+- Diseños de muestra en `m3d/arte.js`: `arte:` (taco, rosca, tamal, valentin, nino, mama, barber, pastel, ropa, abarrotes, burgerA/B, unasA/B, malo0/1/2, logo-taco, logo-barber, logo-malo, lona), `capa:taco-1` a `taco-6` y `capa:rosca-1` a `rosca-6` (el mismo flyer por partes, para armarlo en cámara) y `cel:` (cel-taco, cel-pastel, perfil-malo, perfil-bueno, chat-malo, chat-bueno, chat-0/1/2).
+- Otras piezas: `numero` (letrero con el WhatsApp), `puesto:TACOS`, personajes `duena` y `dueno`.
+- Los negocios, precios y chats son inventados: en esas escenas va `s: DISEÑO DE MUESTRA` o `s: EJEMPLO`. No inventar clientes, reseñas ni resultados.
+- Solo ofrecer lo que dice `digital.html`: flyers, logo y redes, con precio dicho antes de empezar. Nada de servicios para casa o carro.
+- Iconos de `m3d/ico/`: Fluent Emoji de Microsoft (licencia MIT). Letra Pacifico: licencia OFL.

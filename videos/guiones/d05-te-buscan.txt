@@ -1,0 +1,44 @@
+titulo=Una clienta te buscó en Instagram… y se fue 😬
+texto=Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+tags=#negocios #instagram #estetica #emprendedoras #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=2
+
+- ¡Una clienta te buscó en Instagram... y se fue!
+t: 0=Te <b>buscó</b> | fue=Y se <i>fue</i> 😬
+c: esp:rosa tar e:🔍@-1.25,3.1*.8~flota e:💸@1.2,3.1*.95<fue!der~flota mono:chava@0/celular<fue mono:chava@0/camina^1.57>fue~ve:4,0,0:fue:1
+- ¿Qué vio? Mira nada más.
+t: vio=¿<b>Qué vio</b>?
+s: EJEMPLO
+c: esp:negro tar cel:perfil-malo@0,1.95*1.2>vio!sube
+- Foto borrosa. Última publicación, hace dos años.
+t: borrosa=Foto <i>borrosa</i> | años=Hace <i>2 años</i> 🕸️
+s: EJEMPLO
+c: esp:negro tar cel:perfil-malo@-.75,1.95*1.1^.25 e:🕸️@1.1,3*1>años mono:abuela@1.15,0*.75/piensa
+- ¿Precios? No hay. ¿Horario? Tampoco.
+t: Precios=Precios <i>❌</i> | Horario=Horario <i>❌</i>
+c: esp:rojo tar mono:chava@0,0*.9/triste letrero:PRECIOS|#4b5563@-1,3.2*.62 letrero:HORARIO|#4b5563@1,3.2*.62>Horario cruz@-1,3.2,.3*.4>hay cruz@1,3.2,.3*.4>Tampoco
+- Pensó: de seguro ya cerraron. Y se fue con otra.
+t: cerraron="Ya <i>cerraron</i>"
+c: cielo:tarde piso:calle ciudad letrero:¿CERRADO?|#6b7280@0,3.1*.85>cerraron!cae mono:chava@-.6,0,.4*.9/piensa~ve:4,0,.4:fue:.9
+- Ahora mírala así.
+t: 0=Ahora <b>así</b> ✨
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar cel:perfil-bueno@0,1.95*1.2>0.15!sube~mece lluvia:confeti
+- Portada bonita, logo, precios, y botón para hacer cita.
+t: Portada=✅ <b>Portada</b> | logo=✅ <b>Logo</b> | precios=✅ <b>Precios</b> | cita=✅ <b>Cita</b>
+s: DISEÑO DE MUESTRA
+c: esp:rosa tar cel:perfil-bueno@-.7,1.95*1.15^.2 mono:duena@1.15,0*.8/salta
+- Es la misma estética. Pero aquí sí dan ganas de entrar.
+t: ganas=Dan <b>ganas</b> 💇‍♀️
+c: esp:morado tar mono:chava@-.9/salta>ganas mono:chava@-.9/quieto<ganas mono:duena@.9/saluda e:💖@0,3.2*.9>ganas~late
+- Búscate ahorita. A ver qué ve tu cliente.
+t: Búscate=<b>Búscate</b> ahorita 🔎
+c: esp:azul tar mono:dueno@.9/celular lupa@-.8,2.3*.9~mece
+- Y si te dio penita, te lo arreglamos. Mándanos un WhatsApp.
+t: 0=Mándanos <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:duena@-.95,0*.85/saluda mono:dueno@.95,0*.85/habla e:📲@0,.95,.9*.7~mece
+s: LA CUADRILLA DIGITAL
+cola: 1.1
