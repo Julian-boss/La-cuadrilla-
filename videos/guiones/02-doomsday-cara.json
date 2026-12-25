@@ -109,7 +109,8 @@
    "actor": {
     "voz": "st6",
     "vel": 1.0,
-    "tono": 0.84
+    "tono": 0.84,
+    "volumen": 1.05
    },
    "titulos": [
     [
@@ -119,13 +120,8 @@
    ],
    "efectos": [
     [
-     "viento",
-     0,
-     1
-    ],
-    [
      "golpe",
-     0.72
+     0.93
     ]
    ],
    "sv": "Tú conociste a un Stark. Yo enterré a miles."
