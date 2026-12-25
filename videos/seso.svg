@@ -1,0 +1,10 @@
+<svg class=pj viewBox="0 0 560 640"><g stroke="#241236" stroke-width=10 stroke-linejoin=round stroke-linecap=round>
+<path d="M470 500h150" stroke-width=44 /><path d="M470 500h150" stroke="#5B3A7A" stroke-width=26 />
+<ellipse cx=280 cy=500 rx=235 ry=80 fill="#241236"/><ellipse cx=280 cy=485 rx=205 ry=58 fill="#5B3A7A"/>
+<path d="M95 480q-30-60 60-50q50-40 120-25q90-30 140 20q80 0 55 50q-20 55-190 55t-185-50z" fill="#fff"/>
+<g id=bi><path d="M110 360q-70 10-80 80" fill=none stroke-width=24 /><circle cx=30 cy=440 r=26 fill="#FF8FB8"/></g>
+<g id=bd><path d="M450 360q70-20 75-105" fill=none stroke-width=24 /><circle cx=525 cy=250 r=30 fill="#FF8FB8"/></g>
+<path d="M280 130c-40-45-115-25-120 25-55 0-80 60-50 100-40 40-20 105 30 112 10 55 80 70 140 45 60 25 130 10 140-45 50-7 70-72 30-112 30-40 5-100-50-100-5-50-80-70-120-25z" fill="#FF8FB8"/>
+<path d="M280 130v90M180 190q45-10 50 30M120 262q40-15 60 15M380 190q-45-10-50 30M440 262q-40-15-60 15" fill=none stroke="#D9558A"/></g>
+<g id=ojos><ellipse cx=220 cy=300 rx=42 ry=48 fill="#fff" stroke="#241236" stroke-width=8 /><ellipse cx=340 cy=300 rx=42 ry=48 fill="#fff" stroke="#241236" stroke-width=8 /><circle cx=230 cy=305 r=19 fill="#241236"/><circle cx=330 cy=305 r=19 fill="#241236"/><circle cx=237 cy=297 r=6 fill="#fff"/><circle cx=337 cy=297 r=6 fill="#fff"/></g>
+<path id=boca transform="translate(0 -65)" fill="#241236" stroke="#241236" stroke-width=8 stroke-linejoin=round /></svg>

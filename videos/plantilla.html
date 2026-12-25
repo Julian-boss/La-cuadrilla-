@@ -1,0 +1,34 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:A;src:url(fuentes/anton.ttf)}@font-face{font-family:B;src:url(fuentes/archivo-black.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:var(--f);color:var(--t)}
+.digital{--f:#0A1A3A;--t:#F5F8FD;--a:#3D95FF;--d:#12254D;--n:#0A1A3A}.seso{--f:#FFD23F;--t:#241236;--a:#D81E5B;--d:#FFE27A;--n:#fff}
+/* Zona segura: nada importante a la derecha de x=960 ni abajo de y=1540 (ahí van los botones de TikTok) */
+.s{position:absolute;inset:0}.x{position:absolute;left:80px;right:130px;text-align:center}
+.h{font:128px/1.12 A;text-transform:uppercase}.p{font:50px/1.28 B;margin-top:30px}.h b{color:var(--a);font-weight:400}
+.e{font-size:250px;line-height:1.15;position:absolute;left:80px;right:130px;text-align:center}
+.disco{position:absolute;width:1150px;height:1150px;border-radius:50%;background:var(--d);left:-50px;top:640px}
+.vs{position:absolute;left:80px;right:130px;height:440px;border-radius:44px;display:flex;align-items:center;gap:30px;padding:36px;font:76px/1.12 A;text-transform:uppercase;color:#fff}.vs i{font:normal 180px/1 B;flex:none}
+.card{position:absolute;left:215px;top:560px;width:600px;height:800px;border:14px solid #fff;border-radius:36px;overflow:hidden}.card img{width:100%;height:100%;object-fit:cover}.card u{position:absolute;inset:0 0 auto;background:#0A1A3Aee;color:#fff;font:32px B;padding:16px;text-align:center;text-decoration:none}
+.bt{display:inline-block;background:var(--a);color:var(--n);border-radius:36px;padding:24px 48px;font:82px/1.2 A;margin-top:40px}
+#barra{position:absolute;left:0;top:0;height:16px;background:var(--a)}.pj{position:absolute;left:0;top:0;width:560px;height:640px;transform-origin:50% 100%;overflow:visible}
+</style><body><div id=v></div><div id=barra></div><div id=m></div><script>
+const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),out=x=>1-(1-cl(x))**3,back=x=>{x=cl(x);return 1+2.7*(x-1)**3+1.7*(x-1)**2};
+let G,T;
+window.cargar=async(g,svg)=>{G=g;document.body.className=g.tema;$('m').innerHTML=svg;T=[0];g.escenas.forEach(e=>T.push(T.at(-1)+e.dur));
+$('v').innerHTML=g.escenas.map(e=>`<div class=s><div class=disco></div>${
+e.tipo=='versus'?`<div class="x h an" style="top:170px;font-size:100px">${e.h}</div><div class="vs an" style="top:400px;background:#D81E5B"><i>${e.a[0]}</i><span>${e.a[1]}</span></div><div class="vs an" style="top:900px;background:#5B2EBF"><i>${e.b[0]}</i><span>${e.b[1]}</span></div><div class=cta style="position:absolute;left:375px;top:785px;width:170px;height:170px;border-radius:50%;background:#241236;color:#FFD23F;font:104px/166px A;text-align:center"></div>`
+:`<div class="x an" style="top:${e.emoji?170:200}px"><div class=h>${e.h}</div>${e.sub?`<div class=p>${e.sub}</div>`:''}${e.boton?`<div class=bt>${e.boton}</div>`:''}</div>${e.emoji?`<div class="e an" style="top:760px">${e.emoji}</div>`:''}${e.img?`<div class=card><img src="../fotos/${e.img}"><u>Diseño de muestra</u></div>`:''}`}</div>`).join('');
+await Promise.all([document.fonts.load('20px A'),document.fonts.load('20px B'),...[...document.images].map(i=>i.decode())]);
+return {dur:T.at(-1),cortes:T,desborde:[...document.querySelectorAll('.x')].filter(x=>x.getBoundingClientRect().bottom>(x.parentNode.querySelector('.card')?575:x.parentNode.querySelector('.vs')?400:x.parentNode.querySelector('.e')?790:1010)||x.scrollWidth>x.clientWidth+2).map(x=>x.innerText).concat([...document.querySelectorAll('.vs')].filter(x=>x.scrollWidth>x.clientWidth+2||x.scrollHeight>444).map(x=>x.innerText))}};
+const pos=e=>e.tipo=='versus'?[560,1390,.6]:e.img?[-10,1080,.75]:e.emoji?[190,940,.9]:[190,910,1.08];
+window.dibujar=t=>{const N=G.escenas.length;let n=0;while(n<N-1&&t>=T[n+1])n++;const u=t-T[n],e=G.escenas[n];
+[...$('v').children].forEach((s,i)=>s.style.display=i==n?'block':'none');const s=$('v').children[n];
+s.querySelectorAll('.an').forEach((x,i)=>{const k=n==0?1:out((u-i*.12)/.35);x.style.opacity=k;x.style.transform=x.classList.contains('e')?`scale(${1+.05*Math.sin(u*5)}) rotate(${Math.sin(u*3)*5}deg)`:`translateY(${(1-k)*60}px)`});
+const c=s.querySelector('.card');if(c)c.style.transform=`translateY(${(1-back(u/.5))*1200}px) rotate(${2+Math.sin(u*1.6)}deg)`;
+const r=s.querySelector('.cta');if(r)r.textContent=Math.max(1,Math.ceil(e.dur-u));
+$('barra').style.width=100*t/T[N]+'%';const p=pos(e),q=n?pos(G.escenas[n-1]):p,a=out(u/.45),g=p.map((v,i)=>q[i]+(v-q[i])*a),j=n?Math.sin(Math.PI*cl(u/.45))*120:0,k=1+.025*Math.sin(t*8);
+document.querySelector('.pj').style.transform=`translate(${g[0]}px,${g[1]-j}px) rotate(${Math.sin(t*3)*2.5}deg) scale(${g[2]/k},${g[2]*k})`;
+$('bd').setAttribute('transform',`rotate(${Math.sin(t*9)*14} 440 365)`);$('bi').setAttribute('transform',`rotate(${Math.sin(t*4)*8} 120 365)`);
+const y=G.tema=='seso'?300:345,b=(t%2.3)<.13?.1:1;$('ojos').setAttribute('transform',`translate(0 ${y*(1-b)}) scale(1 ${b})`);
+const o=446+18+34*Math.abs(Math.sin(t*10));$('boca').setAttribute('d',`M236 432Q280 446 324 432Q318 ${o} 280 ${o}Q242 ${o} 236 432z`)}
+</script>
