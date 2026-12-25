@@ -8,7 +8,7 @@ for(const g of gs){const G=JSON.parse(fs.readFileSync(g)),id=path.basename(g,'.j
 fs.rmSync(f,{recursive:true,force:true});fs.mkdirSync(f);
 if(G.voz){ // la duración de cada escena sale de la voz
 const txt=[];G.escenas.forEach(e=>{txt.push(e.voz);if(e.voz2)txt.push(e.voz2)});const V=process.env.VOZ_DIR;if(!V)throw Error('Falta VOZ_DIR (ver LEEME.md)');
-const pre=path.join(f,'voz');const r=spawnSync('python3',[__dirname+'/voz.py',V,pre],{input:JSON.stringify({voz:G.voz,vel:G.vel,textos:txt}),encoding:'utf8'});if(r.status)throw Error(r.stderr);
+const pre=path.join(f,'voz');const r=spawnSync('python3',[__dirname+'/voz.py',V,pre],{input:JSON.stringify({voz:G.voz,vel:G.vel,sin_pausas:G.sin_pausas,textos:txt}),encoding:'utf8'});if(r.status)throw Error(r.stderr);
 const d=JSON.parse(r.stdout.trim().split('\n').pop());let k=0,T=0;
 const partes=(s,a,l)=>{const w=s.split(' '),q=[];let c='';for(const x of w){if(c&&(c+' '+x).length>(G.rapido?18:24)){q.push(c);c=x}else c=c?c+' '+x:x;if(/[.!?]$/.test(x)){q.push(c);c=''}}if(c)q.push(c);const n=q.join('').length;let z=a;return q.map(x=>{const y=z+l*x.length/n,o=[z,y,x];z=y;return o})};
 for(const e of G.escenas){const a=G.rapido?.06:.3;voces.push([pre+k+'.wav',T+a]);e.hablas=[[a,a+d[k]]];e.subs=partes(e.sv||e.voz,a,d[k]);let fin=a+d[k++];

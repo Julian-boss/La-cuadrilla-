@@ -1,8 +1,8 @@
 {
  "tema": "seso",
  "rapido": true,
- "voz": "st1",
- "vel": 1.17,
+ "voz": "st5",
+ "vel": 1.27,
  "bpm": 128,
  "publicar": [
   "TikTok",
@@ -83,5 +83,6 @@
    "h": "¿Cuál te <b>sorprendió más?</b>",
    "voz": "¿Cuál no te sabías? Dime el número en los comentarios. Y sígueme, que mañana te frío el seso otra vez."
   }
- ]
+ ],
+ "sin_pausas": true
 }
