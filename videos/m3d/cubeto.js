@@ -1,5 +1,5 @@
 // Cubeto, la mascota de La Cuadrilla (el mismo de cubeto.svg) en 3D. Se mueve con las mismas poses que mono().
-import {THREE,mat,luz,M,G,esf,cap,cil,toro,caja,texto3} from './motor.js';
+import {THREE,mat,luz,M,G,esf,cap,cil,toro,caja,texto3,capa} from './motor.js';
 const AZ='#1f7bff',MA='#12254D',NO='#0A1A3A',BL='#f5f8fd';
 export const cubeto=(o={})=>{const A=mat(AZ,{roughness:.32}),W=mat(BL,{roughness:.35}),N=mat('#0f2350',{roughness:.95,envMapIntensity:.25}),K=mat(NO,{roughness:.25});
  const R=y=>.64+.24*y/1.5,lat=(y0,y1,d,m)=>M(new THREE.CylinderGeometry(R(y1)+d,R(y0)+d,y1-y0,56,1,true),m,[0,(y0+y1)/2,0]);
@@ -19,9 +19,9 @@ export const cubeto=(o={})=>{const A=mat(AZ,{roughness:.32}),W=mat(BL,{roughness
  // brazos y piernas
  const br=x=>{const co=G(M(cap(.075,.3),W,[0,-.2,0]),M(cil(.12,.12,.09,28),W,[0,-.4,0]),M(esf(.185,28),A,[0,-.55,0],null,[1,1.05,.9]),M(cap(.062,.1),A,[-x*.13,-.47,.1],[.5,0,x*.6])),s=G(M(esf(.12),W),M(cap(.075,.32),W,[0,-.21,0]));co.position.y=-.42;s.add(co);s.position.set(x*.8,1.38,0);s.co=co;return s},bi=br(-1),bd=br(1);
  const pi=x=>{const s=G(M(cap(.08,.3),W,[0,-.14,0]),M(esf(.2),A,[0,-.37,.08],null,[.95,.62,1.4]),M(cil(.2,.2,.05,32),W,[0,-.47,.08],null,[.95,1,1.4]));s.position.set(x*.32,.5,0);return s},pI=pi(-1),pD=pi(1);
- const t=G(cu,bi,bd),g=G(t,pI,pD);Object.assign(g,{cabeza:cu,bi,bd,pI,pD,oi,od});
- g.pose=({i=[0,.12,.15],d=[0,.12,.15],hab=.12,cejas=0,ojos=1,cab=[0,0,0],T=0,pies=0,mira=0,guino=0})=>{const f=q=>Math.max(q,.22);bi.rotation.set(-i[0],0,-f(i[1]));bi.co.rotation.set(-i[2],0,i[3]||0);bd.rotation.set(-d[0],0,f(d[1]));bd.co.rotation.set(-d[2],0,-(d[3]||0));
+ const t=G(cu,bi,bd),g=G(t,pI,pD);if(o.capa){const m=mat(o.capa,{roughness:.6});g.capa=capa(o.capa,2.15,2.1);g.capa.position.set(0,.84,-.9);t.add(g.capa,M(toro(.86,.06),m,[0,1.84,0],[1.5708,0,0]),...[-1,1].map(x=>M(esf(.1),m,[x*.5,1.84,.74])))}Object.assign(g,{cabeza:cu,torso:t,gorra:go,bi,bd,pI,pD,oi,od});
+ g.pose=({i=[0,.12,.15],d=[0,.12,.15],hab=.12,cejas=0,ojos=1,cab=[0,0,0],T=0,pies=0,mira=0,guino=0,viento=1})=>{const f=q=>Math.max(q,.22);bi.rotation.set(-i[0],0,-f(i[1]));bi.co.rotation.set(-i[2],0,i[3]||0);bd.rotation.set(-d[0],0,f(d[1]));bd.co.rotation.set(-d[2],0,-(d[3]||0));
   const ab=hab>.14,tr=cejas<-.4&&cab[0]>.2;const oo=ojos>1.15||cejas>.05||cejas<-.38;boca.visible=ab&&oo;risa.visible=ab&&!oo;risa.scale.set(1.06-.12*hab,.35+hab*.95,1);cie.visible=!!guino;od.visible=!guino;son.visible=!ab;boca.scale.set(1.05-.3*hab,.25+hab*.85,1);son.rotation.z=tr?1.5708-1.1:-1.5708-1.1;son.position.y=tr?.5:.72;
   const pa=(T*.31+(o.sem||0))%1<.035?.08:1;oi.scale.set(1+(ojos-1)*.5,ojos*pa,1);od.scale.set(1+(ojos-1)*.5,ojos*pa,1);for(const e of[oi,od])e.children.slice(2).forEach(k=>{k.position.x0??=k.position.x;k.position.x=k.position.x0+mira*.05});
   ci.rotation.z=1.5708-cejas;cd.rotation.z=1.5708+cejas;ci.position.y=cd.position.y=1.33+.05*(ojos-1)*2;
-  t.rotation.set(cab[0]*.45+.015*Math.sin(T*2.1),cab[1]*.6+.03*Math.sin(T*1.3),cab[2]*.7+.02*Math.sin(T*1.9));cu.scale.set(1,1+.012*Math.sin(T*3),1);pI.rotation.x=pies;pD.rotation.x=-pies};g.pose({});return g};
+  t.rotation.set(cab[0]*.45+.015*Math.sin(T*2.1),cab[1]*.6+.03*Math.sin(T*1.3),cab[2]*.7+.02*Math.sin(T*1.9));cu.scale.set(1,1+.012*Math.sin(T*3),1);pI.rotation.x=pies;pD.rotation.x=-pies;g.capa&&g.capa.mover(T,viento)};g.pose({});return g};

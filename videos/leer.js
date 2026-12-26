@@ -1,5 +1,6 @@
 // Lee un guion .json o .txt. En el .txt: datos "clave=valor" y luego escenas que empiezan con "- frase".
 //   t: palabra=Título | palabra=Título    n: 0>500;suf= millones;en=palabra    c: piezas    s: sello    e: golpe palabra
+//   a: voz=st9;vel=1.02;pausas=1 (otra voz para esa frase; tono, volumen y fx son opcionales)    g: st1,1.1,.05 | st6,.95,.1 (voces extra encima: voz, tono, retraso)    antes: .4 (segundos de pura imagen antes de hablar)    e: con @1.2 el golpe cae en ese segundo de la escena
 // Los números y los nombres en inglés se convierten solos a cómo se dicen; {lo que se ve|lo que se dice} para casos especiales.
 const fs=require('fs');
 const U='cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split(' '),D='x x x treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split(' '),C='x ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split(' ');
@@ -10,6 +11,8 @@ const pe=x=>x.length+2+(/[.?!…]$/.test(x)?3:/[,:]$/.test(x)?1.5:0);
 const decir=q=>{const t=q.replace(re,m=>{if(m[0]==='{')return m;if(DIC[m])return`{${m}|${DIC[m]}}`;let n=m.replace(/[$%,]/g,'');const [a,b]=n.split('.');return`{${m}|${num(+a)}${b?' punto '+num(+b):''}${m.endsWith('%')?' por ciento':''}${m[0]==='$'?' pesos':''}}`}),sv=[],voz=[],pesos=[];
  for(const k of t.match(/(?:\{[^}]*\}|[^\s{])+/g)){const v=k.replace(/\{([^|}]*)\|([^}]*)\}/g,'$1').split(' '),d=k.replace(/\{([^|}]*)\|([^}]*)\}/g,'$2');voz.push(d);const p=d.split(' ').reduce((s,x)=>s+pe(x),0),n=v.reduce((s,x)=>s+x.length,0);v.forEach(x=>{sv.push(x);pesos.push(p*x.length/n)})}
  return{voz:voz.join(' '),sv:sv.join(' '),pesos}};
+// voz de tráiler: sin retumbe, con presencia y un poquito de cuarto
+const NARRA='highpass=f=75,equalizer=f=180:t=q:w=1.2:g=2,equalizer=f=3000:t=q:w=1:g=6,acompressor=threshold=.12:ratio=3.5:attack=4:release=120:makeup=2,aecho=.95:.3:55:.12,alimiter=limit=.97';
 const nk=x=>isNaN(+x)?x:+x,nw=x=>/^(0|0?\.\d+)$/.test(x)?+x:x; // fracción de la escena (0 a 1) o palabra
 module.exports=f=>{const t=fs.readFileSync(f,'utf8');if(f.endsWith('.json'))return JSON.parse(t);
  const G={motor:'m3d',escenario:'libre',voz:'st5',vel:1.17,sin_pausas:true,fps:24,min:62,sello:'SESO FRITO',color:'#FFC914',escenas:[]};let e;
@@ -19,6 +22,6 @@ module.exports=f=>{const t=fs.readFileSync(f,'utf8');if(f.endsWith('.json'))retu
   if(k==='t')e.titulos=v.split(' | ').map(x=>{const i=x.indexOf('=');return i<0||x.slice(0,i).includes('<')?[0,x]:[nw(x.slice(0,i)),x.slice(i+1)]});
   else if(k==='n'){const [r,...o]=v.split(';'),[a,b]=r.split('>').map(Number);e.num={de:a,a:b};for(const x of o){const i=x.indexOf('=');e.num[x.slice(0,i)]=(x.startsWith('en=')?nw:nk)(x.slice(i+1))}e.efectos.push(['tic',e.num.en??0,'+'+(e.num.dur||1.3)*.8])}
   else if(k==='c'){e.cosas=v.trim().split(/\s+/);let n=0;for(const c of e.cosas){const w=/>([^<~!@*^\/]+)/.exec(c);if(w&&w[1]!=='0'){if(c.startsWith('sacude'))e.efectos.push(['golpe',nw(w[1])]);else if(n++<3)e.efectos.push(['pop',nw(w[1])])}}}
-  else if(k==='s')e.sello=v;else if(k==='cola')e.cola=+v;else if(k==='e')for(const x of v.split(' | ')){const [a,...b]=x.split(' ');e.efectos.push([a,...b.map(nw)])}
+  else if(k==='s')e.sello=v;else if(k==='cola')e.cola=+v;else if(k==='antes')e.antes=+v;else if(k==='a'){const o={};for(const x of v.split(';')){const i=x.indexOf('=');o[x.slice(0,i)]=nk(x.slice(i+1))}e.actor={voz:o.voz||G.voz,vel:o.vel||G.vel,sin_pausas:!o.pausas};e.efx={tono:o.tono,volumen:o.volumen,fx:o.fx==='N'?NARRA:o.fx}}else if(k==='g')e.coro=v.split(' | ').map(x=>{const [voz,tono,ret,vol]=x.split(',');return{voz,tono:+tono||1,ret:+ret||0,vol:+vol||.6}});else if(k==='e')for(const x of v.split(' | ')){const [a,...b]=x.split(' ');e.efectos.push([a,...b.map(nw)])}
   else throw Error('no conozco '+k)}
  return G};

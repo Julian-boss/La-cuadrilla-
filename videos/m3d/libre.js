@@ -136,3 +136,4 @@ export default async guion=>{await carga();if(guion.escenas.some(e=>(e.cosas||[]
     if(a==='ve'){const f=w3===undefined?0:cu(nw(w3)),k=ss(0,1,(u-f)/(+dd||.9)),D=b.split(',').map(Number);for(const[i,j]of[[0,'x'],[1,'y'],[2,'z']])h.position[j]+=(D[i]-h.p0[i])*k}}
    h.scale.setScalar(Math.max(.001,h.s0*s));h.rotation.set(h.rx||0,ry,rz);o.position.set(0,0,0);o.rotation.set(t==='huracan'?.9:0,0,0);
    if(t==='mono'){const q=POSE[c.ps](o,T,boca);o.pose({T,...q});if(o.cabeza.f)o.cabeza.f.forEach((b,i)=>{b.position.set((i-2)*.16,.72+.1*azar(i+Math.floor(T*18)),.05);b.scale.setScalar(.45+.4*azar(i*3+Math.floor(T*20)))});if(o.cola)o.cola.rotation.z=.5*Math.sin(T*6)}else o.anda&&o.anda(T,c.ps,o.f0,Math.max(0,d),e.dur-Math.max(0,t0),boca)}}}})};
+export {persona,GEN,TIPO,POSE,COSA,emoji};

@@ -79,3 +79,12 @@ Mismo formato .txt, con `sello=LA CUADRILLA DIGITAL`, `min=0` y `musica=alegre`.
 - Habla en primera persona ("yo te hago el flyer"). Los guiones con él son `eNN-tema.txt`.
 - `node videos/publicaciones.js SALIDA [filtro]` hace las publicaciones de 1080x1350 y `foto-de-perfil.png`. Textos y diseños están en ese archivo. Dejar 34 px libres a los lados: Instagram los recorta en el perfil.
 - Después correr `node videos/textos.js SALIDA`.
+
+## Videos "de película" (`cine=1`): los más vistosos, para llegar a gente nueva
+Ejemplo: `guiones/e04-flyersaurio.txt` (tráiler de monstruos donde el flyer feo cobra vida). Tardan unos 15 minutos en generarse.
+- En el encabezado: `cine=1` (pantalla de `m3d/cine3d.html`: movimiento suave, brillo, niebla), `escenario=flyersaurio` (escenas propias en `m3d/flyersaurio.js`, una función por frase, en orden) y `musica=trailer` (`cine/trailer.py`: música y efectos en estéreo, y mezcla que siempre deja la voz por encima).
+- Líneas nuevas del guion: `a: voz=st9;vel=1.08;pausas=1;tono=.95;fx=N` (otra voz para esa frase; `fx=N` es el narrador de cine), `g: st0,1.05,.03,.4 | st6,...` (más voces encima: voz, tono, retraso, volumen), `antes: .3` (imagen antes de hablar), `cola:` puede ser negativa en la última frase.
+- `e:` acepta segundos de la escena con `@`: `rugido @.02 | pisada @.42`. `tema_X @0` cambia la música desde ahí: `persecucion`, `tension`, `suspenso`, `silencio`, `heroe`, `pelea`, `feliz`, `titulo`, `cta`, `terror`. Efectos: cada función `f_...` de `cine/trailer.py`.
+- Piezas para reusar: `m3d/calle.js` (la colonia, con clima `miedo`, `noche` o `feliz`; trocas y lomito), `m3d/monstruo.js` (Flyersaurio; `arte(base,otro,avance)` lo repinta), `cubeto({capa:'#FFC914'})` y el diseño `cuadrilla` de `m3d/arte.js` (nuestro anuncio con el WhatsApp).
+- Cuando un diseño feo es la burla, usar nombres que no se confundan con un negocio de verdad: `cambiaTexto([['El Güero','El Ejemplo']])`.
+- Sin luces que parpadeen rápido: a algunas personas les hacen daño.
