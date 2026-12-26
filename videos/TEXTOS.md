@@ -28,6 +28,22 @@ Dos negocios venden lo mismo… ¿por qué uno sí está lleno? 👀
 #negocio #emprendedores #flyer #chihuahua #añonuevo
 ```
 
+**t02-gta-vs-minecraft.mp4**
+
+```
+GTA 6 le está robando jugadores a Minecraft 😳
+¿Team GTA o Team Minecraft? No hay respuestas incorrectas (sí hay) 👇
+#minecraft #gta6 #fortnite #roblox #gaming
+```
+
+**t12-uvas.mp4**
+
+```
+El 31 te vas a meter DEBAJO DE LA MESA 🍇
+Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
+#añonuevo #12uvas #rituales #mexico #2027
+```
+
 ## sábado, 26 de diciembre
 
 **t01-gta-record.mp4**
@@ -38,12 +54,12 @@ Del 1 al 10, ¿valió la pena esperar 13 años? 🎮👇
 #gta6 #gaming #videojuegos #gamer #sabiasque
 ```
 
-**v05-torre-eiffel.mp4**
+**t09-pelis-2027.mp4**
 
 ```
-Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
-¿A ti te han querido estafar? Cuéntame 👇
-#historia #estafa #paris #sabiasque #curiosidades
+9 pelis de 2027 que te van a dejar SIN LANA 🍿
+Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
+#peliculas #cine #2027 #avengers #shrek5
 ```
 
 **d06-reyes.mp4** (La Cuadrilla Digital)
@@ -56,20 +72,20 @@ Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
 
 ## domingo, 27 de diciembre
 
+**t10-backrooms.mp4**
+
+```
+A los 16 subió un video. A los 20 rompió Hollywood 🟨
+Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
+#backrooms #cine #terror #a24 #creadores
+```
+
 **t04-farmear-aura.mp4**
 
 ```
 ¿Cuánta aura tienes? Así empezó la tendencia 🗿
 Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
 #farmearaura #aura #tendencia #mexico #viral
-```
-
-**v10-te-enganan.mp4**
-
-```
-Ese botón NO HACE NADA (y lo aprietas diario) 🔘
-¿Qué otra cosa te engaña diario? Suéltala 👇
-#sabiasque #datoscuriosos #curiosidades #psicologia #trucos
 ```
 
 **d01-tacos.mp4** (La Cuadrilla Digital)
@@ -82,20 +98,20 @@ Los mejores tacos de la colonia… y nadie lo sabe 🌮
 
 ## lunes, 28 de diciembre
 
+**t03-concierto-fortnite.mp4**
+
+```
+19 MILLONES de personas en el mismo concierto 🎤
+¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
+#fortnite #drake #concierto #gaming #musica
+```
+
 **t05-therians.mp4**
 
 ```
 ¿Qué es un therian? Te lo explico sin burlas 🐺
 ¿Qué animal serías tú? 👇 Con respeto, siempre.
 #therian #quadrobics #sabiasque #tendencia #respeto
-```
-
-**v01-sol-desaparece.mp4**
-
-```
-¿Y si el Sol DESAPARECE ahorita? (parte 2) ☀️
-¿Qué harías en tus últimos 8 minutos de luz? 👇
-#espacio #sol #quepasariasi #ciencia #sabiasque
 ```
 
 **d07-fechas.mp4** (La Cuadrilla Digital)
@@ -108,12 +124,12 @@ Los mejores tacos de la colonia… y nadie lo sabe 🌮
 
 ## martes, 29 de diciembre
 
-**t12-uvas.mp4**
+**t07-mrbeast-500.mp4**
 
 ```
-El 31 te vas a meter DEBAJO DE LA MESA 🍇
-Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
-#añonuevo #12uvas #rituales #mexico #2027
+1 de cada 16 personas del MUNDO sigue este canal 🤯
+Si fueras famoso, ¿de qué sería tu canal? 👇
+#mrbeast #youtube #creadores #sabiasque #record
 ```
 
 **v03-pulpo.mp4**
@@ -142,12 +158,12 @@ Lo MÁS buscado en Google México 2026 🇲🇽 (el #2 no te lo esperas)
 #mexico #google #mundial2026 #tendencias #2026
 ```
 
-**v08-un-minuto.mp4**
+**t11-artemis.mp4**
 
 ```
-Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
-¿Qué dato te voló la cabeza? 👇
-#datoscuriosos #sabiasque #ciencia #curiosidades #mundo
+Nadie en la historia había llegado TAN LEJOS 🌕
+10 días, sin bañarte, con 3 compas. ¿A quién llevas? 👇
+#luna #nasa #artemis #espacio #sabiasque
 ```
 
 **d02-errores.mp4** (La Cuadrilla Digital)
@@ -168,12 +184,12 @@ Pon tu artista #1 del año. Sin mentir 👀👇
 #spotifywrapped #musica #mexico #badbunny #pesopluma
 ```
 
-**v07-lluvia-vidrio.mp4**
+**v10-te-enganan.mp4**
 
 ```
-En este planeta llueve VIDRIO… de lado 🪐
-¿A cuál irías 5 minutos? Vidrio, hierro, ácido o diamantes 👇
-#espacio #planetas #ciencia #sabiasque #universo
+Ese botón NO HACE NADA (y lo aprietas diario) 🔘
+¿Qué otra cosa te engaña diario? Suéltala 👇
+#sabiasque #datoscuriosos #curiosidades #psicologia #trucos
 ```
 
 **d10-que-vendes.mp4** (La Cuadrilla Digital)
@@ -186,12 +202,12 @@ Comenta qué vendes y te damos una idea 💡 Flyers, logos y redes. WhatsApp 614
 
 ## viernes, 1 de enero
 
-**t09-pelis-2027.mp4**
+**v05-torre-eiffel.mp4**
 
 ```
-9 pelis de 2027 que te van a dejar SIN LANA 🍿
-Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
-#peliculas #cine #2027 #avengers #shrek5
+Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
+¿A ti te han querido estafar? Cuéntame 👇
+#historia #estafa #paris #sabiasque #curiosidades
 ```
 
 **v02-hoyo-tierra.mp4**
@@ -212,20 +228,20 @@ Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 816
 
 ## sábado, 2 de enero
 
-**t02-gta-vs-minecraft.mp4**
-
-```
-GTA 6 le está robando jugadores a Minecraft 😳
-¿Team GTA o Team Minecraft? No hay respuestas incorrectas (sí hay) 👇
-#minecraft #gta6 #fortnite #roblox #gaming
-```
-
 **v09-tiburon-viejo.mp4**
 
 ```
 Este tiburón puede ser MÁS VIEJO que México 🦈
 Si vivieras 400 años, ¿qué harías primero? 👇
 #tiburon #oceano #animales #sabiasque #mexico
+```
+
+**v04-guerra-emus.mp4**
+
+```
+Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
+¿A qué animal le perderías tú? 👇
+#historia #sabiasque #australia #emu #datoscuriosos
 ```
 
 **d08-en-vivo.mp4** (La Cuadrilla Digital)
@@ -238,20 +254,20 @@ Así armamos un flyer que da hambre 🌮🔥
 
 ## domingo, 3 de enero
 
-**t03-concierto-fortnite.mp4**
-
-```
-19 MILLONES de personas en el mismo concierto 🎤
-¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
-#fortnite #drake #concierto #gaming #musica
-```
-
 **v06-siete-rayos.mp4**
 
 ```
 Le cayó un rayo 7 VECES y sobrevivió ⚡
 ¿Buena suerte o mala suerte? Tú dime 👇
 #sabiasque #datoscuriosos #historia #increible #rayo
+```
+
+**v08-un-minuto.mp4**
+
+```
+Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
+¿Qué dato te voló la cabeza? 👇
+#datoscuriosos #sabiasque #ciencia #curiosidades #mundo
 ```
 
 **d04-logo.mp4** (La Cuadrilla Digital)
@@ -264,20 +280,20 @@ Haz esta prueba con tu logo AHORITA 🔍
 
 ## lunes, 4 de enero
 
-**t10-backrooms.mp4**
+**v07-lluvia-vidrio.mp4**
 
 ```
-A los 16 subió un video. A los 20 rompió Hollywood 🟨
-Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
-#backrooms #cine #terror #a24 #creadores
+En este planeta llueve VIDRIO… de lado 🪐
+¿A cuál irías 5 minutos? Vidrio, hierro, ácido o diamantes 👇
+#espacio #planetas #ciencia #sabiasque #universo
 ```
 
-**v04-guerra-emus.mp4**
+**v01-sol-desaparece.mp4**
 
 ```
-Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
-¿A qué animal le perderías tú? 👇
-#historia #sabiasque #australia #emu #datoscuriosos
+¿Y si el Sol DESAPARECE ahorita? (parte 2) ☀️
+¿Qué harías en tus últimos 8 minutos de luz? 👇
+#espacio #sol #quepasariasi #ciencia #sabiasque
 ```
 
 **d09-asi-se-pide.mp4** (La Cuadrilla Digital)
@@ -286,24 +302,6 @@ Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
 "Es que no sé nada de diseño" 😅 Así de fácil es pedir tu flyer
 ¿Qué negocio tienes? 👇 Preguntar no cuesta. Flyers, logos y redes. WhatsApp 614 363 8161 📲
 #negocios #emprendedores #flyer #chihuahua #diseño
-```
-
-## martes, 5 de enero
-
-**t07-mrbeast-500.mp4**
-
-```
-1 de cada 16 personas del MUNDO sigue este canal 🤯
-Si fueras famoso, ¿de qué sería tu canal? 👇
-#mrbeast #youtube #creadores #sabiasque #record
-```
-
-**t11-artemis.mp4**
-
-```
-Nadie en la historia había llegado TAN LEJOS 🌕
-10 días, sin bañarte, con 3 compas. ¿A quién llevas? 👇
-#luna #nasa #artemis #espacio #sabiasque
 ```
 
 ## Bios de las cuentas
