@@ -4,12 +4,12 @@ Cada bloque se copia tal cual.
 
 ## sábado, 26 de diciembre
 
-**e01-soy-cubeto.mp4**
+**e04-flyersaurio.mp4**
 
 ```
-Sí, soy una cubeta. Y hago flyers 🪣
-Soy Cubeto, de La Cuadrilla Digital. ¿Tú qué vendes? 👇 WhatsApp 614 363 8161 📲
-#chihuahua #negocios #emprendedores #flyers #logos
+Cubeto contra el Flyersaurio 🦖 (tráiler oficial)
+Etiqueta al que tiene un flyer así 😂👇 ¿El tuyo también espanta? Pídeme precio por WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #flyers #humor
 ```
 
 **p01-soy-cubeto.png**
@@ -42,12 +42,12 @@ WhatsApp 614 363 8161 📲
 
 ## lunes, 28 de diciembre
 
-**e03-el-sobrino.mp4**
+**e01-soy-cubeto.mp4**
 
 ```
-No le encargues el logo a tu sobrino 😭
-Etiqueta al sobrino, con cariño 😂 Logos y flyers por WhatsApp 614 363 8161 📲
-#humor #logo #negocios #emprendedores #chihuahua
+Sí, soy una cubeta. Y hago flyers 🪣
+Soy Cubeto, de La Cuadrilla Digital. ¿Tú qué vendes? 👇 WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #flyers #logos
 ```
 
 **p02-que-hacemos.png**
@@ -61,12 +61,12 @@ WhatsApp 614 363 8161 📲
 
 ## martes, 29 de diciembre
 
-**d01-tacos.mp4**
+**e03-el-sobrino.mp4**
 
 ```
-Los mejores tacos de la colonia… y nadie lo sabe 🌮
-¿Conoces un negocio así? Etiquétalo 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#chihuahua #negocios #emprendedores #tacos #flyer
+No le encargues el logo a tu sobrino 😭
+Etiqueta al sobrino, con cariño 😂 Logos y flyers por WhatsApp 614 363 8161 📲
+#humor #logo #negocios #emprendedores #chihuahua
 ```
 
 **p03-a-o-b.png**
@@ -80,12 +80,12 @@ WhatsApp 614 363 8161 📲
 
 ## miércoles, 30 de diciembre
 
-**e02-precio-inbox.mp4**
+**d01-tacos.mp4**
 
 ```
-¿Tú pones el precio o pones "inbox"? 😬
-Dime la verdad 👇 Si quieres un flyer bien hecho, WhatsApp 614 363 8161 📲
-#negocios #emprendedores #ventas #flyer #chihuahua
+Los mejores tacos de la colonia… y nadie lo sabe 🌮
+¿Conoces un negocio así? Etiquétalo 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #tacos #flyer
 ```
 
 **p07-asi-de-facil.png**
@@ -118,12 +118,12 @@ WhatsApp 614 363 8161 📲
 
 ## viernes, 1 de enero
 
-**d02-errores.mp4**
+**e02-precio-inbox.mp4**
 
 ```
-3 errores que espantan a tus clientes 🚫 (el 3 es el peor)
-¿Cuál tiene tu flyer? Sé honesto 👇 Guárdalo para tu próxima promo. Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#flyer #negocios #emprendedores #marketing #chihuahua
+¿Tú pones el precio o pones "inbox"? 😬
+Dime la verdad 👇 Si quieres un flyer bien hecho, WhatsApp 614 363 8161 📲
+#negocios #emprendedores #ventas #flyer #chihuahua
 ```
 
 **p06-logo.png**
@@ -137,12 +137,12 @@ WhatsApp 614 363 8161 📲
 
 ## sábado, 2 de enero
 
-**d05-te-buscan.mp4**
+**d02-errores.mp4**
 
 ```
-Una clienta te buscó en Instagram… y se fue 😬
-Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#negocios #instagram #estetica #emprendedoras #chihuahua
+3 errores que espantan a tus clientes 🚫 (el 3 es el peor)
+¿Cuál tiene tu flyer? Sé honesto 👇 Guárdalo para tu próxima promo. Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#flyer #negocios #emprendedores #marketing #chihuahua
 ```
 
 **p08-etiqueta.png**
@@ -156,12 +156,12 @@ WhatsApp 614 363 8161 📲
 
 ## domingo, 3 de enero
 
-**d03-a-o-b.mp4**
+**d05-te-buscan.mp4**
 
 ```
-¿A o B? Tienes 3 segundos 🍔
-¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#negocios #emprendedores #marketing #chihuahua #redessociales
+Una clienta te buscó en Instagram… y se fue 😬
+Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #instagram #estetica #emprendedoras #chihuahua
 ```
 
 **p09-cuanto-cuesta.png**
@@ -175,6 +175,16 @@ WhatsApp 614 363 8161 📲
 
 ## lunes, 4 de enero
 
+**d03-a-o-b.mp4**
+
+```
+¿A o B? Tienes 3 segundos 🍔
+¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #marketing #chihuahua #redessociales
+```
+
+## martes, 5 de enero
+
 **d04-logo.mp4**
 
 ```
@@ -183,7 +193,7 @@ Haz esta prueba con tu logo AHORITA 🔍
 #logo #diseño #negocios #emprendedores #chihuahua
 ```
 
-## martes, 5 de enero
+## miércoles, 6 de enero
 
 **d08-en-vivo.mp4**
 
@@ -193,7 +203,7 @@ Así armamos un flyer que da hambre 🌮🔥
 #flyer #diseño #tacos #negocios #chihuahua
 ```
 
-## miércoles, 6 de enero
+## jueves, 7 de enero
 
 **d09-asi-se-pide.mp4**
 
@@ -203,7 +213,7 @@ Así armamos un flyer que da hambre 🌮🔥
 #negocios #emprendedores #flyer #chihuahua #diseño
 ```
 
-## jueves, 7 de enero
+## viernes, 8 de enero
 
 **d10-que-vendes.mp4**
 

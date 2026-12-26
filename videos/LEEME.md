@@ -81,7 +81,7 @@ Mismo formato .txt, con `sello=LA CUADRILLA DIGITAL`, `min=0` y `musica=alegre`.
 - Después correr `node videos/textos.js SALIDA`.
 
 ## Videos "de película" (`cine=1`): los más vistosos, para llegar a gente nueva
-Ejemplo: `guiones/e04-flyersaurio.txt` (tráiler de monstruos donde el flyer feo cobra vida). Tardan unos 15 minutos en generarse.
+Ejemplo: `guiones/e04-flyersaurio.txt` (tráiler de monstruos donde el flyer feo cobra vida). Tardan unos 20 minutos en generarse. Los cuadros quedan en `SALIDA/cuadros-GUION`: para corregir solo unas escenas, agregar al final `escenas=3,7` (los números que da `revisar.js`). Borrar esa carpeta cuando el video ya quedó.
 - En el encabezado: `cine=1` (pantalla de `m3d/cine3d.html`: movimiento suave, brillo, niebla), `escenario=flyersaurio` (escenas propias en `m3d/flyersaurio.js`, una función por frase, en orden) y `musica=trailer` (`cine/trailer.py`: música y efectos en estéreo, y mezcla que siempre deja la voz por encima).
 - Líneas nuevas del guion: `a: voz=st9;vel=1.08;pausas=1;tono=.95;fx=N` (otra voz para esa frase; `fx=N` es el narrador de cine), `g: st0,1.05,.03,.4 | st6,...` (más voces encima: voz, tono, retraso, volumen), `antes: .3` (imagen antes de hablar), `cola:` puede ser negativa en la última frase.
 - `e:` acepta segundos de la escena con `@`: `rugido @.02 | pisada @.42`. `tema_X @0` cambia la música desde ahí: `persecucion`, `tension`, `suspenso`, `silencio`, `heroe`, `pelea`, `feliz`, `titulo`, `cta`, `terror`. Efectos: cada función `f_...` de `cine/trailer.py`.
