@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><script type=importmap>{"imports":{"three":"./three.js"}}</script><style>*{margin:0}canvas{display:block}</style><canvas id=g></canvas><script type=module>
+// Cubeto solo, sin fondo, para fotos y publicaciones. figura({w,h,pose,ry,cam,ve,fov})
+import {THREE,letra} from './motor.js';import {RoomEnvironment} from './RoomEnvironment.js';import {cubeto} from './cubeto.js';
+await letra();const ren=new THREE.WebGLRenderer({canvas:document.getElementById('g'),antialias:true,alpha:true,preserveDrawingBuffer:true});ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFShadowMap;ren.toneMapping=THREE.ACESFilmicToneMapping;ren.toneMappingExposure=1.15;
+const sc=new THREE.Scene;sc.environment=new THREE.PMREMGenerator(ren).fromScene(new RoomEnvironment(),.04).texture;sc.environmentIntensity=.5;
+const k=new THREE.DirectionalLight('#fff4e6',2.6);k.position.set(3,6,7);k.castShadow=true;k.shadow.mapSize.set(2048,2048);Object.assign(k.shadow.camera,{left:-3,right:3,top:4,bottom:-2});k.shadow.bias=-.0006;k.shadow.normalBias=.03;const a=new THREE.DirectionalLight('#9fd0ff',2.4),b=new THREE.DirectionalLight('#ffffff',1.6);a.position.set(-6,3,-4);b.position.set(6,3,-4);const m=cubeto();sc.add(k,a,b,m);
+window.figura=(o)=>{const {w=1000,h=1100,pose={},ry=0,cam=[0,1.7,7.2],ve=[0,1.32,0],fov=30}=o;ren.setSize(w,h,false);const c=new THREE.PerspectiveCamera(fov,w/h,.1,50);c.position.set(...cam);c.lookAt(...ve);m.rotation.y=ry;m.pose({T:.5,...pose});ren.render(sc,c);return ren.domElement.toDataURL('image/png')};window.ok=1;
+</script>

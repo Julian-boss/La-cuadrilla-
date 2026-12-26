@@ -1,0 +1,40 @@
+titulo=Sí, soy una cubeta. Y hago flyers 🪣
+texto=Soy Cubeto, de La Cuadrilla Digital. ¿Tú qué vendes? 👇 WhatsApp 614 363 8161 📲
+tags=#chihuahua #negocios #emprendedores #flyers #logos
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=0
+
+- ¡Sí, soy una cubeta! Y hago flyers.
+t: 0=Sí, soy una <b>cubeta</b> 🪣 | hago=Y hago <b>flyers</b> 😎
+c: esp:azul tar mono:cubeto@0,0*1.3/habla sacude>cubeta
+- Me llamo Cubeto, y trabajo en La Cuadrilla Digital.
+t: 0=Me llamo <b>Cubeto</b> 👋
+c: esp:morado tar lluvia:confeti mono:cubeto@0,0*1.3/saluda
+- ¿Vendes tacos? ¿Pones uñas? ¿Haces pasteles? ¿Cortas el pelo?
+t: 0=¿Vendes <b>tacos</b>? | uñas=¿Pones <b>uñas</b>? | pasteles=¿Haces <b>pasteles</b>? | Cortas=¿Cortas <b>pelo</b>?
+c: esp:rosa tar mono:cubeto@0,0/presenta e:🌮@-1.35,2.7*.75>tacos~flota e:💅@-.5,3.4*.75>uñas~flota e:🍰@.5,3.4*.75>pasteles~flota e:✂️@1.35,2.7*.75>Cortas~flota
+- Yo te hago el flyer.
+t: 0=Tu <b>flyer</b> 🔥
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:taco@.6,2.4*.88>0!der~mece mono:cubeto@-1,0,.8*.66/senala
+- El logo.
+t: 0=Tu <b>logo</b> 💈
+s: DISEÑO DE MUESTRA
+c: esp:dorado tar arte:logo-barber@0,2.35*1.15>0!frente~mece mono:cubeto@-1.05,0,.8*.62/salta
+- Y las imágenes para tus redes.
+t: 0=Y tus <b>redes</b> 📲
+s: DISEÑO DE MUESTRA
+c: esp:turquesa tar cel:cel-pastel@.6,2.1*1.05>0!sube~mece mono:cubeto@-.95,0,.8*.72/presenta
+- ¿Que no sabes nada de diseño? Tranquilo. Para eso estoy yo.
+t: 0=¿No sabes de <i>diseño</i>? | Tranquilo=<b>Para eso</b> estoy yo 😌
+c: esp:morado tar mono:dueno@-.95/triste<Tranquilo mono:dueno@-.95/salta>Tranquilo mono:cubeto@.9/piensa<Tranquilo mono:cubeto@.9/pulgar>Tranquilo
+- Dime qué vendes, y te digo cuánto cuesta antes de empezar.
+t: 0=Dime <b>qué vendes</b> | cuánto=Te digo el precio <u>antes</u>
+c: esp:azul tar mono:duena@-.95/habla mono:cubeto@.9/habla e:💬@0,3.1*.9>vendes<cuánto~flota e:💵@0,3.1*1>cuánto~late
+- Mándame un WhatsApp. Preguntar no cuesta nada.
+t: 0=Mándame <u>WhatsApp</u> | Preguntar=Preguntar <u>no cuesta</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:cubeto@0,0*1/saluda
+s: LA CUADRILLA DIGITAL
+cola: 1.1

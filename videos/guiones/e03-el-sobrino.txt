@@ -1,0 +1,46 @@
+titulo=No le encargues el logo a tu sobrino 😭
+texto=Etiqueta al sobrino, con cariño 😂 Logos y flyers por WhatsApp 614 363 8161 📲
+tags=#humor #logo #negocios #emprendedores #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=3
+
+- ¡No le encargues el logo a tu sobrino!
+t: 0=¡No al <i>sobrino</i>! 😭
+c: esp:rojo tar mono:cubeto@-.9/sorpresa mono:gamer@.95/saluda cruz@.95,1.6,.7*.8>sobrino sacude>sobrino
+- Lunes: sí, tía, al rato te lo hago.
+t: Lunes=<b>Lunes</b> 🗓️ | rato=—Al <b>rato</b>, tía 😎
+s: EJEMPLO
+c: esp:azul tar mono:gamer@.95/celular mono:duena@-.95/habla calendario:LUNES,1@0,3.4*.55
+- Un mes después: ya casi, tía. Ya casi.
+t: 0=<i>Un mes</i> después | casi=—<b>Ya casi</b>, tía 🥲
+s: EJEMPLO
+c: esp:negro tar reloj:3,20@0,3.35*.6/rapido mono:gamer@.95/duerme mono:duena@-.95/triste
+- Y por fin te lo entrega. Es esto.
+t: 0=Por fin… 🥁 | esto=Es <i>esto</i> 💀
+s: DISEÑO DE MUESTRA
+c: esp:morado tar arte:logo-malo@0,2.35*1.25>esto!frente mono:cubeto@0,0*1.2/piensa<esto mono:cubeto@-1.1,0,.9*.62/sorpresa>esto
+- Tres letras distintas, mil colores, y quién sabe qué dice.
+t: letras=<b>3 letras</b> distintas | colores=<b>Mil</b> colores 🌈 | sabe=¿Y <i>qué dice</i>?
+s: DISEÑO DE MUESTRA
+c: esp:rojo tar arte:logo-malo@0,2.3*1.3~crece:1.12 e:🧐@-1.3,.8,.6*.7>sabe~late
+- Tu sobrino es buena onda. Pero lo suyo es el Fortnite.
+t: 0=Es <b>buena onda</b> 🫶 | suyo=Lo suyo es el <b>Fortnite</b> 🎮
+c: esp:turquesa tar mono:gamer@0,0*1.05/baila e:🎮@-1.2,3*.8>Fortnite~flota e:🫶@1.2,3*.8~flota
+- Mira. El mismo negocio, bien hecho.
+t: 0=El <b>mismo</b> negocio | hecho=<u>Bien hecho</u> ✨
+s: DISEÑO DE MUESTRA
+c: esp:dorado tar arte:logo-barber@.35,2.35*1.2>mismo!frente~mece mono:cubeto@-1.1,0,.8*.65/senala
+- Dos colores, y se lee hasta chiquito.
+t: 0=<b>2</b> colores | chiquito=Se lee hasta <u>chiquito</u> 🤏
+s: DISEÑO DE MUESTRA
+c: esp:azul tar arte:logo-barber@-.75,2.35*.85 arte:logo-barber@.7,2.35*.45>lee arte:logo-barber@1.45,2.35*.22>chiquito mono:cubeto@0,0,.6*.65/pulgar
+- Etiqueta al sobrino. Con cariño.
+t: 0=<b>Etiqueta</b> al sobrino 😂 | cariño=Con <b>cariño</b> ❤️
+c: esp:rosa tar mono:cubeto@-.9/senala mono:gamer@.95/saluda lluvia:corazones
+- Y el logo, me lo encargas a mí por WhatsApp.
+t: 0=Tu logo por <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:cubeto@0,0*1/saluda
+s: LA CUADRILLA DIGITAL
+cola: 1.1

@@ -1,11 +1,8 @@
 # Videos diarios
 
-Plan: 31 días, del 25 de diciembre de 2026 al 24 de enero de 2027. Meta del dueño: juntar $5,000 vendiendo flyers, logos, redes y videos.
+**Plan actual (desde el 26 de diciembre de 2026): solo La Cuadrilla Digital.** Seso Frito quedó en pausa porque la monetización por vistas tarda meses; sus guiones se guardan por si se retoma. Meta del dueño: juntar $5,000 vendiendo flyers, logos y redes. No mencionar los servicios de casa ni autos.
 
-- **Seso Frito** (TikTok y YouTube, entretenimiento): 2 videos al día + 1 de los de La Cuadrilla Digital como publicidad.
-- **La Cuadrilla Digital** (Instagram): 3 videos al día hasta conseguir clientes. No mencionar los servicios de casa ni autos.
-
-Son 5 videos distintos al día (2 `seso` + 3 `digital`).
+- Al día: 1 video y 1 publicación, con **Cubeto** como mascota. El calendario está en `DIAS` de `textos.js`.
 
 ## Hacer videos
 `node videos/hacer.js CARPETA videos/guiones/02-seso-tema.json ...`
@@ -76,3 +73,9 @@ Mismo formato .txt, con `sello=LA CUADRILLA DIGITAL`, `min=0` y `musica=alegre`.
 - Los negocios, precios y chats son inventados: en esas escenas va `s: DISEÑO DE MUESTRA` o `s: EJEMPLO`. No inventar clientes, reseñas ni resultados.
 - Solo ofrecer lo que dice `digital.html`: flyers, logo y redes, con precio dicho antes de empezar. Nada de servicios para casa o carro.
 - Iconos de `m3d/ico/`: Fluent Emoji de Microsoft (licencia MIT). Letra Pacifico: licencia OFL.
+
+## Cubeto y las publicaciones
+- `m3d/cubeto.js` es la mascota de `cubeto.svg` en 3D. En un guion se usa como `mono:cubeto` con cualquier pose; las que mejor le quedan: `saluda`, `habla`, `presenta`, `senala`, `pulgar` (guiña), `sorpresa`, `piensa`, `triste`, `salta`. No usar `celular` (le tapa la cara).
+- Habla en primera persona ("yo te hago el flyer"). Los guiones con él son `eNN-tema.txt`.
+- `node videos/publicaciones.js SALIDA [filtro]` hace las publicaciones de 1080x1350 y `foto-de-perfil.png`. Textos y diseños están en ese archivo. Dejar 34 px libres a los lados: Instagram los recorta en el perfil.
+- Después correr `node videos/textos.js SALIDA`.

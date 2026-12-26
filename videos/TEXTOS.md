@@ -1,68 +1,29 @@
-# Textos para subir los videos
+# Textos de La Cuadrilla Digital
 
-Cada bloque se copia tal cual. En YouTube el título va aparte.
-
-## viernes, 25 de diciembre
-
-**02-que-pasaria-sol.mp4**
-
-```
-¿Y si el Sol se apagara ahorita? 🌞💀
-¿Tú qué harías en esos 8 minutos? 👇 Parte 2: ¿y si desaparece?
-#quepasariasi #sabiasque #datoscuriosos #espacio #sesofrito
-```
-
-**02-doomsday-cara.mp4**
-
-```
-¿Por qué Doom tiene la cara de Iron Man? 🤯 (spoilers)
-¿Teoría 1, 2 o 3? 👇 Ojo, spoilers.
-#doomsday #avengersdoomsday #doctordoom #marvel #ironman
-```
-
-**02-digital-dos-negocios.mp4** (La Cuadrilla Digital)
-
-```
-Dos negocios venden lo mismo… ¿por qué uno sí está lleno? 👀
-¿A cuál entrarías tú? 👇 Hacemos tu flyer, tu logo y tus redes. WhatsApp 614 363 8161 📲
-#negocio #emprendedores #flyer #chihuahua #añonuevo
-```
-
-**t02-gta-vs-minecraft.mp4**
-
-```
-GTA 6 le está robando jugadores a Minecraft 😳
-¿Team GTA o Team Minecraft? No hay respuestas incorrectas (sí hay) 👇
-#minecraft #gta6 #fortnite #roblox #gaming
-```
-
-**t12-uvas.mp4**
-
-```
-El 31 te vas a meter DEBAJO DE LA MESA 🍇
-Escribe tu deseo y regresa en un año a ver si se cumplió ✨👇
-#añonuevo #12uvas #rituales #mexico #2027
-```
+Cada bloque se copia tal cual.
 
 ## sábado, 26 de diciembre
 
-**t01-gta-record.mp4**
+**e01-soy-cubeto.mp4**
 
 ```
-GTA 6 ganó en 1 día más que la peli más taquillera de la historia 🤯
-Del 1 al 10, ¿valió la pena esperar 13 años? 🎮👇
-#gta6 #gaming #videojuegos #gamer #sabiasque
+Sí, soy una cubeta. Y hago flyers 🪣
+Soy Cubeto, de La Cuadrilla Digital. ¿Tú qué vendes? 👇 WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #flyers #logos
 ```
 
-**t09-pelis-2027.mp4**
+**p01-soy-cubeto.png**
 
 ```
-9 pelis de 2027 que te van a dejar SIN LANA 🍿
-Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
-#peliculas #cine #2027 #avengers #shrek5
+¡Qué onda! Soy Cubeto 👋
+Trabajo en La Cuadrilla Digital y hago flyers, logos e imágenes para redes. ¿Tú qué vendes? Cuéntame 👇
+WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #flyers #logos
 ```
 
-**d06-reyes.mp4** (La Cuadrilla Digital)
+## domingo, 27 de diciembre
+
+**d06-reyes.mp4**
 
 ```
 ¡Se te va a ir el 6 de enero! 👑 Tu negocio todavía alcanza
@@ -70,25 +31,37 @@ Solo puedes escoger UNA. ¿Cuál? 👇 (Guárdalo, luego se te olvida)
 #reyesmagos #roscadereyes #negocios #emprendedores #chihuahua
 ```
 
-## domingo, 27 de diciembre
-
-**t10-backrooms.mp4**
+**p05-reyes.png**
 
 ```
-A los 16 subió un video. A los 20 rompió Hollywood 🟨
-Apareces en el pasillo amarillo: ¿corres o te quedas quieto? 👇
-#backrooms #cine #terror #a24 #creadores
+El 6 de enero ya casi llega 👑
+Rosca, juguetes, chocolate, ropa… ¿tú qué vendes para Reyes? Que se enteren desde antes.
+WhatsApp 614 363 8161 📲
+#reyesmagos #roscadereyes #negocios #emprendedores #chihuahua
 ```
 
-**t04-farmear-aura.mp4**
+## lunes, 28 de diciembre
+
+**e03-el-sobrino.mp4**
 
 ```
-¿Cuánta aura tienes? Así empezó la tendencia 🗿
-Comenta cuánta aura tienes hoy. Con honestidad, eh 👇
-#farmearaura #aura #tendencia #mexico #viral
+No le encargues el logo a tu sobrino 😭
+Etiqueta al sobrino, con cariño 😂 Logos y flyers por WhatsApp 614 363 8161 📲
+#humor #logo #negocios #emprendedores #chihuahua
 ```
 
-**d01-tacos.mp4** (La Cuadrilla Digital)
+**p02-que-hacemos.png**
+
+```
+Flyer, logo y redes. Todo para que tu negocio se vea bien 🔥
+Dime qué vendes y te digo cuánto cuesta antes de empezar.
+WhatsApp 614 363 8161 📲
+#chihuahua #negocios #flyers #logos #redessociales
+```
+
+## martes, 29 de diciembre
+
+**d01-tacos.mp4**
 
 ```
 Los mejores tacos de la colonia… y nadie lo sabe 🌮
@@ -96,25 +69,37 @@ Los mejores tacos de la colonia… y nadie lo sabe 🌮
 #chihuahua #negocios #emprendedores #tacos #flyer
 ```
 
-## lunes, 28 de diciembre
-
-**t03-concierto-fortnite.mp4**
+**p03-a-o-b.png**
 
 ```
-19 MILLONES de personas en el mismo concierto 🎤
-¿A quién pondrías en el próximo? Etiqueta a tu artista 👇
-#fortnite #drake #concierto #gaming #musica
+¿A o B? 🍔 Sin pensarle
+Es la misma hamburguesa y cuesta lo mismo. ¿Cuál pides? Comenta 👇
+WhatsApp 614 363 8161 📲
+#chihuahua #comida #hamburguesas #negocios #emprendedores
 ```
 
-**t05-therians.mp4**
+## miércoles, 30 de diciembre
+
+**e02-precio-inbox.mp4**
 
 ```
-¿Qué es un therian? Te lo explico sin burlas 🐺
-¿Qué animal serías tú? 👇 Con respeto, siempre.
-#therian #quadrobics #sabiasque #tendencia #respeto
+¿Tú pones el precio o pones "inbox"? 😬
+Dime la verdad 👇 Si quieres un flyer bien hecho, WhatsApp 614 363 8161 📲
+#negocios #emprendedores #ventas #flyer #chihuahua
 ```
 
-**d07-fechas.mp4** (La Cuadrilla Digital)
+**p07-asi-de-facil.png**
+
+```
+Así de fácil pides el tuyo ✌️
+No tienes que saber de diseño. Tú me cuentas qué vendes y yo hago lo demás.
+WhatsApp 614 363 8161 📲
+#chihuahua #negocios #emprendedores #flyers #logos
+```
+
+## jueves, 31 de diciembre
+
+**d07-fechas.mp4**
 
 ```
 5 fechas de 2027 para vender más 📌 Guárdalas
@@ -122,51 +107,18 @@ Los mejores tacos de la colonia… y nadie lo sabe 🌮
 #negocios #emprendedores #2027 #ventas #chihuahua
 ```
 
-## martes, 29 de diciembre
-
-**t07-mrbeast-500.mp4**
+**p04-tres-errores.png**
 
 ```
-1 de cada 16 personas del MUNDO sigue este canal 🤯
-Si fueras famoso, ¿de qué sería tu canal? 👇
-#mrbeast #youtube #creadores #sabiasque #record
+¿Tu flyer tiene uno de estos 3 errores? 👀
+Dime cuál y te digo cómo arreglarlo. Guarda esta publicación para el próximo que hagas 📌
+WhatsApp 614 363 8161 📲
+#flyer #diseño #negocios #emprendedores #chihuahua
 ```
 
-**v03-pulpo.mp4**
+## viernes, 1 de enero
 
-```
-Este animal parece de otro planeta 🐙
-¿Le creerías a un presidente pulpo? 👇
-#pulpo #animales #sabiasque #datoscuriosos #oceano
-```
-
-**d03-a-o-b.mp4** (La Cuadrilla Digital)
-
-```
-¿A o B? Tienes 3 segundos 🍔
-¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#negocios #emprendedores #marketing #chihuahua #redessociales
-```
-
-## miércoles, 30 de diciembre
-
-**t06-google-mexico.mp4**
-
-```
-Lo MÁS buscado en Google México 2026 🇲🇽 (el #2 no te lo esperas)
-¿Qué fue lo último que buscaste? Sin borrar el historial 👀👇
-#mexico #google #mundial2026 #tendencias #2026
-```
-
-**t11-artemis.mp4**
-
-```
-Nadie en la historia había llegado TAN LEJOS 🌕
-10 días, sin bañarte, con 3 compas. ¿A quién llevas? 👇
-#luna #nasa #artemis #espacio #sabiasque
-```
-
-**d02-errores.mp4** (La Cuadrilla Digital)
+**d02-errores.mp4**
 
 ```
 3 errores que espantan a tus clientes 🚫 (el 3 es el peor)
@@ -174,51 +126,18 @@ Nadie en la historia había llegado TAN LEJOS 🌕
 #flyer #negocios #emprendedores #marketing #chihuahua
 ```
 
-## jueves, 31 de diciembre
-
-**t08-wrapped.mp4**
+**p06-logo.png**
 
 ```
-Lo que TODO México escuchó en 2026 🎧
-Pon tu artista #1 del año. Sin mentir 👀👇
-#spotifywrapped #musica #mexico #badbunny #pesopluma
+Es la misma barbería 💈 ¿Cuál se te queda?
+Un buen logo se entiende hasta chiquito. ¿Cómo se ve el tuyo? Mándamelo y te digo la neta.
+WhatsApp 614 363 8161 📲
+#logo #barberia #diseño #negocios #chihuahua
 ```
 
-**v10-te-enganan.mp4**
+## sábado, 2 de enero
 
-```
-Ese botón NO HACE NADA (y lo aprietas diario) 🔘
-¿Qué otra cosa te engaña diario? Suéltala 👇
-#sabiasque #datoscuriosos #curiosidades #psicologia #trucos
-```
-
-**d10-que-vendes.mp4** (La Cuadrilla Digital)
-
-```
-Dime qué vendes y te digo qué poner en tu flyer 👇
-Comenta qué vendes y te damos una idea 💡 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#negocios #emprendedores #flyer #ideas #chihuahua
-```
-
-## viernes, 1 de enero
-
-**v05-torre-eiffel.mp4**
-
-```
-Este señor VENDIÓ la torre Eiffel. Dos veces 🗼
-¿A ti te han querido estafar? Cuéntame 👇
-#historia #estafa #paris #sabiasque #curiosidades
-```
-
-**v02-hoyo-tierra.mp4**
-
-```
-Te caes en un hoyo que cruza la Tierra 🕳️ ¿dónde sales?
-¿Te aventarías? Sí o no 👇
-#quepasariasi #ciencia #tierra #sabiasque #curiosidades
-```
-
-**d05-te-buscan.mp4** (La Cuadrilla Digital)
+**d05-te-buscan.mp4**
 
 ```
 Una clienta te buscó en Instagram… y se fue 😬
@@ -226,51 +145,37 @@ Búscate ahorita. ¿Qué se ve? 👇 Flyers, logos y redes. WhatsApp 614 363 816
 #negocios #instagram #estetica #emprendedoras #chihuahua
 ```
 
-## sábado, 2 de enero
-
-**v09-tiburon-viejo.mp4**
+**p08-etiqueta.png**
 
 ```
-Este tiburón puede ser MÁS VIEJO que México 🦈
-Si vivieras 400 años, ¿qué harías primero? 👇
-#tiburon #oceano #animales #sabiasque #mexico
-```
-
-**v04-guerra-emus.mp4**
-
-```
-Un país le declaró la guerra a unos PÁJAROS… y perdió 🪶
-¿A qué animal le perderías tú? 👇
-#historia #sabiasque #australia #emu #datoscuriosos
-```
-
-**d08-en-vivo.mp4** (La Cuadrilla Digital)
-
-```
-Así armamos un flyer que da hambre 🌮🔥
-¿Se te antojó? Dinos qué vendes 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
-#flyer #diseño #tacos #negocios #chihuahua
+Etiqueta a tu compa que vende algo 🙌
+Tacos, uñas, pasteles, ropa, lo que sea. Tú lo etiquetas y yo le doy una idea para su flyer.
+WhatsApp 614 363 8161 📲
+#chihuahua #emprendedores #negocios #ideas #flyers
 ```
 
 ## domingo, 3 de enero
 
-**v06-siete-rayos.mp4**
+**d03-a-o-b.mp4**
 
 ```
-Le cayó un rayo 7 VECES y sobrevivió ⚡
-¿Buena suerte o mala suerte? Tú dime 👇
-#sabiasque #datoscuriosos #historia #increible #rayo
+¿A o B? Tienes 3 segundos 🍔
+¿Tu negocio hoy es la A o la B? 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #marketing #chihuahua #redessociales
 ```
 
-**v08-un-minuto.mp4**
+**p09-cuanto-cuesta.png**
 
 ```
-Lo que pasa en el mundo EN LO QUE VES ESTE VIDEO ⏱️
-¿Qué dato te voló la cabeza? 👇
-#datoscuriosos #sabiasque #ciencia #curiosidades #mundo
+¿Cuánto cuesta? 🤔
+Depende de lo que necesites, y te lo digo antes de empezar. Preguntar no cuesta.
+WhatsApp 614 363 8161 📲
+#chihuahua #negocios #flyers #logos #emprendedores
 ```
 
-**d04-logo.mp4** (La Cuadrilla Digital)
+## lunes, 4 de enero
+
+**d04-logo.mp4**
 
 ```
 Haz esta prueba con tu logo AHORITA 🔍
@@ -278,25 +183,19 @@ Haz esta prueba con tu logo AHORITA 🔍
 #logo #diseño #negocios #emprendedores #chihuahua
 ```
 
-## lunes, 4 de enero
+## martes, 5 de enero
 
-**v07-lluvia-vidrio.mp4**
-
-```
-En este planeta llueve VIDRIO… de lado 🪐
-¿A cuál irías 5 minutos? Vidrio, hierro, ácido o diamantes 👇
-#espacio #planetas #ciencia #sabiasque #universo
-```
-
-**v01-sol-desaparece.mp4**
+**d08-en-vivo.mp4**
 
 ```
-¿Y si el Sol DESAPARECE ahorita? (parte 2) ☀️
-¿Qué harías en tus últimos 8 minutos de luz? 👇
-#espacio #sol #quepasariasi #ciencia #sabiasque
+Así armamos un flyer que da hambre 🌮🔥
+¿Se te antojó? Dinos qué vendes 👇 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#flyer #diseño #tacos #negocios #chihuahua
 ```
 
-**d09-asi-se-pide.mp4** (La Cuadrilla Digital)
+## miércoles, 6 de enero
+
+**d09-asi-se-pide.mp4**
 
 ```
 "Es que no sé nada de diseño" 😅 Así de fácil es pedir tu flyer
@@ -304,27 +203,41 @@ En este planeta llueve VIDRIO… de lado 🪐
 #negocios #emprendedores #flyer #chihuahua #diseño
 ```
 
-## Bios de las cuentas
+## jueves, 7 de enero
 
-**TikTok de Seso Frito**
-
-```
-Datos raros y retos que te fríen el seso 🧠🍳
-Video nuevo diario 👇
-```
-
-**YouTube de Seso Frito**
+**d10-que-vendes.mp4**
 
 ```
-Aquí se te fríe el seso 🧠🍳
-Datos raros, juegos, pelis, tendencias y preguntas locas de "¿qué pasaría si…?" en un minuto.
-Videos nuevos todos los días. Suscríbete y manda este canal a tu amigo más curioso.
+Dime qué vendes y te digo qué poner en tu flyer 👇
+Comenta qué vendes y te damos una idea 💡 Flyers, logos y redes. WhatsApp 614 363 8161 📲
+#negocios #emprendedores #flyer #ideas #chihuahua
 ```
 
-**Instagram de La Cuadrilla Digital**
+## Perfil
+
+**Nombre**
 
 ```
-Flyers, logos y redes para tu negocio 📲
-Chihuahua, México
-Pide el tuyo por WhatsApp: 614 363 8161
+La Cuadrilla Digital | Flyers y logos
+```
+
+**Bio de Instagram y Facebook**
+
+```
+Soy Cubeto 🪣 Hago flyers, logos y redes para tu negocio
+📍 Chihuahua
+💬 Dime qué vendes y te cotizo
+👇 WhatsApp 614 363 8161
+```
+
+**Bio de TikTok**
+
+```
+Flyers, logos y redes para tu negocio 🪣 WhatsApp 614 363 8161
+```
+
+**Enlace del perfil**
+
+```
+https://wa.me/526143638161
 ```

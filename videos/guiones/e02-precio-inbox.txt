@@ -1,0 +1,41 @@
+titulo=¿Tú pones el precio o pones "inbox"? 😬
+texto=Dime la verdad 👇 Si quieres un flyer bien hecho, WhatsApp 614 363 8161 📲
+tags=#negocios #emprendedores #ventas #flyer #chihuahua
+sello=LA CUADRILLA DIGITAL
+min=0
+musica=alegre
+tono=2
+
+- ¡Ya deja de poner "precio por {inbox|ínbox}"!
+t: 0=¡Ya deja el <i>"inbox"</i>! 😤
+c: esp:rojo tar cruz@0,3*.85>precio mono:cubeto@0,0*1.05/sorpresa sacude>precio
+- Mira. Alguien ve tus pasteles, y se le antojan.
+t: Mira=Ven, <b>mira</b> 👀 | antojan=Se le <b>antojan</b> 🤤
+s: EJEMPLO
+c: esp:rosa tar mono:clienta@-.95/sorpresa e:🍰@.7,2.1*1.3~flota e:🤤@-.95,3.35*.7>antojan~late
+- Pregunta: ¿cuánto? Y le contestas: {inbox|ínbox}, hermosa.
+t: Pregunta=—¿<b>Cuánto</b>? | contestas=—<i>Inbox, hermosa</i> 🙃
+s: EJEMPLO
+c: esp:morado tar mono:clienta@-1/habla mono:duena@1/celular letrero:¿Cuánto?|#2F86FF@-.95,3.5*.55>cuánto letrero:Inbox,\nhermosa|#c2257e@.95,3.5,.2*.55>contestas
+- ¿Y qué hace? Se va. Le dio flojera.
+t: 0=¿Y <b>qué hace</b>? | va=<i>Se va</i> 💨 | flojera=Le dio <i>flojera</i> 🥱
+c: esp:negro tar mono:clienta@-.95/piensa<va mono:clienta@-.95/corre>va<flojera!izq mono:duena@1/triste e:🥱@-.8,2.2*1>flojera~flota
+- Y la de al lado sí puso: rebanada, 45 pesos.
+t: 0=La de <b>al lado</b> | rebanada=Rebanada <b>$45</b> ✅
+s: DISEÑO DE MUESTRA
+c: esp:dorado tar arte:pastel@.5,2.05*.95>0!der~mece mono:cubeto@-1.05,0,.8*.7/senala
+- ¿A quién le va a comprar? Exacto.
+t: 0=¿A <b>quién</b> le compra? | Exacto=<b>Exacto</b> 😌
+c: esp:azul tar mono:clienta@-.95/piensa<Exacto mono:clienta@-.95/salta>Exacto mono:cubeto@.9/brazos<Exacto mono:cubeto@.9/pulgar>Exacto e:❓@0,3.2*.8<Exacto~flota
+- Pon el precio grandote, y cómo te lo piden. Ya.
+t: precio=1. El <b>precio</b> grandote | cómo=2. <b>Cómo</b> pedirlo
+s: DISEÑO DE MUESTRA
+c: esp:turquesa tar arte:burgerB@.5,2.05*.95>0!frente letrero:1|#e0263c@1.5,2.45,.4*.6>precio letrero:2|#e0263c@1.55,.75,.4*.6>cómo mono:cubeto@-1.05,0,.8*.7/presenta
+- ¿Tú pones precio, o pones {inbox|ínbox}? Dime la verdad.
+t: 0=¿<b>Precio</b> o <i>inbox</i>? | verdad=Dime <b>la verdad</b> 👇
+c: esp:morado tar mono:cubeto@0,0*1.25/piensa e:👀@1.2,3.3*.7>verdad~late
+- Y si quieres tu flyer bien hecho, mándame un WhatsApp.
+t: 0=Mándame <u>WhatsApp</u>
+c: esp:verde tar cam:9,8.6,2.1 numero@-.05,3.35,.4*.88~late mono:cubeto@0,0*1/saluda
+s: LA CUADRILLA DIGITAL
+cola: 1.1

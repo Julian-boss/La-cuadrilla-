@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Textos para los videos</title>
-<meta name="claude:search" content="Calendario para subir videos cortos a TikTok y YouTube. Cada día muestra la portada del video, su título, su texto y sus hashtags, con botones para copiarlos y una casilla para marcar los que ya se subieron. También trae las bios de las cuentas. Fondo amarillo con un cerebro en un sartén.">
+<title>Qué subir a La Cuadrilla Digital</title>
+<meta name="claude:search" content="Calendario de La Cuadrilla Digital. Cada día trae un video y una publicación con su texto y hashtags, botones para copiar y una casilla para marcar lo ya subido. Arriba están la foto de perfil de Cubeto, el nombre, la bio y el enlace.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap">
 <style>
-:root{color-scheme:light dark;--sol:#ffc914;--tin:#241236;--bg:light-dark(#fff,#1b0d29);--ink:light-dark(#241236,#fbf3ff);--sua:light-dark(#fff3c4,#2c1840);--ro:light-dark(#c2185b,#ff8fb8);--lin:light-dark(#e6dcef,#46305c)}
+:root{color-scheme:light dark;--sol:#ffc914;--tin:#0A1A3A;--bg:light-dark(#fff,#081428);--ink:light-dark(#0A1A3A,#F5F8FD);--sua:light-dark(#EAF2FF,#10223F);--ro:light-dark(#1259c3,#8fc1ff);--lin:light-dark(#d5e0f0,#263b5e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
@@ -16,7 +16,7 @@ header section{padding-block:32px;align-self:center}
 h1,h2,h3{font-weight:900;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,6vw,52px)}
 header p{margin:14px 0 0;max-width:34em}
-header svg{display:block;width:100%;max-height:400px;margin-bottom:-14px}
+header img{justify-self:center;align-self:center;width:min(100%,330px);aspect-ratio:1;border-radius:50%;border:8px solid #fff}
 #cuenta{font-weight:700}
 main{padding-block:28px 48px;padding-inline:0;width:min(1240px,100% - max(10vw,32px))}
 .dia{padding-block:28px;border-top:2px solid var(--lin)}
@@ -28,7 +28,8 @@ main{padding-block:28px 48px;padding-inline:0;width:min(1240px,100% - max(10vw,3
 article{display:grid;grid-template-columns:clamp(104px,28%,168px) minmax(0,1fr);gap:16px;align-items:start}
 img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:var(--tin)}
 h3{font-size:18px;line-height:1.25}
-article p{margin:8px 0 0}
+article.f img{aspect-ratio:4/5}
+article p{margin:8px 0 0;white-space:pre-line}
 .tags{color:var(--ro);font-weight:700;font-size:15px;overflow-wrap:anywhere}
 .arch{font-size:13px;opacity:.75;overflow-wrap:anywhere}
 .bot{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -36,27 +37,29 @@ button{font:700 15px/1.2 inherit;font-family:inherit;min-height:44px;padding:10p
 button.p{background:var(--sol);border-color:var(--sol);color:var(--tin)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--ro);outline-offset:2px}
 label{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:6px;font-weight:700;font-size:15px;cursor:pointer}
-input{width:22px;height:22px;accent-color:#c2185b;margin:0}
+input{width:22px;height:22px;accent-color:#1259c3;margin:0}
 .ya img{opacity:.45}.ya h3{text-decoration:line-through;text-decoration-thickness:2px}
 footer{background:var(--sua);padding-block:44px 56px}
+.perfil{padding:36px max(5vw,16px) 40px;background:var(--sua)}.perfil>div{max-width:1240px;margin:auto}.perfil h2{font-size:clamp(24px,3.4vw,34px)}.perfil p{margin:8px 0 22px}
 footer h2{font-size:clamp(26px,4vw,38px);margin-bottom:22px}
-.bios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
+.bios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px}
+.bios h3{margin:0}.bios p{overflow-wrap:anywhere}
 .bios p{white-space:pre-line;margin:10px 0 14px}
 ul{margin:0;padding-left:20px;max-width:68ch}li{margin-bottom:8px}
 footer h2+ul{margin-top:0}.sep{margin-top:44px}
-@media(max-width:600px){header>div{grid-template-columns:minmax(0,1fr) 38%;min-height:0;gap:4px}header section{padding-block:26px}header svg{max-height:210px}button{flex:1 1 100%}}
+@media(max-width:600px){header>div{grid-template-columns:minmax(0,1fr) 38%;min-height:0;gap:4px}header section{padding-block:26px}header{padding-bottom:8px}button{flex:1 1 100%}}
 </style></head><body>
-<header><div><section><h1>Qué subir y qué escribir</h1><p>Dos videos al día. Toca un botón, pega el texto y listo.</p><p id="cuenta"></p></section><!--SESO--></div></header>
+<header><div><section><h1>Qué subir a La Cuadrilla Digital</h1><p>Un video y una publicación al día. Copia el texto, pégalo y listo.</p><p id="cuenta"></p></section><img src="foto-de-perfil.jpg" alt="Cubeto, una cubeta azul con gorra, saludando"></div></header>
+<section class="perfil"><div><h2>Primero, tu perfil</h2><p>Deja presionada la foto de Cubeto de arriba para guardarla. Luego copia esto:</p><div class="bios" id="bios"></div></div></section>
 <main id="lista"></main>
-<footer><div><h2>Bios de las cuentas</h2><div class="bios" id="bios"></div>
-<h2 class="sep">Antes de subir</h2><ul><li>Uno en la tarde y otro en la noche. Si uno pega, haz más del mismo tema.</li><li>En TikTok prende la opción de contenido hecho con IA, porque la voz es artificial.</li><li>En YouTube súbelo como Short. El título va aparte de la descripción.</li><li>Contesta los comentarios de la primera hora.</li></ul></div></footer>
+<footer><div><h2>Antes de subir</h2><ul><li>Las publicaciones se guardan desde aquí: deja presionada la imagen. Los videos están en el chat.</li><li>En TikTok prende la opción de contenido hecho con IA, porque la voz es artificial.</li><li>Fija "Soy Cubeto" hasta arriba del perfil.</li><li>Contesta los mensajes el mismo día.</li></ul></div></footer>
 <script>{
 const D=/*DIAS*/[],C=/*CUENTAS*/[],$=i=>document.getElementById(i),e=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ya={};try{ya=JSON.parse(localStorage.getItem('subidos')||'{}')}catch{}
 const h=new Date(),hoy=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
 const T={},b=(k,t,x,c='')=>(T[k]=x,`<button type="button" data-k="${k}" class="${c}">${t}</button>`);
-$('lista').innerHTML=D.map(({d,v})=>`<section class="dia${d===hoy?' hoy':''}" id="d${d}"><h2>${new Date(d+'T12:00').toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})}${d===hoy?'<span>Hoy</span>':''}</h2><div class="par">${v.map(q=>{const todo=[q.titulo,q.texto,q.tags].join('\n');return `<article id="a-${q.id}"><img src="${q.id}.jpg" alt="" loading="lazy"><div><h3>${e(q.titulo)}</h3><p>${e(q.texto)}</p><p class="tags">${e(q.tags)}</p><p class="arch">${q.digital?'La Cuadrilla Digital, ':''}${q.id}.mp4</p><div class="bot">${q.digital?b(q.id+'-t','Copiar todo',todo,'p'):b(q.id+'-t','Copiar para TikTok',todo,'p')+b(q.id+'-y','Título de YouTube',q.titulo)+b(q.id+'-d','Descripción de YouTube',q.texto+'\n#shorts '+q.tags.split(' ').slice(0,4).join(' '))}</div><label><input type="checkbox" id="s-${q.id}"${ya[q.id]?' checked':''}>Ya lo subí</label></div></article>`}).join('')}</div></section>`).join('');
-$('bios').innerHTML=C.map(([n,t],i)=>`<div><h3>${e(n)}</h3><p>${e(t)}</p>${b('bio'+i,'Copiar bio',t,'p')}</div>`).join('');
+$('lista').innerHTML=D.map(({d,v})=>`<section class="dia${d===hoy?' hoy':''}" id="d${d}"><h2>${new Date(d+'T12:00').toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})}${d===hoy?'<span>Hoy</span>':''}</h2><div class="par">${v.map(q=>{const todo=[q.titulo,q.texto,q.tags].join('\n');return `<article id="a-${q.id}"${q.foto?' class="f"':''}><img src="${q.id}.jpg" alt="${e(q.titulo)}" loading="lazy"><div><h3>${e(q.titulo)}</h3><p>${e(q.texto)}</p><p class="tags">${e(q.tags)}</p><p class="arch">${q.foto?'Publicación':'Video'}: ${q.id}.${q.foto?'png':'mp4'}</p><div class="bot">${b(q.id+'-t','Copiar texto',todo,'p')}</div><label><input type="checkbox" id="s-${q.id}"${ya[q.id]?' checked':''}>Ya lo subí</label></div></article>`}).join('')}</div></section>`).join('');
+$('bios').innerHTML=C.map(([n,t],i)=>`<div><h3>${e(n)}</h3><p>${e(t)}</p>${b('bio'+i,'Copiar',t,'p')}</div>`).join('');
 const total=D.flatMap(x=>x.v).length,pinta=()=>{let n=0;for(const {v}of D)for(const q of v){$('a-'+q.id).classList.toggle('ya',!!ya[q.id]);if(ya[q.id])n++}$('cuenta').textContent=`Llevas ${n} de ${total} subidos.`};pinta();
 addEventListener('change',ev=>{const i=ev.target.id;if(!i.startsWith('s-'))return;ya[i.slice(2)]=ev.target.checked;try{localStorage.setItem('subidos',JSON.stringify(ya))}catch{}pinta()});
 addEventListener('click',async ev=>{const o=ev.target.closest('button');if(!o)return;const t=o.dataset.n||=o.textContent;let ok=true;try{await navigator.clipboard.writeText(T[o.dataset.k])}catch{const a=document.createElement('textarea');a.value=T[o.dataset.k];document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}o.textContent=ok?'¡Copiado!':'No se pudo, cópialo a mano';clearTimeout(o._t);o._t=setTimeout(()=>o.textContent=t,1600)});
